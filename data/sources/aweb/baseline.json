@@ -1,7 +1,7 @@
 {
  "source": "aweb",
- "snapshot_id": "2ebc4d6e9a585607324e6cc3a2234a002a716dac33cb7ae00e9413f093431840",
- "fetched_at": "2026-11-30T00:13:54.652155Z",
+ "snapshot_id": "51b1a954865410c6177cdd94c9d92e7e2efed8f287817e5d42d6c78eb46ee611",
+ "fetched_at": "2026-12-01T00:14:47.363163Z",
  "parser_version": "2.0",
  "registry_version": "18ca2c8621679c7c2596bcdc40ad45031d9ed6e33eb507d6319b2e94414bca7e",
  "scope": {
@@ -21,7 +21,7 @@
     "units_seen": 31,
     "revid": null,
     "detail": "",
-    "fetched_at": "2026-11-30T00:13:54.652155Z",
+    "fetched_at": "2026-12-01T00:14:47.363163Z",
     "download": {
      "outcome": "ok",
      "stage": "done",
@@ -29,7 +29,7 @@
      "final_url": "https://www.aweb.org/eng/bbs/B0000007/list.do?menuNo=300052&option=all",
      "content_type": "text/html;charset=utf-8",
      "bytes": 49414,
-     "elapsed_ms": 851,
+     "elapsed_ms": 956,
      "attempts": 1,
      "error_type": null,
      "error": null,
@@ -275,7 +275,7 @@
    "text": "Latvia | 2026 Parliamentary Election | 03 Oct 2026",
    "outcome": "parsed",
    "reason": null,
-   "relevance": "in_or_after_window",
+   "relevance": "unknown",
    "leftover": "",
    "duplicate_of": null
   },
@@ -285,7 +285,7 @@
    "text": "Brazil | 2026 General Elections (first round) | 04 Oct 2026",
    "outcome": "parsed",
    "reason": null,
-   "relevance": "in_or_after_window",
+   "relevance": "unknown",
    "leftover": "",
    "duplicate_of": null
   },
@@ -295,7 +295,7 @@
    "text": "Bosnia and Herzegovina | 2026 General Election | 04 Oct 2026",
    "outcome": "parsed",
    "reason": null,
-   "relevance": "in_or_after_window",
+   "relevance": "unknown",
    "leftover": "",
    "duplicate_of": null
   },
@@ -305,7 +305,7 @@
    "text": "Brazil | 2026 General Elections (2nd round) | 25 Oct 2026",
    "outcome": "parsed",
    "reason": null,
-   "relevance": "in_or_after_window",
+   "relevance": "unknown",
    "leftover": "",
    "duplicate_of": null
   },
@@ -1346,12 +1346,6 @@
  "units_seen_history": [
   {
    "scope": "calendar",
-   "fetched_at": "2026-10-31T19:59:18.101695Z",
-   "units_seen": 32,
-   "claims": 31
-  },
-  {
-   "scope": "calendar",
    "fetched_at": "2026-11-01T17:53:31.516952Z",
    "units_seen": 32,
    "claims": 31
@@ -1539,6 +1533,12 @@
   {
    "scope": "calendar",
    "fetched_at": "2026-11-30T00:13:54.652155Z",
+   "units_seen": 31,
+   "claims": 30
+  },
+  {
+   "scope": "calendar",
+   "fetched_at": "2026-12-01T00:14:47.363163Z",
    "units_seen": 31,
    "claims": 30
   }
