@@ -1,7 +1,7 @@
 {
  "source": "osce",
  "snapshot_id": "7b2d874ffda6332d4f87d70e1edbaedc7372e3f0333323715416e473edbb9fbb",
- "fetched_at": "2026-12-03T00:13:49.591336Z",
+ "fetched_at": "2026-12-04T00:16:29.816402Z",
  "parser_version": "2.0",
  "registry_version": "18ca2c8621679c7c2596bcdc40ad45031d9ed6e33eb507d6319b2e94414bca7e",
  "scope": {
@@ -21,15 +21,15 @@
     "units_seen": 634,
     "revid": null,
     "detail": "",
-    "fetched_at": "2026-12-03T00:13:49.591336Z",
+    "fetched_at": "2026-12-04T00:16:29.816402Z",
     "download": {
      "outcome": "ok",
      "stage": "done",
      "http_status": 200,
      "final_url": "https://odihr.osce.org/odihr/elections",
      "content_type": "text/html; charset=utf-8",
-     "bytes": 754613,
-     "elapsed_ms": 1692,
+     "bytes": 754644,
+     "elapsed_ms": 1740,
      "attempts": 1,
      "error_type": null,
      "error": null,
@@ -12326,24 +12326,6 @@
  "units_seen_history": [
   {
    "scope": "elections",
-   "fetched_at": "2026-11-03T00:14:25.487394Z",
-   "units_seen": 634,
-   "claims": 180
-  },
-  {
-   "scope": "elections",
-   "fetched_at": "2026-11-03T10:00:36.748600Z",
-   "units_seen": 634,
-   "claims": 180
-  },
-  {
-   "scope": "elections",
-   "fetched_at": "2026-11-04T00:14:42.969418Z",
-   "units_seen": 634,
-   "claims": 180
-  },
-  {
-   "scope": "elections",
    "fetched_at": "2026-11-05T00:14:12.238794Z",
    "units_seen": 634,
    "claims": 180
@@ -12513,6 +12495,12 @@
   {
    "scope": "elections",
    "fetched_at": "2026-12-03T00:13:49.591336Z",
+   "units_seen": 634,
+   "claims": 180
+  },
+  {
+   "scope": "elections",
+   "fetched_at": "2026-12-04T00:16:29.816402Z",
    "units_seen": 634,
    "claims": 180
   }

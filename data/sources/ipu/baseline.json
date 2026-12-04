@@ -1,7 +1,7 @@
 {
  "source": "ipu",
  "snapshot_id": "1ec1717e334df5b70745c3906e4b4bf8de754e448cb58671131054524ec2dd46",
- "fetched_at": "2026-12-03T00:13:50.437960Z",
+ "fetched_at": "2026-12-04T00:16:30.130075Z",
  "parser_version": "2.0",
  "registry_version": "18ca2c8621679c7c2596bcdc40ad45031d9ed6e33eb507d6319b2e94414bca7e",
  "scope": {
@@ -21,7 +21,7 @@
     "units_seen": 278,
     "revid": null,
     "detail": "",
-    "fetched_at": "2026-12-03T00:13:50.437960Z",
+    "fetched_at": "2026-12-04T00:16:30.130075Z",
     "download": {
      "outcome": "ok",
      "stage": "done",
@@ -29,7 +29,7 @@
      "final_url": "https://data.ipu.org/elections/",
      "content_type": "text/html; charset=UTF-8",
      "bytes": 392345,
-     "elapsed_ms": 490,
+     "elapsed_ms": 279,
      "attempts": 1,
      "error_type": null,
      "error": null,
@@ -10548,24 +10548,6 @@
  "units_seen_history": [
   {
    "scope": "elections",
-   "fetched_at": "2026-11-03T00:14:27.992487Z",
-   "units_seen": 281,
-   "claims": 234
-  },
-  {
-   "scope": "elections",
-   "fetched_at": "2026-11-03T10:00:37.577685Z",
-   "units_seen": 281,
-   "claims": 234
-  },
-  {
-   "scope": "elections",
-   "fetched_at": "2026-11-04T00:14:43.360392Z",
-   "units_seen": 281,
-   "claims": 234
-  },
-  {
-   "scope": "elections",
    "fetched_at": "2026-11-05T00:14:14.673809Z",
    "units_seen": 281,
    "claims": 234
@@ -10737,20 +10719,15 @@
    "fetched_at": "2026-12-03T00:13:50.437960Z",
    "units_seen": 278,
    "claims": 234
-  }
- ],
- "disappeared": [
+  },
   {
-   "source_event_id": "ipu:SY-LC01",
-   "unit_id": "ipu:elections/r245",
-   "text": "Syrian Arab Republic | People's Assembly | Unicameral | Indirectly elected | 05 Oct 2025 | 12 Jul 2026 | 30 Mar 2030",
-   "date_text": "30 Mar 2030",
-   "start": "2030-03-30",
-   "end": "2030-03-30",
-   "link": "https://data.ipu.org/parliament/SY/SY-LC01/elections/elections",
-   "since": "2026-11-27T00:14:58.554109Z"
+   "scope": "elections",
+   "fetched_at": "2026-12-04T00:16:30.130075Z",
+   "units_seen": 278,
+   "claims": 234
   }
  ],
+ "disappeared": [],
  "coverage_gaps": [],
  "checks": {
   "ledger": true,
