@@ -1,7 +1,7 @@
 {
  "source": "electionguide",
  "snapshot_id": "63bc21b436f92f50a9966640046740a48d668a2b0d6607c67d7da4f8f846d96e",
- "fetched_at": "2026-12-05T00:13:06.640896Z",
+ "fetched_at": "2026-12-06T00:13:05.075973Z",
  "parser_version": "2.0",
  "registry_version": "18ca2c8621679c7c2596bcdc40ad45031d9ed6e33eb507d6319b2e94414bca7e",
  "scope": {
@@ -21,7 +21,7 @@
     "units_seen": 28,
     "revid": null,
     "detail": "",
-    "fetched_at": "2026-12-05T00:13:06.640896Z",
+    "fetched_at": "2026-12-06T00:13:05.075973Z",
     "download": {
      "outcome": "ok",
      "stage": "done",
@@ -29,7 +29,7 @@
      "final_url": "https://www.electionguide.org/elections/type/upcoming/",
      "content_type": "text/html; charset=utf-8",
      "bytes": 86520,
-     "elapsed_ms": 452,
+     "elapsed_ms": 532,
      "attempts": 1,
      "error_type": null,
      "error": null,
@@ -47,7 +47,7 @@
     "units_seen": 200,
     "revid": null,
     "detail": "",
-    "fetched_at": "2026-12-05T00:13:08.250495Z",
+    "fetched_at": "2026-12-06T00:13:06.659633Z",
     "download": {
      "outcome": "ok",
      "stage": "done",
@@ -55,7 +55,7 @@
      "final_url": "https://www.electionguide.org/elections/type/past/",
      "content_type": "text/html; charset=utf-8",
      "bytes": 599771,
-     "elapsed_ms": 1609,
+     "elapsed_ms": 1583,
      "attempts": 1,
      "error_type": null,
      "error": null,
@@ -73,7 +73,7 @@
     "units_seen": 100,
     "revid": null,
     "detail": "",
-    "fetched_at": "2026-12-05T00:13:08.735708Z",
+    "fetched_at": "2026-12-06T00:13:07.036374Z",
     "download": {
      "outcome": "ok",
      "stage": "done",
@@ -81,7 +81,7 @@
      "final_url": "https://www.electionguide.org/elections/type/anticipated/",
      "content_type": "text/html; charset=utf-8",
      "bytes": 226824,
-     "elapsed_ms": 484,
+     "elapsed_ms": 376,
      "attempts": 1,
      "error_type": null,
      "error": null,

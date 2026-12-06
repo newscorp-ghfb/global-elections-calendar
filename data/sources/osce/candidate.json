@@ -1,7 +1,7 @@
 {
  "source": "osce",
  "snapshot_id": "eea58033f5e2e8d8be232c77a43674e37b702a74e57342ce81f47ed319705426",
- "fetched_at": "2026-12-05T00:13:07.999232Z",
+ "fetched_at": "2026-12-06T00:13:06.610335Z",
  "parser_version": "2.0",
  "registry_version": "18ca2c8621679c7c2596bcdc40ad45031d9ed6e33eb507d6319b2e94414bca7e",
  "scope": {
@@ -21,7 +21,7 @@
     "units_seen": 634,
     "revid": null,
     "detail": "",
-    "fetched_at": "2026-12-05T00:13:07.999232Z",
+    "fetched_at": "2026-12-06T00:13:06.610335Z",
     "download": {
      "outcome": "ok",
      "stage": "done",
@@ -29,7 +29,7 @@
      "final_url": "https://odihr.osce.org/odihr/elections",
      "content_type": "text/html; charset=utf-8",
      "bytes": 755035,
-     "elapsed_ms": 1824,
+     "elapsed_ms": 2089,
      "attempts": 1,
      "error_type": null,
      "error": null,
