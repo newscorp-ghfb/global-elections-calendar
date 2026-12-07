@@ -1,7 +1,7 @@
 {
  "source": "aweb",
  "snapshot_id": "51b1a954865410c6177cdd94c9d92e7e2efed8f287817e5d42d6c78eb46ee611",
- "fetched_at": "2026-12-06T00:13:07.036154Z",
+ "fetched_at": "2026-12-07T00:13:26.444652Z",
  "parser_version": "2.0",
  "registry_version": "18ca2c8621679c7c2596bcdc40ad45031d9ed6e33eb507d6319b2e94414bca7e",
  "scope": {
@@ -21,7 +21,7 @@
     "units_seen": 31,
     "revid": null,
     "detail": "",
-    "fetched_at": "2026-12-06T00:13:07.036154Z",
+    "fetched_at": "2026-12-07T00:13:26.444652Z",
     "download": {
      "outcome": "ok",
      "stage": "done",
@@ -29,7 +29,7 @@
      "final_url": "https://www.aweb.org/eng/bbs/B0000007/list.do?menuNo=300052&option=all",
      "content_type": "text/html;charset=utf-8",
      "bytes": 49414,
-     "elapsed_ms": 686,
+     "elapsed_ms": 783,
      "attempts": 1,
      "error_type": null,
      "error": null,
