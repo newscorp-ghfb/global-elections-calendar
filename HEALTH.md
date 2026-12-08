@@ -1,11 +1,11 @@
 # Elections calendar health
 
-- Generated: 2026-12-07T00:13:23.479800Z
+- Generated: 2026-12-08T00:10:55.148970Z
 - Outcome: published
 - Verdict: red
 - Severity: error
 - Data as of: 2026-11-19T00:13:04.866749Z
-- Feed: 311752 bytes of a 524288 byte budget
+- Feed: 313685 bytes of a 524288 byte budget
 
 ## Run
 
@@ -16,21 +16,21 @@ No run reasons.
 | Source | Severity | Acceptance | Served data fetched | Open reasons |
 | --- | --- | --- | --- | --- |
 | ElectionGuide | warning | quarantined | 2026-11-28T00:13:51.528746Z | 2 |
-| OSCE\/ODIHR | ok | promoted | 2026-12-07T00:13:26.777488Z | 0 |
+| OSCE\/ODIHR | ok | promoted | 2026-12-08T00:10:58.318911Z | 0 |
 | Wikipedia | error | fallback | 2026-11-19T00:13:04.866749Z | 5 (+2 known) |
-| NDI | warning | promoted | 2026-12-07T00:13:25.288735Z | 0 (+1 known) |
-| A\-WEB | warning | promoted | 2026-12-07T00:13:26.444652Z | 0 (+2 known) |
-| EISA | warning | promoted | 2026-12-07T00:13:29.427991Z | 0 (+1 known) |
-| IPU | warning | promoted | 2026-12-07T00:13:28.333281Z | 0 (+1 known) |
-| Carter Center | ok | promoted | 2026-12-07T00:13:27.634803Z | 0 |
-| EEAS | ok | promoted | 2026-12-07T00:13:27.381753Z | 0 |
+| NDI | warning | promoted | 2026-12-08T00:10:56.927901Z | 0 (+1 known) |
+| A\-WEB | warning | promoted | 2026-12-08T00:10:57.654059Z | 0 (+2 known) |
+| EISA | warning | promoted | 2026-12-08T00:11:01.421462Z | 0 (+1 known) |
+| IPU | warning | promoted | 2026-12-08T00:10:58.317918Z | 0 (+1 known) |
+| Carter Center | ok | promoted | 2026-12-08T00:10:58.871284Z | 0 |
+| EEAS | ok | promoted | 2026-12-08T00:10:59.025402Z | 0 |
 
 ## ElectionGuide
 
-- Download: ok; HTTP 200; 910436 bytes, 3 attempts, 2698 ms; pages 3 of 3 ok, 0 failed, stop complete; url https\:\/\/www\.electionguide\.org\/elections\/type\/upcoming\/
-- Parse: parser 2\.0; 327 units (226 parsed, 0 partial, 1 unparsed, 100 ignored); 226 claims; relevance 0 in or after the window, 0 unknown, 1 before it; 255 ms
+- Download: ok; HTTP 200; 907525 bytes, 3 attempts, 2591 ms; pages 3 of 3 ok, 0 failed, stop complete; url https\:\/\/www\.electionguide\.org\/elections\/type\/upcoming\/
+- Parse: parser 2\.0; 326 units (225 parsed, 0 partial, 1 unparsed, 100 ignored); 225 claims; relevance 0 in or after the window, 0 unknown, 1 before it; 254 ms
 - Ignored: duplicate 100
-- Coverage: all: 3 pages, 327 units, ok
+- Coverage: all: 3 pages, 326 units, ok
 - Snapshot: quarantined; fallback yes; served 7e62d2c6020d41518f53c1010aea54fdc193daeab5708b821932a151fc1a0194, fetched 2026-11-28T00:13:51.528746Z; baseline units 328; comparable yes
 - Match: 11 of 29 eligible matched, 18 unmatched, 6 fresh peers, informative yes
 
@@ -38,15 +38,15 @@ No run reasons.
 
 - **warning** sudden\_drop: anticipated\: claims fell from 1 to 0 \(candidate\: units 100\, claims 0\) — to acknowledge: scope {stage: snapshot, year: null, page: anticipated}; to accept the drop: accept_drop with this scope and the candidate's counts
 - **warning** fallback\_stale: serving data fetched 2026\-11\-28T00\:13\:51\.528746Z — cannot be acknowledged
-- **info** provisional\_changes: new or changed claims from an incomplete fetch\: 13
+- **info** provisional\_changes: new or changed claims from an incomplete fetch\: 17
 
 ## OSCE\/ODIHR
 
-- Download: ok; HTTP 200; 754463 bytes, 1 attempts, 2570 ms; pages 1 of 1 ok, 0 failed, stop complete; url https\:\/\/odihr\.osce\.org\/odihr\/elections
-- Parse: parser 2\.0; 634 units (173 parsed, 7 partial, 454 unparsed, 0 ignored); 180 claims; relevance 0 in or after the window, 0 unknown, 461 before it; 253 ms
+- Download: ok; HTTP 200; 754716 bytes, 1 attempts, 2428 ms; pages 1 of 1 ok, 0 failed, stop complete; url https\:\/\/odihr\.osce\.org\/odihr\/elections
+- Parse: parser 2\.0; 634 units (173 parsed, 7 partial, 454 unparsed, 0 ignored); 180 claims; relevance 0 in or after the window, 0 unknown, 461 before it; 257 ms
 - Ignored: none
 - Coverage: all: 1 pages, 634 units, ok
-- Snapshot: promoted; fallback no; served d25d5b446612f4c16314b9944ec3dc19d14790da1937f8c461d0a052d94f3b56, fetched 2026-12-07T00:13:26.777488Z; baseline units 634; comparable yes
+- Snapshot: promoted; fallback no; served c020a12fb2730cdc9e75d9802238ea829365fb3623063c5d68b71c27c99bcb4a, fetched 2026-12-08T00:10:58.318911Z; baseline units 634; comparable yes
 - Match: 1 of 4 eligible matched, 3 unmatched, 2 fresh peers, informative no
 
 ### Reasons
@@ -55,8 +55,8 @@ No reasons.
 
 ## Wikipedia
 
-- Download: layout\_not\_recognised; HTTP 200; 605360 bytes, 4 attempts, 1167 ms; pages 0 of 4 ok, 4 failed, stop complete; url https\:\/\/en\.wikipedia\.org\/w\/api\.php\?action\=parse\&page\=2026\_national\_electoral\_calendar\&prop\=text\%7Crevid\&format\=json\&formatversion\=2\&maxlag\=5
-- Parse: parser 2\.0; 0 units (0 parsed, 0 partial, 0 unparsed, 0 ignored); 0 claims; relevance 0 in or after the window, 0 unknown, 0 before it; 113 ms
+- Download: layout\_not\_recognised; HTTP 200; 606440 bytes, 4 attempts, 625 ms; pages 0 of 4 ok, 4 failed, stop complete; url https\:\/\/en\.wikipedia\.org\/w\/api\.php\?action\=parse\&page\=2026\_national\_electoral\_calendar\&prop\=text\%7Crevid\&format\=json\&formatversion\=2\&maxlag\=5
+- Parse: parser 2\.0; 0 units (0 parsed, 0 partial, 0 unparsed, 0 ignored); 0 claims; relevance 0 in or after the window, 0 unknown, 0 before it; 111 ms
 - Ignored: none
 - Coverage: 2026: 2 pages, 0 units, layout\_not\_recognised; 2027: 2 pages, 0 units, layout\_not\_recognised
 - Snapshot: fallback; fallback yes; served 34ad360b550f2851d6bba75c8eda8650408ed4322bd874dd9976060b115b3fc6, fetched 2026-11-19T00:13:04.866749Z; baseline units 728; comparable yes
@@ -74,11 +74,11 @@ No reasons.
 
 ## NDI
 
-- Download: ok; HTTP 200; 340944 bytes, 2 attempts, 1244 ms; pages 2 of 2 ok, 0 failed, stop complete; url https\:\/\/www\.ndi\.org\/elections\-calendar\?page\=0
-- Parse: parser 2\.0; 33 units (32 parsed, 1 partial, 0 unparsed, 0 ignored); 33 claims; relevance 0 in or after the window, 1 unknown, 0 before it; 142 ms
+- Download: ok; HTTP 200; 340944 bytes, 2 attempts, 1189 ms; pages 2 of 2 ok, 0 failed, stop complete; url https\:\/\/www\.ndi\.org\/elections\-calendar\?page\=0
+- Parse: parser 2\.0; 33 units (32 parsed, 1 partial, 0 unparsed, 0 ignored); 33 claims; relevance 0 in or after the window, 1 unknown, 0 before it; 143 ms
 - Ignored: none
 - Coverage: all: 2 pages, 33 units, ok
-- Snapshot: promoted; fallback no; served a95c7b1af9ecff42183e32701427b6669a3c1bd3a2696f801dff8bdc59a0f57b, fetched 2026-12-07T00:13:25.288735Z; baseline units 33; comparable yes
+- Snapshot: promoted; fallback no; served a95c7b1af9ecff42183e32701427b6669a3c1bd3a2696f801dff8bdc59a0f57b, fetched 2026-12-08T00:10:56.927901Z; baseline units 33; comparable yes
 - Match: 2 of 3 eligible matched, 1 unmatched, 5 fresh peers, informative no
 
 ### Reasons
@@ -87,11 +87,11 @@ No reasons.
 
 ## A\-WEB
 
-- Download: ok; HTTP 200; 49414 bytes, 1 attempts, 783 ms; pages 1 of 1 ok, 0 failed, stop complete; url https\:\/\/www\.aweb\.org\/eng\/bbs\/B0000007\/list\.do\?menuNo\=300052\&option\=all
-- Parse: parser 2\.0; 31 units (29 parsed, 1 partial, 1 unparsed, 0 ignored); 30 claims; relevance 0 in or after the window, 2 unknown, 0 before it; 31 ms
+- Download: ok; HTTP 200; 49414 bytes, 1 attempts, 826 ms; pages 1 of 1 ok, 0 failed, stop complete; url https\:\/\/www\.aweb\.org\/eng\/bbs\/B0000007\/list\.do\?menuNo\=300052\&option\=all
+- Parse: parser 2\.0; 31 units (29 parsed, 1 partial, 1 unparsed, 0 ignored); 30 claims; relevance 0 in or after the window, 2 unknown, 0 before it; 30 ms
 - Ignored: none
 - Coverage: 2026: 1 pages, 31 units, ok
-- Snapshot: promoted; fallback no; served 51b1a954865410c6177cdd94c9d92e7e2efed8f287817e5d42d6c78eb46ee611, fetched 2026-12-07T00:13:26.444652Z; baseline units 31; comparable yes
+- Snapshot: promoted; fallback no; served 51b1a954865410c6177cdd94c9d92e7e2efed8f287817e5d42d6c78eb46ee611, fetched 2026-12-08T00:10:57.654059Z; baseline units 31; comparable yes
 - Match: 1 of 1 eligible matched, 0 unmatched, 4 fresh peers, informative no
 
 ### Reasons
@@ -105,11 +105,11 @@ No reasons.
 
 ## EISA
 
-- Download: not\_published\_yet; HTTP 200; 531347 bytes, 2 attempts, 4510 ms; pages 2 of 2 ok, 0 failed, stop complete; url https\:\/\/www\.eisa\.org\/election\-calendar\/
+- Download: not\_published\_yet; HTTP 200; 531344 bytes, 2 attempts, 4807 ms; pages 2 of 2 ok, 0 failed, stop complete; url https\:\/\/www\.eisa\.org\/election\-calendar\/
 - Parse: parser 2\.0; 22 units (20 parsed, 0 partial, 2 unparsed, 0 ignored); 25 claims; relevance 0 in or after the window, 2 unknown, 0 before it; 65 ms
 - Ignored: none
 - Coverage: 2026: 1 pages, 22 units, ok; all: 1 pages, 0 units, ok
-- Snapshot: promoted; fallback no; served b5dc64eb82697dc61b7943eeac913545249e025a77c60d53cb6fb9315e6ed94a, fetched 2026-12-07T00:13:29.427991Z; baseline units 22; comparable yes
+- Snapshot: promoted; fallback no; served b5dc64eb82697dc61b7943eeac913545249e025a77c60d53cb6fb9315e6ed94a, fetched 2026-12-08T00:11:01.421462Z; baseline units 22; comparable yes
 - Match: 2 of 4 eligible matched, 2 unmatched, 4 fresh peers, informative no
 
 ### Reasons
@@ -124,11 +124,11 @@ No reasons.
 
 ## IPU
 
-- Download: ok; HTTP 200; 392345 bytes, 1 attempts, 1620 ms; pages 1 of 1 ok, 0 failed, stop complete; url https\:\/\/data\.ipu\.org\/elections\/
+- Download: ok; HTTP 200; 392345 bytes, 1 attempts, 392 ms; pages 1 of 1 ok, 0 failed, stop complete; url https\:\/\/data\.ipu\.org\/elections\/
 - Parse: parser 2\.0; 278 units (234 parsed, 0 partial, 4 unparsed, 40 ignored); 234 claims; relevance 4 in or after the window, 0 unknown, 0 before it; 143 ms
 - Ignored: appointed\_chamber 28, inactive\_chamber 7, no\_expected\_date 5
 - Coverage: all: 1 pages, 278 units, ok
-- Snapshot: promoted; fallback no; served 1ec1717e334df5b70745c3906e4b4bf8de754e448cb58671131054524ec2dd46, fetched 2026-12-07T00:13:28.333281Z; baseline units 278; comparable yes
+- Snapshot: promoted; fallback no; served 1ec1717e334df5b70745c3906e4b4bf8de754e448cb58671131054524ec2dd46, fetched 2026-12-08T00:10:58.317918Z; baseline units 278; comparable yes
 - Match: 1 of 12 eligible matched, 11 unmatched, 5 fresh peers, informative yes
 
 ### Reasons
@@ -144,11 +144,11 @@ No reasons.
 
 ## Carter Center
 
-- Download: ok; HTTP 200; 154467 bytes, 1 attempts, 579 ms; pages 1 of 1 ok, 0 failed, stop complete; url https\:\/\/www\.cartercenter\.org\/programs\/democracy\/elections\-observed\/
+- Download: ok; HTTP 200; 154467 bytes, 1 attempts, 248 ms; pages 1 of 1 ok, 0 failed, stop complete; url https\:\/\/www\.cartercenter\.org\/programs\/democracy\/elections\-observed\/
 - Parse: parser 2\.0; 61 units (14 parsed, 0 partial, 46 unparsed, 1 ignored); 19 claims; relevance 0 in or after the window, 0 unknown, 46 before it; 24 ms
 - Ignored: footnote 1
 - Coverage: all: 1 pages, 61 units, ok
-- Snapshot: promoted; fallback no; served 65a8d2389460383e9571eff73b4af8885aeb6b29aecf74ef66f783aa4fffe6cb, fetched 2026-12-07T00:13:27.634803Z; baseline units 61; comparable yes
+- Snapshot: promoted; fallback no; served 65a8d2389460383e9571eff73b4af8885aeb6b29aecf74ef66f783aa4fffe6cb, fetched 2026-12-08T00:10:58.871284Z; baseline units 61; comparable yes
 - Match: 0 of 0 eligible matched, 0 unmatched, 0 fresh peers, informative no
 
 ### Reasons
@@ -157,11 +157,11 @@ No reasons.
 
 ## EEAS
 
-- Download: ok; HTTP 200; 184603 bytes, 1 attempts, 211 ms; pages 1 of 1 ok, 0 failed, stop complete; url https\:\/\/www\.eeas\.europa\.eu\/eeas\/eu\-election\-observation\-missions\-1\_en
+- Download: ok; HTTP 200; 184603 bytes, 1 attempts, 405 ms; pages 1 of 1 ok, 0 failed, stop complete; url https\:\/\/www\.eeas\.europa\.eu\/eeas\/eu\-election\-observation\-missions\-1\_en
 - Parse: parser 2\.0; 34 units (24 parsed, 0 partial, 0 unparsed, 10 ignored); 24 claims; relevance 0 in or after the window, 0 unknown, 0 before it; 33 ms
 - Ignored: empty\_cell 6, year\_heading 4
 - Coverage: all: 1 pages, 34 units, ok
-- Snapshot: promoted; fallback no; served 9cf7f6a2113cc37c40efac39aaabee87128fb0fc1c3bf523034cf651184a807a, fetched 2026-12-07T00:13:27.381753Z; baseline units 34; comparable yes
+- Snapshot: promoted; fallback no; served 9cf7f6a2113cc37c40efac39aaabee87128fb0fc1c3bf523034cf651184a807a, fetched 2026-12-08T00:10:59.025402Z; baseline units 34; comparable yes
 - Match: 1 of 1 eligible matched, 0 unmatched, 4 fresh peers, informative no
 
 ### Reasons
@@ -204,8 +204,11 @@ No reasons.
 | provisional\_change | ElectionGuide | 2026-11-28 | Palestine\: Palestinian Legislative Council \(2026\-11\-28 \(d\) to 2026\-11\-28 \(d\)\)\, from an incomplete fetch |
 | provisional\_change | ElectionGuide | 2026-11-29 | Switzerland\: Referendum \(2026\-11\-29 \(d\) to 2026\-11\-29 \(d\)\)\, from an incomplete fetch |
 | provisional\_change | ElectionGuide | 2026-11-30 | Bahrain\: Bahraini Council of Representatives \(2026\-11\-30 \(t\) to 2026\-11\-30 \(t\)\)\, from an incomplete fetch |
+| provisional\_change | ElectionGuide | 2026-12-06 | Guinea\-Bissau\: Bissau\-Guinean People\'s National Assembly \(2026\-12\-06 \(t\) to 2026\-12\-06 \(t\)\)\, from an incomplete fetch |
+| provisional\_change | ElectionGuide | 2026-12-06 | Guinea\-Bissau\: Bissau\-Guinean Presidency \(2026\-12\-06 \(t\) to 2026\-12\-06 \(t\)\)\, from an incomplete fetch |
 | provisional\_change | ElectionGuide | 2027-01-16 | Nigeria\: Nigerian Presidency \(2027\-01\-16 \(d\) to 2027\-01\-16 \(d\)\)\, from an incomplete fetch |
 | provisional\_change | ElectionGuide | 2027-01-27 | Kyrgyzstan\: Kyrgyz Presidency \(2027\-01\-27 \(d\) to 2027\-01\-27 \(d\)\)\, from an incomplete fetch |
+| provisional\_change | ElectionGuide | 2027-02-25 | Mongolia\: Mongolian Presidency \(2027\-02\-25 \(t\) to 2027\-03\-19 \(t\)\)\, from an incomplete fetch |
 | unresolved\_evidence | Wikipedia | 2027-06-01 | Mongolia\: President \(June\) |
 | partial\_unit | Wikipedia | 2027-06-06 | 6 June\: \> Mexico\, state elections |
 | partial\_unit | Wikipedia | 2027-10-01 | 5 October \> 2027 Manitoba general election |
