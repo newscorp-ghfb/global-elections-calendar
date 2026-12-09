@@ -1,7 +1,7 @@
 {
  "source": "carter",
  "snapshot_id": "65a8d2389460383e9571eff73b4af8885aeb6b29aecf74ef66f783aa4fffe6cb",
- "fetched_at": "2026-12-08T00:10:58.871284Z",
+ "fetched_at": "2026-12-09T00:11:48.156332Z",
  "parser_version": "2.0",
  "registry_version": "18ca2c8621679c7c2596bcdc40ad45031d9ed6e33eb507d6319b2e94414bca7e",
  "scope": {
@@ -21,7 +21,7 @@
     "units_seen": 61,
     "revid": null,
     "detail": "",
-    "fetched_at": "2026-12-08T00:10:58.871284Z",
+    "fetched_at": "2026-12-09T00:11:48.156332Z",
     "download": {
      "outcome": "ok",
      "stage": "done",
@@ -29,7 +29,7 @@
      "final_url": "https://www.cartercenter.org/programs/democracy/elections-observed/",
      "content_type": "text/html; charset=UTF-8",
      "bytes": 154467,
-     "elapsed_ms": 248,
+     "elapsed_ms": 234,
      "attempts": 1,
      "error_type": null,
      "error": null,
@@ -1283,18 +1283,6 @@
  "units_seen_history": [
   {
    "scope": "observed",
-   "fetched_at": "2026-11-08T00:10:58.781011Z",
-   "units_seen": 61,
-   "claims": 18
-  },
-  {
-   "scope": "observed",
-   "fetched_at": "2026-11-09T00:11:29.449061Z",
-   "units_seen": 61,
-   "claims": 18
-  },
-  {
-   "scope": "observed",
    "fetched_at": "2026-11-10T00:15:16.046774Z",
    "units_seen": 61,
    "claims": 18
@@ -1464,6 +1452,12 @@
   {
    "scope": "observed",
    "fetched_at": "2026-12-08T00:10:58.871284Z",
+   "units_seen": 61,
+   "claims": 19
+  },
+  {
+   "scope": "observed",
+   "fetched_at": "2026-12-09T00:11:48.156332Z",
    "units_seen": 61,
    "claims": 19
   }
