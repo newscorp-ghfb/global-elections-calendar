@@ -1,7 +1,7 @@
 {
  "source": "ndi",
  "snapshot_id": "a95c7b1af9ecff42183e32701427b6669a3c1bd3a2696f801dff8bdc59a0f57b",
- "fetched_at": "2026-12-10T00:11:38.171292Z",
+ "fetched_at": "2026-12-11T00:15:58.030062Z",
  "parser_version": "2.0",
  "registry_version": "18ca2c8621679c7c2596bcdc40ad45031d9ed6e33eb507d6319b2e94414bca7e",
  "scope": {
@@ -21,15 +21,15 @@
     "units_seen": 20,
     "revid": null,
     "detail": "",
-    "fetched_at": "2026-12-10T00:11:38.171292Z",
+    "fetched_at": "2026-12-11T00:15:58.030062Z",
     "download": {
      "outcome": "ok",
      "stage": "done",
      "http_status": 200,
      "final_url": "https://www.ndi.org/elections-calendar?page=0",
      "content_type": "text/html; charset=utf-8",
-     "bytes": 176754,
-     "elapsed_ms": 876,
+     "bytes": 176753,
+     "elapsed_ms": 1131,
      "attempts": 1,
      "error_type": null,
      "error": null,
@@ -47,7 +47,7 @@
     "units_seen": 13,
     "revid": null,
     "detail": "",
-    "fetched_at": "2026-12-10T00:11:38.372501Z",
+    "fetched_at": "2026-12-11T00:15:58.385863Z",
     "download": {
      "outcome": "ok",
      "stage": "done",
@@ -55,7 +55,7 @@
      "final_url": "https://www.ndi.org/elections-calendar?page=1",
      "content_type": "text/html; charset=utf-8",
      "bytes": 164066,
-     "elapsed_ms": 146,
+     "elapsed_ms": 307,
      "attempts": 1,
      "error_type": null,
      "error": null,
@@ -1491,18 +1491,6 @@
  "units_seen_history": [
   {
    "scope": "pages",
-   "fetched_at": "2026-11-10T00:15:14.354003Z",
-   "units_seen": 35,
-   "claims": 35
-  },
-  {
-   "scope": "pages",
-   "fetched_at": "2026-11-11T00:14:55.526486Z",
-   "units_seen": 35,
-   "claims": 35
-  },
-  {
-   "scope": "pages",
    "fetched_at": "2026-11-12T00:11:06.039275Z",
    "units_seen": 35,
    "claims": 35
@@ -1672,6 +1660,12 @@
   {
    "scope": "pages",
    "fetched_at": "2026-12-10T00:11:38.171292Z",
+   "units_seen": 33,
+   "claims": 33
+  },
+  {
+   "scope": "pages",
+   "fetched_at": "2026-12-11T00:15:58.030062Z",
    "units_seen": 33,
    "claims": 33
   }
