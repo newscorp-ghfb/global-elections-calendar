@@ -1,7 +1,7 @@
 {
  "source": "ipu",
- "snapshot_id": "1ec1717e334df5b70745c3906e4b4bf8de754e448cb58671131054524ec2dd46",
- "fetched_at": "2026-12-14T00:15:28.120089Z",
+ "snapshot_id": "f4e94229bdd08238e319cc496f28ced68e9e92b6990abc5a6dda9fad0fd82190",
+ "fetched_at": "2026-12-15T00:12:58.887852Z",
  "parser_version": "2.0",
  "registry_version": "18ca2c8621679c7c2596bcdc40ad45031d9ed6e33eb507d6319b2e94414bca7e",
  "scope": {
@@ -21,15 +21,15 @@
     "units_seen": 278,
     "revid": null,
     "detail": "",
-    "fetched_at": "2026-12-14T00:15:28.120089Z",
+    "fetched_at": "2026-12-15T00:12:58.887852Z",
     "download": {
      "outcome": "ok",
      "stage": "done",
      "http_status": 200,
      "final_url": "https://data.ipu.org/elections/",
      "content_type": "text/html; charset=UTF-8",
-     "bytes": 392345,
-     "elapsed_ms": 569,
+     "bytes": 392383,
+     "elapsed_ms": 373,
      "attempts": 1,
      "error_type": null,
      "error": null,
@@ -952,7 +952,7 @@
   {
    "unit_id": "ipu:elections/r92",
    "source": "ipu",
-   "text": "Ethiopia | House of the Federation | Bicameral | Upper chamber | Indirectly elected | 05 Oct 2026 | - | 31 Oct 2031",
+   "text": "Ethiopia | House of the Federation | Bicameral | Upper chamber | Indirectly elected | 05 Oct 2026 | 05 Oct 2026 | 31 Oct 2031",
    "outcome": "parsed",
    "reason": null,
    "relevance": "in_or_after_window",
