@@ -1,7 +1,7 @@
 {
  "source": "electionguide",
- "snapshot_id": "651be95896fe1b9d3065355bf8893447d08e9a84bee62ac9c2c5f752bf63d367",
- "fetched_at": "2026-12-15T00:12:56.526668Z",
+ "snapshot_id": "aa1c6346f10f3bbfd999a34bba6babb4a20489a69272248c03957b103a4123d2",
+ "fetched_at": "2026-12-16T00:14:07.069660Z",
  "parser_version": "2.0",
  "registry_version": "18ca2c8621679c7c2596bcdc40ad45031d9ed6e33eb507d6319b2e94414bca7e",
  "scope": {
@@ -21,7 +21,7 @@
     "units_seen": 26,
     "revid": null,
     "detail": "",
-    "fetched_at": "2026-12-15T00:12:56.526668Z",
+    "fetched_at": "2026-12-16T00:14:07.069660Z",
     "download": {
      "outcome": "ok",
      "stage": "done",
@@ -29,7 +29,7 @@
      "final_url": "https://www.electionguide.org/elections/type/upcoming/",
      "content_type": "text/html; charset=utf-8",
      "bytes": 81410,
-     "elapsed_ms": 398,
+     "elapsed_ms": 494,
      "attempts": 1,
      "error_type": null,
      "error": null,
@@ -47,7 +47,7 @@
     "units_seen": 200,
     "revid": null,
     "detail": "",
-    "fetched_at": "2026-12-15T00:12:57.942078Z",
+    "fetched_at": "2026-12-16T00:14:08.607313Z",
     "download": {
      "outcome": "ok",
      "stage": "done",
@@ -55,7 +55,7 @@
      "final_url": "https://www.electionguide.org/elections/type/past/",
      "content_type": "text/html; charset=utf-8",
      "bytes": 599033,
-     "elapsed_ms": 1414,
+     "elapsed_ms": 1537,
      "attempts": 1,
      "error_type": null,
      "error": null,
@@ -73,7 +73,7 @@
     "units_seen": 101,
     "revid": null,
     "detail": "",
-    "fetched_at": "2026-12-15T00:12:58.315332Z",
+    "fetched_at": "2026-12-16T00:14:09.054838Z",
     "download": {
      "outcome": "ok",
      "stage": "done",
@@ -81,7 +81,7 @@
      "final_url": "https://www.electionguide.org/elections/type/anticipated/",
      "content_type": "text/html; charset=utf-8",
      "bytes": 228908,
-     "elapsed_ms": 372,
+     "elapsed_ms": 446,
      "attempts": 1,
      "error_type": null,
      "error": null,
@@ -124,7 +124,7 @@
   {
    "unit_id": "electionguide:upcoming/r4",
    "source": "electionguide",
-   "text": "Nigeria | Nigerian House of Representatives | 2027-01-16 (d) | 2027-01-16 (d) | Confirmed | No",
+   "text": "Nigeria | Nigerian Senate | 2027-01-16 (d) | 2027-01-16 (d) | Confirmed | No",
    "outcome": "parsed",
    "reason": null,
    "relevance": "in_or_after_window",
@@ -134,7 +134,7 @@
   {
    "unit_id": "electionguide:upcoming/r5",
    "source": "electionguide",
-   "text": "Nigeria | Nigerian Senate | 2027-01-16 (d) | 2027-01-16 (d) | Confirmed | No",
+   "text": "Nigeria | Nigerian House of Representatives | 2027-01-16 (d) | 2027-01-16 (d) | Confirmed | No",
    "outcome": "parsed",
    "reason": null,
    "relevance": "in_or_after_window",
@@ -164,7 +164,7 @@
   {
    "unit_id": "electionguide:upcoming/r8",
    "source": "electionguide",
-   "text": "South Sudan | South Sudanese Council of States | 2027-02-11 (d) | 2027-02-11 (d) | Date not confirmed | No",
+   "text": "South Sudan | South Sudanese National Legislative Assembly | 2027-02-11 (d) | 2027-02-11 (d) | Date not confirmed | No",
    "outcome": "parsed",
    "reason": null,
    "relevance": "in_or_after_window",
@@ -174,7 +174,7 @@
   {
    "unit_id": "electionguide:upcoming/r9",
    "source": "electionguide",
-   "text": "South Sudan | South Sudanese National Legislative Assembly | 2027-02-11 (d) | 2027-02-11 (d) | Date not confirmed | No",
+   "text": "South Sudan | South Sudanese Council of States | 2027-02-11 (d) | 2027-02-11 (d) | Date not confirmed | No",
    "outcome": "parsed",
    "reason": null,
    "relevance": "in_or_after_window",
@@ -2384,22 +2384,22 @@
   {
    "unit_id": "electionguide:anticipated/r4",
    "source": "electionguide",
-   "text": "Slovenia | Referendum | 2026-12-06 (d) | 2026-12-06 (d)",
-   "outcome": "ignored",
-   "reason": "duplicate",
-   "relevance": "in_or_after_window",
-   "leftover": "",
-   "duplicate_of": "electionguide:past/r2"
-  },
-  {
-   "unit_id": "electionguide:anticipated/r5",
-   "source": "electionguide",
    "text": "Northern Cyprus | Northern Cypriot Assembly of the Republic | 2026-12-06 (d) | 2026-12-06 (d)",
    "outcome": "ignored",
    "reason": "duplicate",
    "relevance": "in_or_after_window",
    "leftover": "",
    "duplicate_of": "electionguide:past/r3"
+  },
+  {
+   "unit_id": "electionguide:anticipated/r5",
+   "source": "electionguide",
+   "text": "Slovenia | Referendum | 2026-12-06 (d) | 2026-12-06 (d)",
+   "outcome": "ignored",
+   "reason": "duplicate",
+   "relevance": "in_or_after_window",
+   "leftover": "",
+   "duplicate_of": "electionguide:past/r2"
   },
   {
    "unit_id": "electionguide:anticipated/r6",
@@ -2424,22 +2424,22 @@
   {
    "unit_id": "electionguide:anticipated/r8",
    "source": "electionguide",
-   "text": "Switzerland | Referendum | 2026-11-29 (d) | 2026-11-29 (d)",
-   "outcome": "ignored",
-   "reason": "duplicate",
-   "relevance": "in_or_after_window",
-   "leftover": "",
-   "duplicate_of": "electionguide:past/r10"
-  },
-  {
-   "unit_id": "electionguide:anticipated/r9",
-   "source": "electionguide",
    "text": "Spain | Spanish Senate | 2026-11-29 (d) | 2026-11-29 (d)",
    "outcome": "ignored",
    "reason": "duplicate",
    "relevance": "in_or_after_window",
    "leftover": "",
    "duplicate_of": "electionguide:past/r9"
+  },
+  {
+   "unit_id": "electionguide:anticipated/r9",
+   "source": "electionguide",
+   "text": "Switzerland | Referendum | 2026-11-29 (d) | 2026-11-29 (d)",
+   "outcome": "ignored",
+   "reason": "duplicate",
+   "relevance": "in_or_after_window",
+   "leftover": "",
+   "duplicate_of": "electionguide:past/r10"
   },
   {
    "unit_id": "electionguide:anticipated/r10",
@@ -2484,16 +2484,6 @@
   {
    "unit_id": "electionguide:anticipated/r14",
    "source": "electionguide",
-   "text": "US USA | Virgin Islands, U.S. | U.S. Virgin Islands Legislature | 2026-11-03 (d) | 2026-11-03 (d)",
-   "outcome": "ignored",
-   "reason": "duplicate",
-   "relevance": "in_or_after_window",
-   "leftover": "",
-   "duplicate_of": "electionguide:past/r17"
-  },
-  {
-   "unit_id": "electionguide:anticipated/r15",
-   "source": "electionguide",
    "text": "US USA | United States of America | US House of Representatives | 2026-11-03 (d) | 2026-11-03 (d)",
    "outcome": "ignored",
    "reason": "duplicate",
@@ -2502,7 +2492,7 @@
    "duplicate_of": "electionguide:past/r16"
   },
   {
-   "unit_id": "electionguide:anticipated/r16",
+   "unit_id": "electionguide:anticipated/r15",
    "source": "electionguide",
    "text": "Guam | Guamanian Legislature | 2026-11-03 (d) | 2026-11-03 (d)",
    "outcome": "ignored",
@@ -2512,7 +2502,7 @@
    "duplicate_of": "electionguide:past/r19"
   },
   {
-   "unit_id": "electionguide:anticipated/r17",
+   "unit_id": "electionguide:anticipated/r16",
    "source": "electionguide",
    "text": "Guam | Guamanian Governor | 2026-11-03 (d) | 2026-11-03 (d)",
    "outcome": "ignored",
@@ -2522,7 +2512,7 @@
    "duplicate_of": "electionguide:past/r21"
   },
   {
-   "unit_id": "electionguide:anticipated/r18",
+   "unit_id": "electionguide:anticipated/r17",
    "source": "electionguide",
    "text": "Northern Mariana Islands | Northern Mariana Islands House of Representatives | 2026-11-03 (d) | 2026-11-03 (d)",
    "outcome": "ignored",
@@ -2532,7 +2522,7 @@
    "duplicate_of": "electionguide:past/r23"
   },
   {
-   "unit_id": "electionguide:anticipated/r19",
+   "unit_id": "electionguide:anticipated/r18",
    "source": "electionguide",
    "text": "American Samoa | American Samoan House of Representatives | 2026-11-03 (d) | 2026-11-03 (d)",
    "outcome": "ignored",
@@ -2540,6 +2530,16 @@
    "relevance": "in_or_after_window",
    "leftover": "",
    "duplicate_of": "electionguide:past/r18"
+  },
+  {
+   "unit_id": "electionguide:anticipated/r19",
+   "source": "electionguide",
+   "text": "Northern Mariana Islands | Northern Mariana Islands Governor | 2026-11-03 (d) | 2026-11-03 (d)",
+   "outcome": "ignored",
+   "reason": "duplicate",
+   "relevance": "in_or_after_window",
+   "leftover": "",
+   "duplicate_of": "electionguide:past/r20"
   },
   {
    "unit_id": "electionguide:anticipated/r20",
@@ -2554,22 +2554,22 @@
   {
    "unit_id": "electionguide:anticipated/r21",
    "source": "electionguide",
-   "text": "Northern Mariana Islands | Northern Mariana Islands Governor | 2026-11-03 (d) | 2026-11-03 (d)",
-   "outcome": "ignored",
-   "reason": "duplicate",
-   "relevance": "in_or_after_window",
-   "leftover": "",
-   "duplicate_of": "electionguide:past/r20"
-  },
-  {
-   "unit_id": "electionguide:anticipated/r22",
-   "source": "electionguide",
    "text": "US USA | Virgin Islands, U.S. | U.S. Virgin Islands Governor | 2026-11-03 (d) | 2026-11-03 (d)",
    "outcome": "ignored",
    "reason": "duplicate",
    "relevance": "in_or_after_window",
    "leftover": "",
    "duplicate_of": "electionguide:past/r25"
+  },
+  {
+   "unit_id": "electionguide:anticipated/r22",
+   "source": "electionguide",
+   "text": "US USA | Virgin Islands, U.S. | U.S. Virgin Islands Legislature | 2026-11-03 (d) | 2026-11-03 (d)",
+   "outcome": "ignored",
+   "reason": "duplicate",
+   "relevance": "in_or_after_window",
+   "leftover": "",
+   "duplicate_of": "electionguide:past/r17"
   },
   {
    "unit_id": "electionguide:anticipated/r23",
@@ -2604,22 +2604,22 @@
   {
    "unit_id": "electionguide:anticipated/r26",
    "source": "electionguide",
-   "text": "Serbia | Serbian National Assembly | 2026-10-25 (d) | 2026-10-25 (d)",
-   "outcome": "ignored",
-   "reason": "duplicate",
-   "relevance": "unknown",
-   "leftover": "",
-   "duplicate_of": "electionguide:past/r28"
-  },
-  {
-   "unit_id": "electionguide:anticipated/r27",
-   "source": "electionguide",
    "text": "Bulgaria | Bulgarian Presidency | 2026-10-25 (d) | 2026-10-25 (d)",
    "outcome": "ignored",
    "reason": "duplicate",
    "relevance": "unknown",
    "leftover": "",
    "duplicate_of": "electionguide:past/r29"
+  },
+  {
+   "unit_id": "electionguide:anticipated/r27",
+   "source": "electionguide",
+   "text": "Serbia | Serbian National Assembly | 2026-10-25 (d) | 2026-10-25 (d)",
+   "outcome": "ignored",
+   "reason": "duplicate",
+   "relevance": "unknown",
+   "leftover": "",
+   "duplicate_of": "electionguide:past/r28"
   },
   {
    "unit_id": "electionguide:anticipated/r28",
@@ -2664,22 +2664,22 @@
   {
    "unit_id": "electionguide:anticipated/r32",
    "source": "electionguide",
+   "text": "Brazil | Brazilian Federal Senate | 2026-10-04 (d) | 2026-10-04 (d)",
+   "outcome": "ignored",
+   "reason": "duplicate",
+   "relevance": "unknown",
+   "leftover": "",
+   "duplicate_of": "electionguide:past/r36"
+  },
+  {
+   "unit_id": "electionguide:anticipated/r33",
+   "source": "electionguide",
    "text": "Bosnia and Herzegovina | Bosnia and Herzegovina House of Representatives | 2026-10-04 (d) | 2026-10-04 (d)",
    "outcome": "ignored",
    "reason": "duplicate",
    "relevance": "unknown",
    "leftover": "",
    "duplicate_of": "electionguide:past/r34"
-  },
-  {
-   "unit_id": "electionguide:anticipated/r33",
-   "source": "electionguide",
-   "text": "Bosnia and Herzegovina | Bosnia and Herzegovina Presidency | 2026-10-04 (d) | 2026-10-04 (d)",
-   "outcome": "ignored",
-   "reason": "duplicate",
-   "relevance": "unknown",
-   "leftover": "",
-   "duplicate_of": "electionguide:past/r37"
   },
   {
    "unit_id": "electionguide:anticipated/r34",
@@ -2694,22 +2694,22 @@
   {
    "unit_id": "electionguide:anticipated/r35",
    "source": "electionguide",
-   "text": "Brazil | Brazilian Federal Senate | 2026-10-04 (d) | 2026-10-04 (d)",
-   "outcome": "ignored",
-   "reason": "duplicate",
-   "relevance": "unknown",
-   "leftover": "",
-   "duplicate_of": "electionguide:past/r36"
-  },
-  {
-   "unit_id": "electionguide:anticipated/r36",
-   "source": "electionguide",
    "text": "Brazil | Brazilian Chamber of Deputies | 2026-10-04 (d) | 2026-10-04 (d)",
    "outcome": "ignored",
    "reason": "duplicate",
    "relevance": "unknown",
    "leftover": "",
    "duplicate_of": "electionguide:past/r35"
+  },
+  {
+   "unit_id": "electionguide:anticipated/r36",
+   "source": "electionguide",
+   "text": "Bosnia and Herzegovina | Bosnia and Herzegovina Presidency | 2026-10-04 (d) | 2026-10-04 (d)",
+   "outcome": "ignored",
+   "reason": "duplicate",
+   "relevance": "unknown",
+   "leftover": "",
+   "duplicate_of": "electionguide:past/r37"
   },
   {
    "unit_id": "electionguide:anticipated/r37",
@@ -2724,22 +2724,22 @@
   {
    "unit_id": "electionguide:anticipated/r38",
    "source": "electionguide",
-   "text": "Sao Tome and Principe | Sao Tomean National Assembly | 2026-09-27 (d) | 2026-09-27 (d)",
-   "outcome": "ignored",
-   "reason": "duplicate",
-   "relevance": "unknown",
-   "leftover": "",
-   "duplicate_of": "electionguide:past/r41"
-  },
-  {
-   "unit_id": "electionguide:anticipated/r39",
-   "source": "electionguide",
    "text": "Switzerland | Referendum | 2026-09-27 (d) | 2026-09-27 (d)",
    "outcome": "ignored",
    "reason": "duplicate",
    "relevance": "unknown",
    "leftover": "",
    "duplicate_of": "electionguide:past/r40"
+  },
+  {
+   "unit_id": "electionguide:anticipated/r39",
+   "source": "electionguide",
+   "text": "Sao Tome and Principe | Sao Tomean National Assembly | 2026-09-27 (d) | 2026-09-27 (d)",
+   "outcome": "ignored",
+   "reason": "duplicate",
+   "relevance": "unknown",
+   "leftover": "",
+   "duplicate_of": "electionguide:past/r41"
   },
   {
    "unit_id": "electionguide:anticipated/r40",
@@ -2894,16 +2894,6 @@
   {
    "unit_id": "electionguide:anticipated/r55",
    "source": "electionguide",
-   "text": "Armenia | Armenian National Assembly | 2026-06-07 (d) | 2026-06-07 (d)",
-   "outcome": "ignored",
-   "reason": "duplicate",
-   "relevance": "unknown",
-   "leftover": "",
-   "duplicate_of": "electionguide:past/r60"
-  },
-  {
-   "unit_id": "electionguide:anticipated/r56",
-   "source": "electionguide",
    "text": "Peru | Peruvian Presidency | 2026-06-07 (d) | 2026-06-07 (d)",
    "outcome": "ignored",
    "reason": "duplicate",
@@ -2912,7 +2902,7 @@
    "duplicate_of": "electionguide:past/r59"
   },
   {
-   "unit_id": "electionguide:anticipated/r57",
+   "unit_id": "electionguide:anticipated/r56",
    "source": "electionguide",
    "text": "Kosovo | Kosovar Assembly | 2026-06-07 (d) | 2026-06-07 (d)",
    "outcome": "ignored",
@@ -2920,6 +2910,16 @@
    "relevance": "unknown",
    "leftover": "",
    "duplicate_of": "electionguide:past/r58"
+  },
+  {
+   "unit_id": "electionguide:anticipated/r57",
+   "source": "electionguide",
+   "text": "Armenia | Armenian National Assembly | 2026-06-07 (d) | 2026-06-07 (d)",
+   "outcome": "ignored",
+   "reason": "duplicate",
+   "relevance": "unknown",
+   "leftover": "",
+   "duplicate_of": "electionguide:past/r60"
   },
   {
    "unit_id": "electionguide:anticipated/r58",
@@ -3466,16 +3466,16 @@
    "unit_id": "electionguide:upcoming/r4",
    "claim_id": "electionguide:upcoming/r4#0",
    "source": "electionguide",
-   "link": "https://www.electionguide.org/elections/id/5202/",
-   "source_event_id": "electionguide:5202",
+   "link": "https://www.electionguide.org/elections/id/5203/",
+   "source_event_id": "electionguide:5203",
    "place_raw": "Nigeria",
    "place_id": "iso:NG",
    "jurisdiction": null,
    "jurisdiction_kind": "nationwide",
    "level": "national",
-   "institution": "iso:NG/house-of-representatives",
-   "office_class": "lower_house",
-   "office_label": "Nigerian House of Representatives",
+   "institution": "iso:NG/senate",
+   "office_class": "upper_house",
+   "office_label": "Nigerian Senate",
    "aggregate": false,
    "kind": "candidate_election",
    "round": null,
@@ -3499,16 +3499,16 @@
    "unit_id": "electionguide:upcoming/r5",
    "claim_id": "electionguide:upcoming/r5#0",
    "source": "electionguide",
-   "link": "https://www.electionguide.org/elections/id/5203/",
-   "source_event_id": "electionguide:5203",
+   "link": "https://www.electionguide.org/elections/id/5202/",
+   "source_event_id": "electionguide:5202",
    "place_raw": "Nigeria",
    "place_id": "iso:NG",
    "jurisdiction": null,
    "jurisdiction_kind": "nationwide",
    "level": "national",
-   "institution": "iso:NG/senate",
-   "office_class": "upper_house",
-   "office_label": "Nigerian Senate",
+   "institution": "iso:NG/house-of-representatives",
+   "office_class": "lower_house",
+   "office_label": "Nigerian House of Representatives",
    "aggregate": false,
    "kind": "candidate_election",
    "round": null,
@@ -3598,18 +3598,18 @@
    "unit_id": "electionguide:upcoming/r8",
    "claim_id": "electionguide:upcoming/r8#0",
    "source": "electionguide",
-   "link": "https://www.electionguide.org/elections/id/5109/",
-   "source_event_id": "electionguide:5109",
+   "link": "https://www.electionguide.org/elections/id/5108/",
+   "source_event_id": "electionguide:5108",
    "place_raw": "South Sudan",
    "place_id": "iso:SS",
    "jurisdiction": null,
    "jurisdiction_kind": "nationwide",
    "level": "national",
-   "institution": "iso:SS/council-of-states",
-   "office_class": "upper_house",
-   "office_label": "South Sudanese Council of States",
-   "aggregate": false,
-   "kind": "candidate_election",
+   "institution": null,
+   "office_class": "legislature",
+   "office_label": "South Sudanese National Legislative Assembly",
+   "aggregate": true,
+   "kind": "aggregate",
    "round": null,
    "date": "2027-02-11",
    "end_date": "2027-02-11",
@@ -3631,18 +3631,18 @@
    "unit_id": "electionguide:upcoming/r9",
    "claim_id": "electionguide:upcoming/r9#0",
    "source": "electionguide",
-   "link": "https://www.electionguide.org/elections/id/5108/",
-   "source_event_id": "electionguide:5108",
+   "link": "https://www.electionguide.org/elections/id/5109/",
+   "source_event_id": "electionguide:5109",
    "place_raw": "South Sudan",
    "place_id": "iso:SS",
    "jurisdiction": null,
    "jurisdiction_kind": "nationwide",
    "level": "national",
-   "institution": null,
-   "office_class": "legislature",
-   "office_label": "South Sudanese National Legislative Assembly",
-   "aggregate": true,
-   "kind": "aggregate",
+   "institution": "iso:SS/council-of-states",
+   "office_class": "upper_house",
+   "office_label": "South Sudanese Council of States",
+   "aggregate": false,
+   "kind": "candidate_election",
    "round": null,
    "date": "2027-02-11",
    "end_date": "2027-02-11",
