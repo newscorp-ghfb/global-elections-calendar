@@ -1,0 +1,9 @@
+name: Global Elections Calendar
+kind: solution
+summary: >-
+  Fuses the election calendars of nine international monitoring organisations (ElectionGuide, IPU,
+  OSCE/ODIHR, NDI, Wikipedia and others) into one daily feed of upcoming and recent elections by
+  country, with a health status per source, and shows it in a Chrome extension. A scheduled GitHub
+  Actions job scrapes and publishes elections.json to this repo; the extension is on the Chrome Web
+  Store.
+status: active
