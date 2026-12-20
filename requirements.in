@@ -3,4 +3,4 @@ beautifulsoup4
 lxml
 PyYAML
 jsonschema
-certifi
+certifi>=2026.10.18
