@@ -1,0 +1,33 @@
+# TEMPLATE. Copy to the target repo as .github/dependabot.yml.
+#
+# Keeps the SHA-pinned GitHub Actions in .github/workflows/ current. A SHA pin
+# is safe against a moved tag, but it never moves on its own either: without
+# this file, a pinned action stays on whatever version onboarding copied in,
+# security fixes included, until somebody remembers to look.
+#
+# One group, so the weekly run is one PR to review rather than one per action.
+# The prefix gives that PR a Conventional title ("ci: bump the actions group
+# ..."), which pr-title.yml accepts.
+#
+# cooldown: a release is proposed only once it is 7 days old, so a bad or
+# hijacked release is usually yanked before it reaches a PR. Security updates
+# are not delayed.
+#
+# No target-branch: ASG repos have only main, which is Dependabot's default.
+#
+# Dependabot does not bump hook revs in .pre-commit-config.yaml. Those are
+# bumped by hand, in one PR, against the pin table in dj-asg-core's
+# templates/README.md.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    cooldown:
+      default-days: 7
+    groups:
+      actions:
+        patterns: ["*"]
+    commit-message:
+      prefix: ci

@@ -1,0 +1,12 @@
+# TEMPLATE. Copy to the target repo root as `.gitleaksignore` (with the dot).
+#
+# Reviewed FALSE POSITIVES only, one gitleaks fingerprint per line, each with a
+# comment above it saying what the match is and why it is not a secret.
+#
+# Never a real leak. A real credential is rotated, then removed from history
+# (dj-asg-core/guidelines/incident-secret-exposed.md). Ignoring it
+# here would hide it while it is still valid and still in every clone.
+#
+# Write the fingerprint WITHOUT the leading commit SHA (`path:rule-id:line`):
+# that form applies to the working tree, the commit hook and the history scan
+# alike. gitleaks prints it with --verbose; strip the `<sha>:` if present.

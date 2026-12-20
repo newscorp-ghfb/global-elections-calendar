@@ -1,0 +1,128 @@
+# TEMPLATE. Copy to the target repo root as `.gitleaks.toml` (with the dot).
+# Part of the security floor, like ../hooks/base.pre-commit-config.yaml and
+# ../workflows/hooks.yml: every ASG repo gets it.
+#
+# Stored here without the dot on purpose: gitleaks reads `.gitleaks.toml` from
+# the directory it scans, so a real one in this tree would be applied to
+# dj-asg-core itself whenever someone scanned this folder.
+#
+# Where it is read: both gitleaks hooks, the commit hook and the manual
+# `gitleaks-history` hook that hooks.yml runs over the PR's commits, run from
+# the repo root without `--config`, and pick this file up from there. One
+# file, so the hook and CI cannot disagree.
+#
+# Default rules plus ASG rules for hardcoded passwords, in a password-named key
+# or in a URL's user:password@ part. The default `generic`
+# rule only fires on high-entropy values, so an ordinary database password
+# (a plain word plus a year) passes it — and that is the credential ASG code
+# most often contains.
+#
+# Ported from dj-anr-core templates/common/files/.gitleaks.toml.
+# A reviewed false positive goes in `.gitleaksignore` (../repo/gitleaksignore),
+# never a rule change here, and never for a real leak.
+
+[extend]
+useDefault = true
+
+# Default generic rule needs high entropy, so ordinary DB passwords slip through.
+# Flag any password-named key assigned a string literal, spaces in the value included,
+# incl. escaped quotes inside .ipynb JSON.
+[[rules]]
+id = "hardcoded-password-literal"
+description = "Password assigned as a string literal"
+regex = '''(?i)\b\w*(?:passw(?:or)?d|pwd)\w*\\?["']?\s*[:=]\s*[rbuf]?\\?["']([^"'\\\s,][^"'\\\r\n]{3,})\\?["']'''
+secretGroup = 1
+keywords = ["password", "passwd", "pwd"]
+
+[[rules.allowlists]]
+description = "Placeholders, not real secrets"
+regexTarget = "secret"
+regexes = [
+  '''^\{.*\}$''',                  # {password}, {{ jinja }}
+  '''^<.*>$''',                    # <changeme>
+  '''^\$\{[^}]+\}$''',             # ${DB_PASSWORD}, ${DB_PASSWORD:-}
+  '''^\$\{\{[^}]+\}\}$''',         # ${{ secrets.DB_PASSWORD }}
+  '''^\$[A-Z_][A-Z0-9_]*$''',      # $DB_PASSWORD (upper case only: "$" plus a lower-case word can be a real password)
+  '''^\$\([^)]+\)$''',             # $(command)
+  '''^\*+$''',
+  '''(?i)^(changeme|password|xxx+|your[_-]?password|redacted)$''',
+]
+
+# Config files also take unquoted values: a KEY=value line in .env, a key: value line in YAML.
+# The value runs to the end of the line or to a " #" comment. Not a quote (the rule above), and not
+# YAML syntax ({ [ | > & * !): flow collections, block scalars, anchors, aliases and tags.
+[[rules]]
+id = "hardcoded-password-unquoted"
+description = "Password assigned an unquoted value in a config file"
+regex = '''(?im)\b\w*(?:passw(?:or)?d|pwd)\w*[ \t]*[:=][ \t]*([^\s"'#{\[|>&*!](?:\S|[ \t]+[^\s#])*)[ \t]*(?:#[^\r\n]*)?\r?$'''
+path = '''(?i)(?:^|/)(?:\.env[^/]*|[^/]+\.(?:ya?ml|properties|ini|toml|cfg|conf))$'''
+secretGroup = 1
+keywords = ["password", "passwd", "pwd"]
+
+[[rules.allowlists]]
+description = "Placeholders and file references, not real secrets"
+regexTarget = "secret"
+regexes = [
+  '''^.{1,3}$''',
+  '''^\{.*\}$''',
+  '''^<.*>$''',
+  '''^\$\{[^}]+\}$''',
+  '''^\$\{\{[^}]+\}\}$''',
+  '''^\$[A-Z_][A-Z0-9_]*$''',
+  '''^\$\([^)]+\)$''',
+  '''^\*+$''',
+  '''(?i)^(changeme|password|xxx+|your[_-]?password|redacted|true|false|null|none|~)$''',
+]
+
+[[rules.allowlists]]
+description = "Keys that name a password's file, variable or policy, not the password"
+regexTarget = "match"
+regexes = [
+  '''(?i)(?:passw(?:or)?d|pwd)[_-]?(?:file|path|env|var|policy|length|min|max)\w*[ \t]*[:=]''',
+]
+
+# A password inside a URL's user:password@ part: DSNs, broker and HTTP URLs. The rules above need a
+# password-named key and the default ones a high-entropy value, so a URL with neither passes both. The
+# user may be empty (Redis). The value stops at whitespace, quotes, a backslash (escaped quotes in
+# .ipynb JSON), "/" or "@".
+[[rules]]
+id = "url-userinfo-password"
+description = "Password in a URL's user:password@ part"
+regex = '''(?i)\b[a-z][a-z0-9+.-]{1,30}://[^\s:/@'"]*:([^\s@/'"\\]{3,})@[^\s'"\\]+'''
+secretGroup = 1
+keywords = ["://"]
+
+[[rules.allowlists]]
+description = "Placeholders, not real secrets"
+regexTarget = "secret"
+regexes = [
+  '''^\{.*\}$''',
+  '''^<.*>$''',
+  '''^\$\{[^}]+\}$''',
+  '''^\$\{\{[^}]+\}\}$''',
+  '''^\$[A-Z_][A-Z0-9_]*$''',
+  '''^\$\([^)]+\)$''',
+  '''^%\([^)]+\)s$''',             # %(password)s, Python %-format
+  '''^\*+$''',
+  '''(?i)^(changeme|pass|password|secret|xxx+|your[_-]?password|redacted)$''',
+]
+
+[[rules.allowlists]]
+description = "An image pinned by digest (docker://image:tag@sha256:...): the tag is not a password"
+regexTarget = "match"
+regexes = [
+  '''@sha(?:256|512):''',
+]
+
+# Repo-specific (added at onboarding, reviewed by the repo owner). Two byte-exact captures of public
+# third-party pages used as test fixtures. Neither holds a credential: the OSCE page is a <select>
+# whose 806 option values are 40-hex taxonomy ids (sourcegraph-access-token matches the shape), and
+# the Carter Center page has one page-level nonce (generic-api-key). Scoped to these two files and
+# these two rules: a re-capture of either file is covered, a secret anywhere else is not.
+[[allowlists]]
+description = "Captured third-party pages: hex option ids and a page nonce, not secrets"
+targetRules = ["sourcegraph-access-token", "generic-api-key"]
+paths = [
+  '''^tests/fixtures/osce/[^/]+/elections\.html$''',
+  '''^tests/fixtures/carter/[^/]+/observed\.html$''',
+]

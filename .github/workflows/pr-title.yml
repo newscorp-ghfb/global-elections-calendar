@@ -1,0 +1,80 @@
+# TEMPLATE. Copy to the target repo as .github/workflows/pr-title.yml.
+# This is the "PR title rules" option.
+#
+# The branch carries the type; the PR title has to agree with it, because the
+# title becomes the squash commit on main.
+#   branch  feat/add-retry-logic  ->  title  feat: add retry logic
+#
+# Dependabot PRs are one exception: their branch has no type, so only the
+# title's Conventional shape is checked. The same for an AI agent's branch,
+# agent/<slug> or copilot/<slug>. Release PRs are the other: the branch
+# release/vX.Y.Z needs the title "release: vX.Y.Z" exactly.
+#
+# Pushing this file needs a token with the `workflow` scope. Without it the push
+# is rejected and nothing else explains why — see
+# repo-onboarding/references/gh-setup.md.
+#
+# Why: dj-asg-core/guidelines/commit-standards.md
+name: pr-title
+
+on:
+  pull_request:
+    types: [opened, edited, reopened, synchronize]
+
+permissions: {}
+
+jobs:
+  pr-title:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check PR title against branch name
+        env:
+          TITLE: ${{ github.event.pull_request.title }}
+          BRANCH: ${{ github.event.pull_request.head.ref }}
+          AUTHOR: ${{ github.event.pull_request.user.login }}
+        run: |
+          types='feat|fix|chore|docs|refactor|test|ci|build|perf|style|revert'
+          scope='(\([a-z0-9._/-]+\))?'   # optional Conventional Commit scope, e.g. feat(plugins):
+          if [[ "$AUTHOR" == "dependabot[bot]" ]]; then
+            # Dependabot names its own branches (dependabot/github_actions/...),
+            # so there is no type in the branch to match. dependabot.yml sets
+            # the `ci` prefix; check only that the title is Conventional.
+            if [[ ! "$TITLE" =~ ^($types)${scope}:\ .+$ ]]; then
+              echo "::error::Dependabot PR title must be '<type>: <summary>' (set commit-message.prefix in .github/dependabot.yml), got '$TITLE'"
+              exit 1
+            fi
+          elif [[ "$BRANCH" =~ ^release/(v[0-9]+\.[0-9]+\.[0-9]+)$ ]]; then
+            # A release PR: the version in the branch is the version in the
+            # title, and the title becomes the squash commit the tag goes on.
+            v="${BASH_REMATCH[1]}"
+            if [[ "$TITLE" != "release: $v" ]]; then
+              echo "::error::PR title must be 'release: $v' to match branch '$BRANCH', got '$TITLE'"
+              exit 1
+            fi
+          elif [[ "$BRANCH" =~ ^(agent|copilot)/.+$ ]]; then
+            # An AI agent's branch (agent/<slug>, or the Copilot coding
+            # agent's copilot/<slug>) has no type either: the title picks it.
+            if [[ ! "$TITLE" =~ ^($types)${scope}:\ .+$ ]]; then
+              echo "::error::PR title must be '<type>[(<scope>)]: <summary>' for an agent branch ('$BRANCH'), got '$TITLE'"
+              exit 1
+            fi
+          elif [[ "$BRANCH" =~ ^($types)/([A-Z][A-Z0-9]*-[0-9]+)/.+$ ]]; then
+            # A branch with an issue key, <type>/<KEY>/<description> (GH-12,
+            # a Jira key): optional, but when it is there the title ends in it.
+            type="${BASH_REMATCH[1]}" key="${BASH_REMATCH[2]}"
+            if [[ ! "$TITLE" =~ ^${type}${scope}:\ .+\ \(${key}\)$ ]]; then
+              echo "::error::PR title must be '${type}[(<scope>)]: <summary> (${key})' to match branch '$BRANCH', got '$TITLE'"
+              exit 1
+            fi
+          elif [[ "$BRANCH" =~ ^($types)/.+$ ]]; then
+            # The title's type must match the branch's; the scope is optional.
+            type="${BASH_REMATCH[1]}"
+            if [[ ! "$TITLE" =~ ^${type}${scope}:\ .+$ ]]; then
+              echo "::error::PR title must be '${type}[(<scope>)]: <summary>' to match branch '$BRANCH', got '$TITLE'"
+              exit 1
+            fi
+          else
+            echo "::error::Branch '$BRANCH' must be <type>/<description> (e.g. feat/add-retry-logic), <type>/<KEY>/<description>, agent/<slug> or release/vX.Y.Z"
+            exit 1
+          fi
+          echo "OK: '$TITLE'"

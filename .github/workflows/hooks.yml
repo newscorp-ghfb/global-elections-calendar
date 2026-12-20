@@ -1,0 +1,117 @@
+# TEMPLATE. Copy to the target repo as .github/workflows/hooks.yml.
+#
+# NOT OPTIONAL — part of the floor, like ../hooks/base.pre-commit-config.yaml.
+# Every ASG repo gets it, and the `hooks` job is a REQUIRED status check
+# (../github/rulesets/main-only-pr.json, applied by ../github/apply.sh).
+#
+# What it is for: the commit hooks in .pre-commit-config.yaml only run on a
+# machine where somebody ran `prek install`, and `--no-verify` or `SKIP=` turn
+# them off without leaving a trace. This job runs the same file, with the same
+# pinned hook revs, on GitHub for every PR — over every tracked file, not just
+# the staged ones. Whether a dev installed the hooks, or ran `prek` by hand,
+# then changes only how early they hear about a problem, never whether the
+# problem reaches `main`. It replaces the old optional lint.yml, which re-ran
+# ruff and sqruff with separately pinned copies that could drift from the hook.
+#
+# It is also the secret gate (in older repos it replaced secrets.yml). The `gitleaks`
+# hook scans the *staged* diff, and in CI nothing is staged, so in the first
+# step it scans nothing and still prints "Passed". The second step runs the
+# manual-stage `gitleaks-history` hook over every commit of the PR
+# (`<base sha>..HEAD`), not just its end state: a secret committed and deleted
+# again inside the PR was still pushed. main's history passed the same scan on
+# the way in, so it is not rescanned. The whole tree and its full history are
+# scanned once, when a repo is onboarded (repo-onboarding SKILL.md §2 and §5).
+#
+# What it does NOT cover, and what does instead:
+#   - The commit-message hook. It runs at the commit-msg stage, which
+#     `prek run` does not trigger. The PR title is what reaches `main`, and
+#     pr-title.yml checks it.
+#   - The branch name. There is no hook for it: the branch-naming ruleset
+#     rejects a bad name at the push, and pr-title.yml checks it on the PR.
+#
+# Security properties — keep all of them when adapting this file:
+#   - `pull_request`, never `pull_request_target`. This job runs code from the
+#     PR (every `repo: local` hook's `entry:`), and pull_request gives that code
+#     a read-only token and no repository secrets, including on fork PRs.
+#     pull_request_target would hand the same code a write token.
+#   - `permissions: contents: read` and `persist-credentials: false`: nothing
+#     here pushes, so no token is left in .git/config for a hook to find.
+#   - No `secrets.*` anywhere. The job needs none, and adding one makes PR
+#     code a path to it.
+#   - prek is pinned (PREK below), the hooks by their `rev:`, and the actions
+#     by commit SHA. A tag is mutable; `@v4` means "whoever controls that tag
+#     runs code in our CI". The trailing comment names the version.
+#   - Never set UV_INSECURE_HOST here. It is a local Zscaler workaround on a
+#     laptop (commit-standards.md, Troubleshooting); GitHub's runners have a
+#     normal TLS path and need no exception.
+#
+# The limit worth knowing: this runs the PR's OWN .pre-commit-config.yaml. A PR
+# that deletes a hook also deletes it from this check, and it passes. That is a
+# review question, not a CI one — and the reason repo-audit compares every
+# repo's config against the template (HOOK-2 to HOOK-11).
+#
+# Why: dj-asg-core/guidelines/commit-standards.md
+name: hooks
+
+on:
+  pull_request:
+    # edited: a PR retargeted to another base needs a fresh run, and a new
+    # base changes the secret scan's range.
+    types: [opened, edited, reopened, synchronize]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: hooks-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  hooks:
+    name: hooks
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      # Moves with PREK_VERSION in dj-asg-core's
+      # plugins/asg-dev/skills/repo-onboarding/scripts/bootstrap.sh
+      # and the prek pin in templates/README.md.
+      PREK: uvx prek@0.5.5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          # The PR's commits and its base, for the secret scan's range. The
+          # default shallow clone has only the merge commit.
+          fetch-depth: 0
+
+      - uses: astral-sh/setup-uv@1c37ad07a6a961277cf70c0d37d6f313000f5884 # v10.3.0
+
+      # Hook environments, keyed by the config: a changed rev or a new hook
+      # gets a fresh cache. A PR can only write a cache under its own ref, so
+      # it cannot plant one that main or another PR would read.
+      - uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: ~/.cache/prek
+          key: prek-${{ runner.os }}-${{ hashFiles('.pre-commit-config.yaml') }}
+
+      - name: Run every hook on every tracked file
+        # if applicable, you can decide which hooks this CI run skips, and say why.
+        run: $PREK run --all-files --show-diff-on-failure
+
+      # Every commit of the PR, not just its result. Reads the committed
+      # .gitleaks.toml and .gitleaksignore, like the commit hook; --redact
+      # keeps the value out of the log, which all of ASG can read.
+      - name: Scan the PR's commits for secrets
+        env:
+          GITLEAKS_LOG_OPTS: ${{ github.event.pull_request.base.sha }}..HEAD
+        run: $PREK run --hook-stage manual gitleaks-history
+
+      - name: What a failure here means
+        if: failure()
+        run: |
+          echo "::notice::A commit hook failed on this PR. Reproduce it locally with: prek run --all-files"
+          echo "::notice::If it passes for you, run 'prek install' in this clone: your commits are not being checked."
+          echo "::notice::nbstripout and sqruff rewrite files. The diff above is the change they want; apply it, commit, push."
+          echo "::notice::A gitleaks finding: do NOT just delete the line and push again. If the value was ever"
+          echo "::notice::real it is in this branch's history and must be rotated: dj-asg-core/guidelines/incident-secret-exposed.md"
+          echo "::notice::Why each hook exists: dj-asg-core/guidelines/commit-standards.md"
