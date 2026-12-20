@@ -1,0 +1,70 @@
+// Copied from dj-asg-core v0.8.0 templates/repo biome config and adapted for this repo
+// (a Chrome extension plus Python scraper, not Apps Script).
+// Paired with the javascript-biome hook in .pre-commit-config.yaml.
+//
+// `.jsonc`, not `biome.json`: this file needs comments, and the base hooks run
+// `check-json` on every `*.json`, which rejects them.
+//
+// Lint only. The formatter and assist (import sorting) are off, so the commit
+// hook reports and never rewrites.
+{
+  "$schema": "https://biomejs.dev/schemas/2.5.15/schema.json",
+  // Respect .gitignore, so generated and vendored files stay out of lint.
+  "vcs": { "enabled": true, "clientKind": "git", "useIgnoreFile": true },
+  "files": {
+    "includes": [
+      "**",
+      "!**/node_modules",
+      "!**/dist",
+      "!**/build",
+      "!**/.venv",
+      "!**/coverage",
+      // Byte-exact captures of third-party pages (see each folder's PROVENANCE.md
+      // and .gitattributes). They are test inputs, not our code: editing them
+      // to satisfy a linter would invalidate the tests.
+      "!**/tests/fixtures"
+    ]
+  },
+  "formatter": { "enabled": false },
+  "assist": { "enabled": false },
+  // The extension and its test fakes call the Chrome extension API.
+  "javascript": { "globals": ["chrome"] },
+  "linter": {
+    "enabled": true,
+    "rules": {
+      "preset": "recommended",
+      "correctness": { "noUndeclaredVariables": "error" }
+    }
+  },
+  "overrides": [
+    // ---- Accepted lint debt ------------------------------------------------
+    // Style and accessibility findings that were already in the shipped
+    // extension when the ASG hooks were added (onboarding, 2026-12). They are
+    // switched off here, per rule and only for these paths, so the first PR
+    // does not change code that is already published. Fix a rule's findings
+    // when you next touch the file, then delete its line. New code elsewhere
+    // is held to the full recommended preset.
+    {
+      "includes": ["extension/**", "tests/support/**"],
+      "linter": {
+        "rules": {
+          "a11y": {
+            "useButtonType": "off",
+            "noSvgWithoutTitle": "off",
+            "noRedundantRoles": "off"
+          },
+          "style": {
+            "useTemplate": "off",
+            "noDescendingSpecificity": "off"
+          },
+          "complexity": {
+            "useOptionalChain": "off",
+            "noImportantStyles": "off"
+          },
+          "suspicious": { "useIterableCallbackReturn": "off" },
+          "correctness": { "noUnusedFunctionParameters": "off" }
+        }
+      }
+    }
+  ]
+}
