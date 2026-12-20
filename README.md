@@ -166,6 +166,28 @@ the failure email reaches its readers.
   whether the day's data is healthy (`verdict.json`'s green or red) comes from the scrape job. A
   compromised scrape could call a valid feed green; it cannot commit an invalid one.
 
+## Repository protection
+
+This repo follows the ASG repo standard (hooks, `hooks` and `pr-title` workflows, squash-only
+merges, the `branch-naming` and `release-tags` rulesets) with one deliberate exception: `main` is
+**not** PR-only.
+
+The daily `publish` job commits `elections.json`, `status.json` and `HEALTH.md` straight to `main`,
+and the published extension reads the feed from
+`https://raw.githubusercontent.com/newscorp-ghfb/global-elections-calendar/main/elections.json`.
+The standard `main-only-pr` ruleset would reject that push, and GitHub does not accept the GitHub
+Actions app as a bypass actor on a repository ruleset (the API answers HTTP 422). So `main-only-pr`
+here holds only `deletion` and `non_fast_forward`: `main` cannot be deleted or force-pushed, and the
+publish job's plain pushes still go through. `hooks` and `pr-title` run on every PR but are not
+required checks.
+
+- **Do not re-run the ASG `apply.sh` script on this repo.** It restores the standard PR-only
+  `main-only-pr` and the required checks, and the next scheduled publish fails.
+- Ruleset and settings changes go through the `dj_asg_admin` team. Work still goes through PRs by
+  convention (`start-work`, then `open-pr`), so the hooks run on it.
+- Moving the feed or the repo name is a migration: installed extensions keep reading the URL above
+  until a new store version ships.
+
 ## Updating dependencies
 
 Edit `requirements.in` (runtime) or `requirements-dev.in` (development),
