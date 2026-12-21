@@ -38,4 +38,17 @@
 #   owner: ops
 #   acknowledged_at: 2026-10-20T11:00:00Z
 #   expires_at: 2026-10-26T12:00:00Z
-[]
+# 2026-12-21: ElectionGuide's anticipated view had one claim of its own (Dominica, 2026-12-16)
+# that now sits on the past view; the source total did not change (227 claims). Without this
+# entry the quarantine kept ElectionGuide on its 2026-11-28 data.
+- source: electionguide
+  reason: sudden_drop
+  scope: {stage: snapshot, year: null, page: anticipated}
+  explanation: >-
+    The one claim that only the anticipated view had (Dominica, 2026-12-16) moved to the past
+    view. The source total is unchanged (227 claims), so no source data was lost.
+  owner: Mogzauri14
+  acknowledged_at: 2026-12-21T15:30:00Z
+  expires_at: 2026-12-28T15:30:00Z
+  accept_units_seen_min: 100
+  accept_claims_min: 0
