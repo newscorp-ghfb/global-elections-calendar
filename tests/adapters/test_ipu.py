@@ -357,6 +357,61 @@ def test_broken_pages_get_an_outcome_never_units() -> None:
         assert _detail(body) == ("layout_not_recognised", detail)
 
 
+HEAD_RENAMED = tuple(
+    "Designation of members" if h == "Principal mode of designation of members" else h
+    for h in HEAD
+)
+DEC_WINDOW = window_for(datetime(2026, 12, 21, tzinfo=UTC))
+
+
+def test_the_renamed_designation_column_parses_like_the_old_one() -> None:
+    """IPU renamed the column in December 2026; only its text changed."""
+    rows = [ipu_row(), ipu_row(designation="Indirectly elected")]
+    old = parse(page_of(ipu_page(rows)))
+    new = parse(page_of(ipu_page(rows, HEAD_RENAMED)))
+    assert new.coverage[0].outcome == "ok"
+    assert [(u.outcome, u.reason) for u in new.units] == [(u.outcome, u.reason) for u in old.units]
+    assert [c.indirect for c in new.claims] == [False, True]
+    assert [c.indirect for c in new.claims] == [c.indirect for c in old.claims]
+
+
+def test_the_december_2026_page_parses() -> None:
+    body = fixture("ipu", "elections.html", "2026-12-21")
+    raw = page_of(body)
+    res = Ipu().parse(raw, DEC_WINDOW, REGISTRIES)
+    report = check(raw, res)
+    assert report.ok and res.reasons == ()
+    assert res.coverage[0].outcome == "ok"
+    assert report.outcomes == {"parsed": 234, "partial": 0, "unparsed": 4, "ignored": 41}
+    assert report.ignored_reasons == {
+        "inactive_chamber": 7,
+        "appointed_chamber": 28,
+        "no_expected_date": 6,
+    }
+    assert len(res.units) == 279 and len(res.claims) == 234
+
+
+def test_an_unknown_designation_header_is_still_a_changed_layout() -> None:
+    head = tuple("Mode of designation" if h == HEAD[4] else h for h in HEAD)
+    assert _detail(ipu_page([ipu_row()], head)) == ("layout_not_recognised", DETAIL_NO_TABLE)
+
+
+def test_a_layout_problem_under_the_new_header_text_is_reported_as_it_is() -> None:
+    repeated = (*HEAD_RENAMED, "Designation of members")
+    assert _detail(ipu_page([ipu_row()], repeated)) == (
+        "layout_not_recognised",
+        "repeated header: designation of members",
+    )
+    text = ipu_page([ipu_row()], HEAD_RENAMED).decode()
+    table = text[text.index("<table>") : text.index("</table>") + 8]
+    doubled = text.replace(table, table + table).encode()
+    assert _detail(doubled) == (
+        "layout_not_recognised",
+        "2 tables with headers country, chamber, designation of members, "
+        "expected date of next elections",
+    )
+
+
 def test_download_failures_keep_their_own_outcome() -> None:
     body = fixture("ipu", "elections.html", "2026-10-18")
     res = parse(raw_pages("ipu", [(REQUEST, result(body, status=302, url=URL))]))
@@ -382,7 +437,8 @@ def test_requests_and_fetch() -> None:
 def test_ledger_count_rule_matches_adapter_headers() -> None:
     rule = COUNT_RULES["ipu"]
     assert isinstance(rule, HeaderTableRowsRule)
-    assert rule.headers == frozenset(ipu.HEADERS)
+    assert rule.headers == frozenset(ipu.COMMON_HEADERS)
+    assert rule.any_of == frozenset(ipu.DESIGNATION_HEADERS)
 
 
 def test_ok_parse_with_two_spans_is_date_unparsed() -> None:

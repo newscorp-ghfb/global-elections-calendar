@@ -636,6 +636,33 @@ def test_header_table_rows_on_synthetic_pages() -> None:
     assert discover(rule, spaced.encode()) == ("r1",)
 
 
+def test_header_table_rows_accept_any_of_several_header_texts() -> None:
+    """One column may carry either of two header texts (IPU renamed one in December 2026)."""
+    rule = HeaderTableRowsRule(frozenset({"date"}), any_of=frozenset({"old name", "new name"}))
+    assert discover(rule, header_page(header_table("Date|Old name", 2))) == ("r1", "r2")
+    assert discover(rule, header_page(header_table("Date|New name", 2))) == ("r1", "r2")
+    assert discover(rule, header_page(header_table("Date|Other name", 2))) is None
+    assert discover(rule, header_page(header_table("Date", 2))) is None
+    # the required header still has to be there, and the alternative must not repeat
+    assert discover(rule, header_page(header_table("New name|Other", 2))) is None
+    assert discover(rule, header_page(header_table("Date|New name|New name", 2))) is None
+    assert discover(rule, header_page(header_table("Date|Old name|Old name", 2))) is None
+    # two such tables are no layout, whichever text each carries
+    two = header_page(header_table("Date|Old name", 1), header_table("Date|New name", 1))
+    assert discover(rule, two) is None
+    # without any_of nothing changes
+    plain = HeaderTableRowsRule(frozenset({"date"}))
+    assert discover(plain, header_page(header_table("Date|Other name", 2))) == ("r1", "r2")
+
+
+def test_the_december_2026_ipu_page_is_counted() -> None:
+    rule = COUNT_RULES["ipu"]
+    found = discover(rule, fixture("ipu", "elections.html", "2026-12-21"))
+    assert found is not None and (len(found), found[0], found[-1]) == (279, "r1", "r279")
+    old = discover(rule, fixture("ipu", "elections.html", "2026-10-18"))
+    assert old is not None and len(old) == 281
+
+
 def test_link_table_cells_on_synthetic_pages() -> None:
     rule = LinkTableCellsRule(r"EOM .+ \d{4}")
     link = '<a href="/x">EOM Peru 2026</a>'
