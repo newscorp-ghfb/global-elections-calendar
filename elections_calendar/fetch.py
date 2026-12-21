@@ -88,6 +88,7 @@ _CHALLENGE = re.compile(
 # key would ("?dG9rZW4=").
 SAFE_QUERY_KEYS = frozenset({
     "action", "page", "prop", "format", "formatversion", "maxlag",  # Wikipedia API; NDI page
+    "disabletoc",  # Wikipedia API: no Contents box in the parsed page
     "menuno", "option",  # A-WEB
     "table_id", "target_action",  # EISA
 })  # fmt: skip
