@@ -432,9 +432,15 @@ def test_load_known_issues(tmp_path: Path) -> None:
     assert [r.detail for r in result.problems] == [NOT_VALID]
 
 
-def test_repository_file_is_empty_and_valid() -> None:
+def test_repository_file_is_valid() -> None:
+    """The file is edited by hand; a typo gives ``ack_invalid`` in a live run and a red verdict.
+
+    It may hold entries (an ``accept_drop`` is the way out of a quarantine), so this checks that
+    every one is valid, not that the list is empty. Expiry is not part of validity.
+    """
     path = Path(__file__).resolve().parents[2] / "known_issues.yml"
-    assert load_known_issues(path, now=NOW) == KnownIssues((), ())
+    issues = load_known_issues(path, now=datetime.now(UTC))
+    assert issues.problems == ()
 
 
 @pytest.mark.parametrize("year", [1900, 2199])
@@ -455,3 +461,4 @@ def test_the_floor_cap_is_valid() -> None:
     assert result.problems == ()
     (only,) = result.entries
     assert (only.units_seen_min, only.claims_min) == (1_000_000, 1_000_000)
+
