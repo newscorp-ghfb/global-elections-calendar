@@ -102,7 +102,7 @@ def test_requests_cover_both_kinds_for_every_window_year() -> None:
     ]
     assert reqs[0].url == (
         "https://en.wikipedia.org/w/api.php?action=parse&page=2026_national_electoral_calendar"
-        "&prop=text%7Crevid&format=json&formatversion=2&maxlag=5"
+        "&prop=text%7Crevid&format=json&formatversion=2&maxlag=5&disabletoc=1"
     )
     assert reqs[3].url.startswith("https://en.wikipedia.org/w/api.php?action=parse&page=2027_local_")
     rule = COUNT_RULES["wikipedia"]
@@ -341,6 +341,25 @@ def test_layout_needs_a_month_heading_a_parser_output_and_ids() -> None:
         assert not of(res)
     ok = one_page(text_of(f'<div class="mw-parser-output"><h2 id="January">January</h2>{ul}</div>'))
     assert ok.coverage[0].outcome == "ok" and len(of(ok)) == 1
+
+
+def test_every_request_asks_mediawiki_to_leave_the_contents_box_out() -> None:
+    """The API's default output carries a TOC whose own <h2 id="mw-toc-heading"> fails the layout
+    check on every page (all four pages went layout_not_recognised in December 2026)."""
+    assert all("&disabletoc=1" in r.url for r in Wikipedia().requests(WINDOW))
+
+
+def test_the_contents_box_heading_is_a_layout_change_not_a_month() -> None:
+    """Why the request needs ``disabletoc``: the TOC heading is an h2 that is no month section."""
+    ul = "<ul><li>5 January: Sweden, Parliament</li></ul>"
+    toc = (
+        '<div id="toc" class="toc"><div class="toctitle" lang="en" dir="ltr">'
+        '<h2 id="mw-toc-heading">Contents</h2></div><ul><li>January</li></ul></div>'
+    )
+    html = f'<div class="mw-parser-output">{toc}<h2 id="January">January</h2>{ul}</div>'
+    data = {"parse": {"title": TITLE, "revid": 7, "text": html}}
+    res = one_page(json.dumps(data).encode())
+    assert res.coverage[0].outcome == "layout_not_recognised"
 
 
 def test_a_data_table_in_a_calendar_section_is_not_valid_empty() -> None:

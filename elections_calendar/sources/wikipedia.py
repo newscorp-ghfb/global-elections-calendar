@@ -417,7 +417,9 @@ class Wikipedia:
             PageRequest(
                 f"{kind}-{year}",
                 f"https://en.wikipedia.org/w/api.php?action=parse&page={year}_{kind}_electoral_calendar"
-                "&prop=text%7Crevid&format=json&formatversion=2&maxlag=5",
+                # disabletoc: the API's default output carries a Contents box whose own h2 fails
+                # the layout check in _parse_body (December 2026, all four pages)
+                "&prop=text%7Crevid&format=json&formatversion=2&maxlag=5&disabletoc=1",
                 year,
                 mediawiki=True,
                 link=f"https://en.wikipedia.org/wiki/{year}_{kind}_electoral_calendar",

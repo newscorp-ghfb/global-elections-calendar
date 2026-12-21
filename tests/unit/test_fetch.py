@@ -486,7 +486,7 @@ def test_outcome_for(exc: Exception, expected: tuple[str, bool]) -> None:
 
 WIKIPEDIA_API = (
     "https://en.wikipedia.org/w/api.php?action=parse&page=2026_national_electoral_calendar"
-    "&prop=text|revid&format=json&formatversion=2&maxlag=5"
+    "&prop=text|revid&format=json&formatversion=2&maxlag=5&disabletoc=1"
 )
 EISA_TABLE = (
     "https://www.eisa.org/wp-admin/admin-ajax.php?action=wp_ajax_ninja_tables_public_action"
