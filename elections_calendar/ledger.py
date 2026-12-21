@@ -63,9 +63,14 @@ class SectionItemsRule:
 class HeaderTableRowsRule:
     """Units are the body rows (``r1``, ...) of the one table whose ``thead`` has every one of
     ``headers`` (casefolded header texts); each must occur exactly once in it.
+
+    ``any_of`` names texts for one more column that a source has carried under different
+    headers: if it is not empty the ``thead`` must also have at least one of them, and each of
+    them that it has must occur exactly once.
     """
 
     headers: frozenset[str]
+    any_of: frozenset[str] = frozenset()
 
 
 @dataclass(frozen=True, slots=True)
@@ -131,14 +136,9 @@ COUNT_RULES: Mapping[str, CountRule] = {
     "aweb": HeaderTableRowsRule(frozenset({"country", "election", "date"})),
     "eisa": JsonListRule(frozenset({"calendar"})),
     "ipu": HeaderTableRowsRule(
-        frozenset(
-            {
-                "country",
-                "chamber",
-                "principal mode of designation of members",
-                "expected date of next elections",
-            }
-        )
+        frozenset({"country", "chamber", "expected date of next elections"}),
+        # IPU renamed the designation column in December 2026
+        any_of=frozenset({"principal mode of designation of members", "designation of members"}),
     ),
     "carter": HeadingTablesRule(
         (("elections monitored by the carter center", "monitored"), ("expert missions", "expert"))
@@ -331,8 +331,15 @@ def _header_rows(rule: HeaderTableRowsRule, body: bytes) -> tuple[str, ...] | No
         parser.close()
     except (ValueError, RecursionError):
         return None
-    hits = [t for t in parser.done if rule.headers <= set(t.heads)]
-    if len(hits) != 1 or any(hits[0].heads.count(h) != 1 for h in rule.headers):
+    hits = [
+        t
+        for t in parser.done
+        if rule.headers <= set(t.heads) and (not rule.any_of or rule.any_of & set(t.heads))
+    ]
+    if len(hits) != 1:
+        return None
+    heads = hits[0].heads
+    if any(heads.count(h) != 1 for h in rule.headers | (rule.any_of & set(heads))):
         return None
     if hits[0].head_rows != 1 or hits[0].head_td or hits[0].head_span:
         return None

@@ -38,12 +38,15 @@ from elections_calendar.window import Window
 
 URL = "https://data.ipu.org/elections/"
 HOSTS = ("data.ipu.org",)
-HEADERS = (
-    "country",
-    "chamber",
-    "principal mode of designation of members",
-    "expected date of next elections",
+COMMON_HEADERS = ("country", "chamber", "expected date of next elections")
+# IPU renamed this column in December 2026 (to the second text); the old text is kept so that
+# the October captures and a revert both still parse. The first text found is used.
+DESIGNATION_HEADERS = ("principal mode of designation of members", "designation of members")
+HEADER_SETS = tuple(
+    ("country", "chamber", designation, "expected date of next elections")
+    for designation in DESIGNATION_HEADERS
 )
+_NO_TABLE = "0 tables"
 _INACTIVE = re.compile(r"\((?:suspended|dissolved)\)$", re.IGNORECASE)
 _EVENT = re.compile(r"/parliament/[A-Z]{2}/([A-Z]{2}-[A-Z]{2}\d{2})/")
 _YEARS = 10
@@ -65,10 +68,20 @@ class Ipu:
         )
 
     def _parse_page(self, page: RawPage, window: Window, registries: Registries) -> PageParse:
-        layout = one_header_table(page.result.text(), HEADERS)
-        if isinstance(layout, str):
-            return PageParse("layout_not_recognised", detail=layout)
+        text = page.result.text()
+        failures: list[str] = []
+        for headers in HEADER_SETS:
+            layout = one_header_table(text, headers)
+            if not isinstance(layout, str):
+                break
+            failures.append(layout)
+        else:
+            # report the first problem that is more than "no such table" (a repeated header, two
+            # tables, ...); with none, the first set's wording
+            detail = next((f for f in failures if not f.startswith(_NO_TABLE)), failures[0])
+            return PageParse("layout_not_recognised", detail=detail)
         table, cols, rows = layout
+        cols["designation"] = cols.pop(headers[2])
         parsed = PageParse("ok")
         beside = dated_text_beside(table)
         if beside is not None:
@@ -103,7 +116,7 @@ class Ipu:
             return
         country = texts[cols["country"]]
         chamber = texts[cols["chamber"]]
-        designation = texts[cols["principal mode of designation of members"]]
+        designation = texts[cols["designation"]]
         mode = designation.casefold()
         if _INACTIVE.search(chamber):
             unit("ignored", "inactive_chamber")
