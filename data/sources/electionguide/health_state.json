@@ -1,4 +1,6 @@
 {
- "last_absent_at": {},
+ "last_absent_at": {
+  "sudden_drop|snapshot||anticipated": "2026-12-22T00:10:18.887995Z"
+ },
  "reset_at": null
 }

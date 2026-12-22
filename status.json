@@ -1,72 +1,18 @@
 {
  "schema_version": 1,
- "attempt_id": "20261221T001338Z-50698166859",
- "attempt_at": "2026-12-21T00:13:38.792995Z",
+ "attempt_id": "20261222T001018Z-50930998649",
+ "attempt_at": "2026-12-22T00:10:18.887995Z",
  "trigger": "schedule",
- "code_sha": "c9aeeced99939ea98b2831643cdb4cb6cacb6253",
+ "code_sha": "b8f6aef3c16f3dc389be9f808f0856ae1d14f0bc",
  "outcome": "published",
  "severity": "error",
  "reasons": [
   {
-   "source": "electionguide",
-   "code": "sudden_drop",
-   "level": "warning",
-   "text": "anticipated: claims fell from 1 to 0 (candidate: units 100, claims 0)",
-   "page": "anticipated",
-   "year": null,
-   "acknowledged": false
-  },
-  {
-   "source": "electionguide",
-   "code": "fallback_stale",
-   "level": "warning",
-   "text": "serving data fetched 2026-11-28T00:13:51.528746Z",
-   "page": null,
-   "year": null,
-   "acknowledged": false
-  },
-  {
-   "source": "wikipedia",
-   "code": "layout_not_recognised",
+   "source": "osce",
+   "code": "http_error",
    "level": "error",
-   "text": "national-2026",
-   "page": "national-2026",
-   "year": 2026,
-   "acknowledged": false
-  },
-  {
-   "source": "wikipedia",
-   "code": "layout_not_recognised",
-   "level": "error",
-   "text": "national-2027",
-   "page": "national-2027",
-   "year": 2027,
-   "acknowledged": false
-  },
-  {
-   "source": "wikipedia",
-   "code": "layout_not_recognised",
-   "level": "error",
-   "text": "local-2026",
-   "page": "local-2026",
-   "year": 2026,
-   "acknowledged": false
-  },
-  {
-   "source": "wikipedia",
-   "code": "layout_not_recognised",
-   "level": "error",
-   "text": "local-2027",
-   "page": "local-2027",
-   "year": 2027,
-   "acknowledged": false
-  },
-  {
-   "source": "wikipedia",
-   "code": "fallback_stale",
-   "level": "warning",
-   "text": "serving data fetched 2026-11-19T00:13:04.866749Z",
-   "page": null,
+   "text": "elections",
+   "page": "elections",
    "year": null,
    "acknowledged": false
   },
@@ -74,7 +20,7 @@
    "source": "wikipedia",
    "code": "unparsed_relevant",
    "level": "warning",
-   "text": "relevant units unparsed: 53",
+   "text": "relevant units unparsed: 26",
    "page": null,
    "year": null,
    "acknowledged": false
@@ -83,7 +29,7 @@
    "source": "wikipedia",
    "code": "partial_relevant",
    "level": "warning",
-   "text": "relevant units partly parsed: 64",
+   "text": "relevant units partly parsed: 76",
    "page": null,
    "year": null,
    "acknowledged": false
@@ -134,73 +80,73 @@
    "acknowledged": false
   }
  ],
- "serving_feed_sha256": "e6cafa1308ec78a3b0bf3bcbd55ef40198ac43ea6a57f76eb2a5bf9a5e087164",
- "serving_published_at": "2026-12-21T00:13:38.792995Z",
- "serving_generated_at": "2026-12-21T00:13:38.792995Z",
- "serving_content_id": "bdd11723fe2bc95241b9267c0547bdcbbf7f3736d38bea6128cdd7c1afa2502b",
+ "serving_feed_sha256": "b98272a91abe41d88b9b08b46f48bd09b0f7ee8cb55703ed417ee6a10c394e2f",
+ "serving_published_at": "2026-12-22T00:10:18.887995Z",
+ "serving_generated_at": "2026-12-22T00:10:18.887995Z",
+ "serving_content_id": "c6393b0a055b1e8c41078a643ae578d5c9debb383a66e84e95e04167eddd6249",
  "sources": [
   {
    "source": "electionguide",
    "name": "ElectionGuide",
-   "severity": "warning",
-   "using_fallback": true,
-   "served_fetched_at": "2026-11-28T00:13:51.528746Z"
+   "severity": "ok",
+   "using_fallback": false,
+   "served_fetched_at": "2026-12-22T00:10:19.926311Z"
   },
   {
    "source": "osce",
    "name": "OSCE/ODIHR",
-   "severity": "ok",
-   "using_fallback": false,
+   "severity": "error",
+   "using_fallback": true,
    "served_fetched_at": "2026-12-21T00:13:41.748228Z"
   },
   {
    "source": "wikipedia",
    "name": "Wikipedia",
-   "severity": "error",
-   "using_fallback": true,
-   "served_fetched_at": "2026-11-19T00:13:04.866749Z"
+   "severity": "warning",
+   "using_fallback": false,
+   "served_fetched_at": "2026-12-22T00:10:19.808986Z"
   },
   {
    "source": "ndi",
    "name": "NDI",
    "severity": "warning",
    "using_fallback": false,
-   "served_fetched_at": "2026-12-21T00:13:39.669568Z"
+   "served_fetched_at": "2026-12-22T00:10:20.603456Z"
   },
   {
    "source": "aweb",
    "name": "A-WEB",
    "severity": "warning",
    "using_fallback": false,
-   "served_fetched_at": "2026-12-21T00:13:41.071778Z"
+   "served_fetched_at": "2026-12-22T00:10:21.049675Z"
   },
   {
    "source": "eisa",
    "name": "EISA",
    "severity": "warning",
    "using_fallback": false,
-   "served_fetched_at": "2026-12-21T00:13:43.396549Z"
+   "served_fetched_at": "2026-12-22T00:10:23.632014Z"
   },
   {
    "source": "ipu",
    "name": "IPU",
    "severity": "warning",
    "using_fallback": false,
-   "served_fetched_at": "2026-12-21T00:13:43.265896Z"
+   "served_fetched_at": "2026-12-22T00:10:21.394221Z"
   },
   {
    "source": "carter",
    "name": "Carter Center",
    "severity": "ok",
    "using_fallback": false,
-   "served_fetched_at": "2026-12-21T00:13:42.030216Z"
+   "served_fetched_at": "2026-12-22T00:10:21.407599Z"
   },
   {
    "source": "eeas",
    "name": "EEAS",
    "severity": "ok",
    "using_fallback": false,
-   "served_fetched_at": "2026-12-21T00:13:42.374777Z"
+   "served_fetched_at": "2026-12-22T00:10:22.016700Z"
   }
  ],
  "acknowledged": []
