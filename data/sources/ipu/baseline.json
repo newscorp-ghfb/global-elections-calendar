@@ -1,7 +1,7 @@
 {
  "source": "ipu",
  "snapshot_id": "24a39d1c6b319b7f344d8fa914542881b9543c94d2d2bb737ef270a427a4d2e5",
- "fetched_at": "2026-12-22T00:10:21.394221Z",
+ "fetched_at": "2026-12-23T00:13:12.301276Z",
  "parser_version": "2.0",
  "registry_version": "18ca2c8621679c7c2596bcdc40ad45031d9ed6e33eb507d6319b2e94414bca7e",
  "scope": {
@@ -21,15 +21,15 @@
     "units_seen": 279,
     "revid": null,
     "detail": "",
-    "fetched_at": "2026-12-22T00:10:21.394221Z",
+    "fetched_at": "2026-12-23T00:13:12.301276Z",
     "download": {
      "outcome": "ok",
      "stage": "done",
      "http_status": 200,
      "final_url": "https://data.ipu.org/elections/",
      "content_type": "text/html; charset=UTF-8",
-     "bytes": 409687,
-     "elapsed_ms": 317,
+     "bytes": 409935,
+     "elapsed_ms": 275,
      "attempts": 1,
      "error_type": null,
      "error": null,
@@ -10558,12 +10558,6 @@
  "units_seen_history": [
   {
    "scope": "elections",
-   "fetched_at": "2026-11-22T00:11:27.826492Z",
-   "units_seen": 281,
-   "claims": 234
-  },
-  {
-   "scope": "elections",
    "fetched_at": "2026-11-23T00:13:53.436450Z",
    "units_seen": 281,
    "claims": 234
@@ -10739,6 +10733,12 @@
   {
    "scope": "elections",
    "fetched_at": "2026-12-22T00:10:21.394221Z",
+   "units_seen": 279,
+   "claims": 234
+  },
+  {
+   "scope": "elections",
+   "fetched_at": "2026-12-23T00:13:12.301276Z",
    "units_seen": 279,
    "claims": 234
   }

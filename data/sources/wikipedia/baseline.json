@@ -1,7 +1,7 @@
 {
  "source": "wikipedia",
- "snapshot_id": "1463d558f3a932161cf82d61f9ba9e473b9097f0ab7c1189d00cafc1080b8a48",
- "fetched_at": "2026-12-22T00:10:19.808986Z",
+ "snapshot_id": "b3cc86edf378fdbb7ec507a15c33aa176a2bd736e51729b3ca092f7ff34ccb05",
+ "fetched_at": "2026-12-23T00:13:10.900460Z",
  "parser_version": "2.0",
  "registry_version": "18ca2c8621679c7c2596bcdc40ad45031d9ed6e33eb507d6319b2e94414bca7e",
  "scope": {
@@ -21,15 +21,15 @@
     "units_seen": 118,
     "revid": 1392552734,
     "detail": "",
-    "fetched_at": "2026-12-22T00:10:19.808986Z",
+    "fetched_at": "2026-12-23T00:13:10.900460Z",
     "download": {
      "outcome": "ok",
      "stage": "done",
      "http_status": 200,
      "final_url": "https://en.wikipedia.org/w/api.php?action=parse&page=2026_national_electoral_calendar&prop=text%7Crevid&format=json&formatversion=2&maxlag=5&disabletoc=1",
      "content_type": "application/json; charset=utf-8",
-     "bytes": 209869,
-     "elapsed_ms": 271,
+     "bytes": 210207,
+     "elapsed_ms": 221,
      "attempts": 1,
      "error_type": null,
      "error": null,
@@ -43,19 +43,19 @@
     "url": "https://en.wikipedia.org/w/api.php?action=parse&page=2027_national_electoral_calendar&prop=text%7Crevid&format=json&formatversion=2&maxlag=5&disabletoc=1",
     "link": "https://en.wikipedia.org/wiki/2027_national_electoral_calendar",
     "outcome": "ok",
-    "unit_prefix": "wikipedia:national-2027@rev1392702738/",
+    "unit_prefix": "wikipedia:national-2027@rev1392822833/",
     "units_seen": 50,
-    "revid": 1392702738,
+    "revid": 1392822833,
     "detail": "",
-    "fetched_at": "2026-12-22T00:10:19.956638Z",
+    "fetched_at": "2026-12-23T00:13:11.011409Z",
     "download": {
      "outcome": "ok",
      "stage": "done",
      "http_status": 200,
      "final_url": "https://en.wikipedia.org/w/api.php?action=parse&page=2027_national_electoral_calendar&prop=text%7Crevid&format=json&formatversion=2&maxlag=5&disabletoc=1",
      "content_type": "application/json; charset=utf-8",
-     "bytes": 117248,
-     "elapsed_ms": 147,
+     "bytes": 117687,
+     "elapsed_ms": 110,
      "attempts": 1,
      "error_type": null,
      "error": null,
@@ -73,15 +73,15 @@
     "units_seen": 531,
     "revid": 1392705433,
     "detail": "",
-    "fetched_at": "2026-12-22T00:10:20.155031Z",
+    "fetched_at": "2026-12-23T00:13:11.172830Z",
     "download": {
      "outcome": "ok",
      "stage": "done",
      "http_status": 200,
      "final_url": "https://en.wikipedia.org/w/api.php?action=parse&page=2026_local_electoral_calendar&prop=text%7Crevid&format=json&formatversion=2&maxlag=5&disabletoc=1",
      "content_type": "application/json; charset=utf-8",
-     "bytes": 225342,
-     "elapsed_ms": 197,
+     "bytes": 225683,
+     "elapsed_ms": 161,
      "attempts": 1,
      "error_type": null,
      "error": null,
@@ -99,15 +99,15 @@
     "units_seen": 85,
     "revid": 1391460100,
     "detail": "",
-    "fetched_at": "2026-12-22T00:10:20.261880Z",
+    "fetched_at": "2026-12-23T00:13:11.236503Z",
     "download": {
      "outcome": "ok",
      "stage": "done",
      "http_status": 200,
      "final_url": "https://en.wikipedia.org/w/api.php?action=parse&page=2027_local_electoral_calendar&prop=text%7Crevid&format=json&formatversion=2&maxlag=5&disabletoc=1",
      "content_type": "application/json; charset=utf-8",
-     "bytes": 56415,
-     "elapsed_ms": 106,
+     "bytes": 56501,
+     "elapsed_ms": 63,
      "attempts": 1,
      "error_type": null,
      "error": null,
@@ -1298,7 +1298,7 @@
    "duplicate_of": null
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/January/li[1]",
+   "unit_id": "wikipedia:national-2027@rev1392822833/January/li[1]",
    "source": "wikipedia",
    "text": "16 January: Nigeria, President, Senate and House of Representatives",
    "outcome": "parsed",
@@ -1308,7 +1308,7 @@
    "duplicate_of": null
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/January/li[2]",
+   "unit_id": "wikipedia:national-2027@rev1392822833/January/li[2]",
    "source": "wikipedia",
    "text": "27 January: Kyrgyzstan, President",
    "outcome": "parsed",
@@ -1318,7 +1318,7 @@
    "duplicate_of": null
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/February/li[1]",
+   "unit_id": "wikipedia:national-2027@rev1392822833/February/li[1]",
    "source": "wikipedia",
    "text": "3 February: Fiji, Parliament and Constitutional referendum",
    "outcome": "parsed",
@@ -1328,7 +1328,7 @@
    "duplicate_of": null
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/February/li[2]",
+   "unit_id": "wikipedia:national-2027@rev1392822833/February/li[2]",
    "source": "wikipedia",
    "text": "7 February: Cameroon, Parliament",
    "outcome": "parsed",
@@ -1338,7 +1338,7 @@
    "duplicate_of": null
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/February/li[3]",
+   "unit_id": "wikipedia:national-2027@rev1392822833/February/li[3]",
    "source": "wikipedia",
    "text": "11 February: South Sudan, President, Assembly and Council of States",
    "outcome": "parsed",
@@ -1348,7 +1348,7 @@
    "duplicate_of": null
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/February/li[4]",
+   "unit_id": "wikipedia:national-2027@rev1392822833/February/li[4]",
    "source": "wikipedia",
    "text": "25 February: Mongolia, President",
    "outcome": "parsed",
@@ -1358,7 +1358,7 @@
    "duplicate_of": null
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/February/li[5]",
+   "unit_id": "wikipedia:national-2027@rev1392822833/February/li[5]",
    "source": "wikipedia",
    "text": "28 February: El Salvador, President and Legislative Assembly",
    "outcome": "parsed",
@@ -1368,7 +1368,7 @@
    "duplicate_of": null
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/March/li[1]",
+   "unit_id": "wikipedia:national-2027@rev1392822833/March/li[1]",
    "source": "wikipedia",
    "text": "2 March: Micronesia, Parliament",
    "outcome": "parsed",
@@ -1378,7 +1378,7 @@
    "duplicate_of": null
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/March/li[2]",
+   "unit_id": "wikipedia:national-2027@rev1392822833/March/li[2]",
    "source": "wikipedia",
    "text": "7 March: Estonia, Parliament",
    "outcome": "parsed",
@@ -1388,7 +1388,7 @@
    "duplicate_of": null
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/April/li[1]",
+   "unit_id": "wikipedia:national-2027@rev1392822833/April/li[1]",
    "source": "wikipedia",
    "text": "10 April: Gambia, Parliament",
    "outcome": "parsed",
@@ -1398,7 +1398,7 @@
    "duplicate_of": null
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/April/li[2]",
+   "unit_id": "wikipedia:national-2027@rev1392822833/April/li[2]",
    "source": "wikipedia",
    "text": "18 April:",
    "outcome": "ignored",
@@ -1408,7 +1408,7 @@
    "duplicate_of": null
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/April/li[2]/li[1]",
+   "unit_id": "wikipedia:national-2027@rev1392822833/April/li[2]/li[1]",
    "source": "wikipedia",
    "text": "18 April: > France, President",
    "outcome": "parsed",
@@ -1418,7 +1418,7 @@
    "duplicate_of": null
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/April/li[2]/li[2]",
+   "unit_id": "wikipedia:national-2027@rev1392822833/April/li[2]/li[2]",
    "source": "wikipedia",
    "text": "18 April: > Finland, Parliament",
    "outcome": "parsed",
@@ -1428,7 +1428,7 @@
    "duplicate_of": null
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/May/li[1]",
+   "unit_id": "wikipedia:national-2027@rev1392822833/May/li[1]",
    "source": "wikipedia",
    "text": "3 May: Burundi, President",
    "outcome": "parsed",
@@ -1438,7 +1438,7 @@
    "duplicate_of": null
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/June/li[1]",
+   "unit_id": "wikipedia:national-2027@rev1392822833/June/li[1]",
    "source": "wikipedia",
    "text": "6 June: Mexico, Chamber of Deputies",
    "outcome": "parsed",
@@ -1448,7 +1448,7 @@
    "duplicate_of": null
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/June/li[2]",
+   "unit_id": "wikipedia:national-2027@rev1392822833/June/li[2]",
    "source": "wikipedia",
    "text": "27 June: Guatemala, President and Congress",
    "outcome": "parsed",
@@ -1458,7 +1458,7 @@
    "duplicate_of": null
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/June/li[3]",
+   "unit_id": "wikipedia:national-2027@rev1392822833/June/li[3]",
    "source": "wikipedia",
    "text": "30 June: Montenegro, Parliament",
    "outcome": "parsed",
@@ -1468,7 +1468,7 @@
    "duplicate_of": null
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/July/li[1]",
+   "unit_id": "wikipedia:national-2027@rev1392822833/July/li[1]",
    "source": "wikipedia",
    "text": "18 July: Haiti, President, Senate and Chamber of Deputies",
    "outcome": "parsed",
@@ -1478,7 +1478,7 @@
    "duplicate_of": null
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/August/li[1]",
+   "unit_id": "wikipedia:national-2027@rev1392822833/August/li[1]",
    "source": "wikipedia",
    "text": "10 August: Kenya, President, National Assembly and Senate",
    "outcome": "parsed",
@@ -1488,7 +1488,7 @@
    "duplicate_of": null
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/August/li[2]",
+   "unit_id": "wikipedia:national-2027@rev1392822833/August/li[2]",
    "source": "wikipedia",
    "text": "24 August: Angola, Parliament",
    "outcome": "parsed",
@@ -1498,7 +1498,7 @@
    "duplicate_of": null
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/September/li[1]",
+   "unit_id": "wikipedia:national-2027@rev1392822833/September/li[1]",
    "source": "wikipedia",
    "text": "11 September: Palestine, President and Parliament",
    "outcome": "parsed",
@@ -1508,7 +1508,7 @@
    "duplicate_of": null
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/September/li[2]",
+   "unit_id": "wikipedia:national-2027@rev1392822833/September/li[2]",
    "source": "wikipedia",
    "text": "25 September: Slovakia, Parliament",
    "outcome": "parsed",
@@ -1518,7 +1518,7 @@
    "duplicate_of": null
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/October/li[1]",
+   "unit_id": "wikipedia:national-2027@rev1392822833/October/li[1]",
    "source": "wikipedia",
    "text": "24 October:",
    "outcome": "ignored",
@@ -1528,7 +1528,7 @@
    "duplicate_of": null
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/October/li[1]/li[1]",
+   "unit_id": "wikipedia:national-2027@rev1392822833/October/li[1]/li[1]",
    "source": "wikipedia",
    "text": "24 October: > Argentina, President, Senate and Chamber of Deputies",
    "outcome": "parsed",
@@ -1538,7 +1538,7 @@
    "duplicate_of": null
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/October/li[1]/li[2]",
+   "unit_id": "wikipedia:national-2027@rev1392822833/October/li[1]/li[2]",
    "source": "wikipedia",
    "text": "24 October: > Switzerland, Council of States and National Council",
    "outcome": "parsed",
@@ -1548,7 +1548,7 @@
    "duplicate_of": null
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/November/li[1]",
+   "unit_id": "wikipedia:national-2027@rev1392822833/November/li[1]",
    "source": "wikipedia",
    "text": "November: Marshall Islands, Parliament",
    "outcome": "parsed",
@@ -1558,7 +1558,7 @@
    "duplicate_of": null
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/December/li[1]",
+   "unit_id": "wikipedia:national-2027@rev1392822833/December/li[1]",
    "source": "wikipedia",
    "text": "December: Tunisia, Parliament",
    "outcome": "parsed",
@@ -1568,7 +1568,7 @@
    "duplicate_of": null
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/Unknown_date/li[1]",
+   "unit_id": "wikipedia:national-2027@rev1392822833/Unknown_date/li[1]",
    "source": "wikipedia",
    "text": "Andorra, Parliament",
    "outcome": "parsed",
@@ -1578,7 +1578,7 @@
    "duplicate_of": null
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/Unknown_date/li[2]",
+   "unit_id": "wikipedia:national-2027@rev1392822833/Unknown_date/li[2]",
    "source": "wikipedia",
    "text": "Bahrain, Parliament",
    "outcome": "parsed",
@@ -1588,7 +1588,7 @@
    "duplicate_of": null
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/Unknown_date/li[3]",
+   "unit_id": "wikipedia:national-2027@rev1392822833/Unknown_date/li[3]",
    "source": "wikipedia",
    "text": "Equatorial Guinea, Parliament",
    "outcome": "parsed",
@@ -1598,7 +1598,7 @@
    "duplicate_of": null
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/Unknown_date/li[4]",
+   "unit_id": "wikipedia:national-2027@rev1392822833/Unknown_date/li[4]",
    "source": "wikipedia",
    "text": "Greece, Parliament",
    "outcome": "parsed",
@@ -1608,7 +1608,7 @@
    "duplicate_of": null
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/Unknown_date/li[5]",
+   "unit_id": "wikipedia:national-2027@rev1392822833/Unknown_date/li[5]",
    "source": "wikipedia",
    "text": "Italy, Chamber of Deputies and Senate",
    "outcome": "parsed",
@@ -1618,7 +1618,7 @@
    "duplicate_of": null
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/Unknown_date/li[6]",
+   "unit_id": "wikipedia:national-2027@rev1392822833/Unknown_date/li[6]",
    "source": "wikipedia",
    "text": "Libya, President and Parliament",
    "outcome": "parsed",
@@ -1628,7 +1628,7 @@
    "duplicate_of": null
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/Unknown_date/li[7]",
+   "unit_id": "wikipedia:national-2027@rev1392822833/Unknown_date/li[7]",
    "source": "wikipedia",
    "text": "Lesotho, Parliament",
    "outcome": "parsed",
@@ -1638,7 +1638,7 @@
    "duplicate_of": null
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/Unknown_date/li[8]",
+   "unit_id": "wikipedia:national-2027@rev1392822833/Unknown_date/li[8]",
    "source": "wikipedia",
    "text": "Madagascar, President",
    "outcome": "parsed",
@@ -1648,7 +1648,7 @@
    "duplicate_of": null
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/Unknown_date/li[9]",
+   "unit_id": "wikipedia:national-2027@rev1392822833/Unknown_date/li[9]",
    "source": "wikipedia",
    "text": "Papua New Guinea, Parliament",
    "outcome": "parsed",
@@ -1658,7 +1658,7 @@
    "duplicate_of": null
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/Unknown_date/li[10]",
+   "unit_id": "wikipedia:national-2027@rev1392822833/Unknown_date/li[10]",
    "source": "wikipedia",
    "text": "Poland, Sejm and Senate",
    "outcome": "parsed",
@@ -1668,7 +1668,7 @@
    "duplicate_of": null
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/Unknown_date/li[11]",
+   "unit_id": "wikipedia:national-2027@rev1392822833/Unknown_date/li[11]",
    "source": "wikipedia",
    "text": "Oman, Parliament",
    "outcome": "parsed",
@@ -1678,7 +1678,7 @@
    "duplicate_of": null
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/Unknown_date/li[12]",
+   "unit_id": "wikipedia:national-2027@rev1392822833/Unknown_date/li[12]",
    "source": "wikipedia",
    "text": "Republic of the Congo, Parliament",
    "outcome": "parsed",
@@ -1688,7 +1688,7 @@
    "duplicate_of": null
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/Unknown_date/li[13]",
+   "unit_id": "wikipedia:national-2027@rev1392822833/Unknown_date/li[13]",
    "source": "wikipedia",
    "text": "Saint Kitts and Nevis, Parliament",
    "outcome": "parsed",
@@ -1698,7 +1698,7 @@
    "duplicate_of": null
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/Unknown_date/li[14]",
+   "unit_id": "wikipedia:national-2027@rev1392822833/Unknown_date/li[14]",
    "source": "wikipedia",
    "text": "Slovenia, President",
    "outcome": "parsed",
@@ -1708,7 +1708,7 @@
    "duplicate_of": null
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/Unknown_date/li[15]",
+   "unit_id": "wikipedia:national-2027@rev1392822833/Unknown_date/li[15]",
    "source": "wikipedia",
    "text": "Somaliland, Parliament",
    "outcome": "parsed",
@@ -1718,7 +1718,7 @@
    "duplicate_of": null
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/Unknown_date/li[16]",
+   "unit_id": "wikipedia:national-2027@rev1392822833/Unknown_date/li[16]",
    "source": "wikipedia",
    "text": "Tajikistan, President",
    "outcome": "parsed",
@@ -1728,7 +1728,7 @@
    "duplicate_of": null
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/Unknown_date/li[17]",
+   "unit_id": "wikipedia:national-2027@rev1392822833/Unknown_date/li[17]",
    "source": "wikipedia",
    "text": "Timor-Leste, President",
    "outcome": "parsed",
@@ -1738,7 +1738,7 @@
    "duplicate_of": null
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/Unknown_date/li[18]",
+   "unit_id": "wikipedia:national-2027@rev1392822833/Unknown_date/li[18]",
    "source": "wikipedia",
    "text": "United Arab Emirates, Parliament",
    "outcome": "parsed",
@@ -1748,7 +1748,7 @@
    "duplicate_of": null
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/Indirect_elections/li[1]",
+   "unit_id": "wikipedia:national-2027@rev1392822833/Indirect_elections/li[1]",
    "source": "wikipedia",
    "text": "30 January: Germany, President",
    "outcome": "parsed",
@@ -1758,7 +1758,7 @@
    "duplicate_of": null
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/Indirect_elections/li[2]",
+   "unit_id": "wikipedia:national-2027@rev1392822833/Indirect_elections/li[2]",
    "source": "wikipedia",
    "text": "April and October: India, Council of States",
    "outcome": "unparsed",
@@ -1768,7 +1768,7 @@
    "duplicate_of": null
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/Indirect_elections/li[3]",
+   "unit_id": "wikipedia:national-2027@rev1392822833/Indirect_elections/li[3]",
    "source": "wikipedia",
    "text": "May-June: Albania, President",
    "outcome": "unparsed",
@@ -1778,7 +1778,7 @@
    "duplicate_of": null
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/Indirect_elections/li[4]",
+   "unit_id": "wikipedia:national-2027@rev1392822833/Indirect_elections/li[4]",
    "source": "wikipedia",
    "text": "24 May: Netherlands, Senate",
    "outcome": "parsed",
@@ -1788,7 +1788,7 @@
    "duplicate_of": null
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/Indirect_elections/li[5]",
+   "unit_id": "wikipedia:national-2027@rev1392822833/Indirect_elections/li[5]",
    "source": "wikipedia",
    "text": "July: India, President",
    "outcome": "parsed",
@@ -11854,8 +11854,8 @@
    "provisional": false
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/January/li[1]",
-   "claim_id": "wikipedia:national-2027@rev1392702738/January/li[1]#0",
+   "unit_id": "wikipedia:national-2027@rev1392822833/January/li[1]",
+   "claim_id": "wikipedia:national-2027@rev1392822833/January/li[1]#0",
    "source": "wikipedia",
    "link": "https://en.wikipedia.org/wiki/2027_national_electoral_calendar#January",
    "source_event_id": null,
@@ -11887,8 +11887,8 @@
    "provisional": false
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/January/li[1]",
-   "claim_id": "wikipedia:national-2027@rev1392702738/January/li[1]#1",
+   "unit_id": "wikipedia:national-2027@rev1392822833/January/li[1]",
+   "claim_id": "wikipedia:national-2027@rev1392822833/January/li[1]#1",
    "source": "wikipedia",
    "link": "https://en.wikipedia.org/wiki/2027_national_electoral_calendar#January",
    "source_event_id": null,
@@ -11920,8 +11920,8 @@
    "provisional": false
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/January/li[1]",
-   "claim_id": "wikipedia:national-2027@rev1392702738/January/li[1]#2",
+   "unit_id": "wikipedia:national-2027@rev1392822833/January/li[1]",
+   "claim_id": "wikipedia:national-2027@rev1392822833/January/li[1]#2",
    "source": "wikipedia",
    "link": "https://en.wikipedia.org/wiki/2027_national_electoral_calendar#January",
    "source_event_id": null,
@@ -11953,8 +11953,8 @@
    "provisional": false
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/January/li[2]",
-   "claim_id": "wikipedia:national-2027@rev1392702738/January/li[2]#0",
+   "unit_id": "wikipedia:national-2027@rev1392822833/January/li[2]",
+   "claim_id": "wikipedia:national-2027@rev1392822833/January/li[2]#0",
    "source": "wikipedia",
    "link": "https://en.wikipedia.org/wiki/2027_national_electoral_calendar#January",
    "source_event_id": null,
@@ -11986,8 +11986,8 @@
    "provisional": false
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/February/li[1]",
-   "claim_id": "wikipedia:national-2027@rev1392702738/February/li[1]#0",
+   "unit_id": "wikipedia:national-2027@rev1392822833/February/li[1]",
+   "claim_id": "wikipedia:national-2027@rev1392822833/February/li[1]#0",
    "source": "wikipedia",
    "link": "https://en.wikipedia.org/wiki/2027_national_electoral_calendar#February",
    "source_event_id": null,
@@ -12019,8 +12019,8 @@
    "provisional": false
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/February/li[1]",
-   "claim_id": "wikipedia:national-2027@rev1392702738/February/li[1]#1",
+   "unit_id": "wikipedia:national-2027@rev1392822833/February/li[1]",
+   "claim_id": "wikipedia:national-2027@rev1392822833/February/li[1]#1",
    "source": "wikipedia",
    "link": "https://en.wikipedia.org/wiki/2027_national_electoral_calendar#February",
    "source_event_id": null,
@@ -12052,8 +12052,8 @@
    "provisional": false
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/February/li[2]",
-   "claim_id": "wikipedia:national-2027@rev1392702738/February/li[2]#0",
+   "unit_id": "wikipedia:national-2027@rev1392822833/February/li[2]",
+   "claim_id": "wikipedia:national-2027@rev1392822833/February/li[2]#0",
    "source": "wikipedia",
    "link": "https://en.wikipedia.org/wiki/2027_national_electoral_calendar#February",
    "source_event_id": null,
@@ -12085,8 +12085,8 @@
    "provisional": false
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/February/li[3]",
-   "claim_id": "wikipedia:national-2027@rev1392702738/February/li[3]#0",
+   "unit_id": "wikipedia:national-2027@rev1392822833/February/li[3]",
+   "claim_id": "wikipedia:national-2027@rev1392822833/February/li[3]#0",
    "source": "wikipedia",
    "link": "https://en.wikipedia.org/wiki/2027_national_electoral_calendar#February",
    "source_event_id": null,
@@ -12118,8 +12118,8 @@
    "provisional": false
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/February/li[3]",
-   "claim_id": "wikipedia:national-2027@rev1392702738/February/li[3]#1",
+   "unit_id": "wikipedia:national-2027@rev1392822833/February/li[3]",
+   "claim_id": "wikipedia:national-2027@rev1392822833/February/li[3]#1",
    "source": "wikipedia",
    "link": "https://en.wikipedia.org/wiki/2027_national_electoral_calendar#February",
    "source_event_id": null,
@@ -12151,8 +12151,8 @@
    "provisional": false
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/February/li[3]",
-   "claim_id": "wikipedia:national-2027@rev1392702738/February/li[3]#2",
+   "unit_id": "wikipedia:national-2027@rev1392822833/February/li[3]",
+   "claim_id": "wikipedia:national-2027@rev1392822833/February/li[3]#2",
    "source": "wikipedia",
    "link": "https://en.wikipedia.org/wiki/2027_national_electoral_calendar#February",
    "source_event_id": null,
@@ -12184,8 +12184,8 @@
    "provisional": false
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/February/li[4]",
-   "claim_id": "wikipedia:national-2027@rev1392702738/February/li[4]#0",
+   "unit_id": "wikipedia:national-2027@rev1392822833/February/li[4]",
+   "claim_id": "wikipedia:national-2027@rev1392822833/February/li[4]#0",
    "source": "wikipedia",
    "link": "https://en.wikipedia.org/wiki/2027_national_electoral_calendar#February",
    "source_event_id": null,
@@ -12217,8 +12217,8 @@
    "provisional": false
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/February/li[5]",
-   "claim_id": "wikipedia:national-2027@rev1392702738/February/li[5]#0",
+   "unit_id": "wikipedia:national-2027@rev1392822833/February/li[5]",
+   "claim_id": "wikipedia:national-2027@rev1392822833/February/li[5]#0",
    "source": "wikipedia",
    "link": "https://en.wikipedia.org/wiki/2027_national_electoral_calendar#February",
    "source_event_id": null,
@@ -12250,8 +12250,8 @@
    "provisional": false
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/February/li[5]",
-   "claim_id": "wikipedia:national-2027@rev1392702738/February/li[5]#1",
+   "unit_id": "wikipedia:national-2027@rev1392822833/February/li[5]",
+   "claim_id": "wikipedia:national-2027@rev1392822833/February/li[5]#1",
    "source": "wikipedia",
    "link": "https://en.wikipedia.org/wiki/2027_national_electoral_calendar#February",
    "source_event_id": null,
@@ -12283,8 +12283,8 @@
    "provisional": false
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/March/li[1]",
-   "claim_id": "wikipedia:national-2027@rev1392702738/March/li[1]#0",
+   "unit_id": "wikipedia:national-2027@rev1392822833/March/li[1]",
+   "claim_id": "wikipedia:national-2027@rev1392822833/March/li[1]#0",
    "source": "wikipedia",
    "link": "https://en.wikipedia.org/wiki/2027_national_electoral_calendar#March",
    "source_event_id": null,
@@ -12316,8 +12316,8 @@
    "provisional": false
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/March/li[2]",
-   "claim_id": "wikipedia:national-2027@rev1392702738/March/li[2]#0",
+   "unit_id": "wikipedia:national-2027@rev1392822833/March/li[2]",
+   "claim_id": "wikipedia:national-2027@rev1392822833/March/li[2]#0",
    "source": "wikipedia",
    "link": "https://en.wikipedia.org/wiki/2027_national_electoral_calendar#March",
    "source_event_id": null,
@@ -12349,8 +12349,8 @@
    "provisional": false
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/April/li[1]",
-   "claim_id": "wikipedia:national-2027@rev1392702738/April/li[1]#0",
+   "unit_id": "wikipedia:national-2027@rev1392822833/April/li[1]",
+   "claim_id": "wikipedia:national-2027@rev1392822833/April/li[1]#0",
    "source": "wikipedia",
    "link": "https://en.wikipedia.org/wiki/2027_national_electoral_calendar#April",
    "source_event_id": null,
@@ -12382,8 +12382,8 @@
    "provisional": false
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/April/li[2]/li[1]",
-   "claim_id": "wikipedia:national-2027@rev1392702738/April/li[2]/li[1]#0",
+   "unit_id": "wikipedia:national-2027@rev1392822833/April/li[2]/li[1]",
+   "claim_id": "wikipedia:national-2027@rev1392822833/April/li[2]/li[1]#0",
    "source": "wikipedia",
    "link": "https://en.wikipedia.org/wiki/2027_national_electoral_calendar#April",
    "source_event_id": null,
@@ -12415,8 +12415,8 @@
    "provisional": false
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/April/li[2]/li[2]",
-   "claim_id": "wikipedia:national-2027@rev1392702738/April/li[2]/li[2]#0",
+   "unit_id": "wikipedia:national-2027@rev1392822833/April/li[2]/li[2]",
+   "claim_id": "wikipedia:national-2027@rev1392822833/April/li[2]/li[2]#0",
    "source": "wikipedia",
    "link": "https://en.wikipedia.org/wiki/2027_national_electoral_calendar#April",
    "source_event_id": null,
@@ -12448,8 +12448,8 @@
    "provisional": false
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/May/li[1]",
-   "claim_id": "wikipedia:national-2027@rev1392702738/May/li[1]#0",
+   "unit_id": "wikipedia:national-2027@rev1392822833/May/li[1]",
+   "claim_id": "wikipedia:national-2027@rev1392822833/May/li[1]#0",
    "source": "wikipedia",
    "link": "https://en.wikipedia.org/wiki/2027_national_electoral_calendar#May",
    "source_event_id": null,
@@ -12481,8 +12481,8 @@
    "provisional": false
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/June/li[1]",
-   "claim_id": "wikipedia:national-2027@rev1392702738/June/li[1]#0",
+   "unit_id": "wikipedia:national-2027@rev1392822833/June/li[1]",
+   "claim_id": "wikipedia:national-2027@rev1392822833/June/li[1]#0",
    "source": "wikipedia",
    "link": "https://en.wikipedia.org/wiki/2027_national_electoral_calendar#June",
    "source_event_id": null,
@@ -12514,8 +12514,8 @@
    "provisional": false
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/June/li[2]",
-   "claim_id": "wikipedia:national-2027@rev1392702738/June/li[2]#0",
+   "unit_id": "wikipedia:national-2027@rev1392822833/June/li[2]",
+   "claim_id": "wikipedia:national-2027@rev1392822833/June/li[2]#0",
    "source": "wikipedia",
    "link": "https://en.wikipedia.org/wiki/2027_national_electoral_calendar#June",
    "source_event_id": null,
@@ -12547,8 +12547,8 @@
    "provisional": false
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/June/li[2]",
-   "claim_id": "wikipedia:national-2027@rev1392702738/June/li[2]#1",
+   "unit_id": "wikipedia:national-2027@rev1392822833/June/li[2]",
+   "claim_id": "wikipedia:national-2027@rev1392822833/June/li[2]#1",
    "source": "wikipedia",
    "link": "https://en.wikipedia.org/wiki/2027_national_electoral_calendar#June",
    "source_event_id": null,
@@ -12580,8 +12580,8 @@
    "provisional": false
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/June/li[3]",
-   "claim_id": "wikipedia:national-2027@rev1392702738/June/li[3]#0",
+   "unit_id": "wikipedia:national-2027@rev1392822833/June/li[3]",
+   "claim_id": "wikipedia:national-2027@rev1392822833/June/li[3]#0",
    "source": "wikipedia",
    "link": "https://en.wikipedia.org/wiki/2027_national_electoral_calendar#June",
    "source_event_id": null,
@@ -12613,8 +12613,8 @@
    "provisional": false
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/July/li[1]",
-   "claim_id": "wikipedia:national-2027@rev1392702738/July/li[1]#0",
+   "unit_id": "wikipedia:national-2027@rev1392822833/July/li[1]",
+   "claim_id": "wikipedia:national-2027@rev1392822833/July/li[1]#0",
    "source": "wikipedia",
    "link": "https://en.wikipedia.org/wiki/2027_national_electoral_calendar#July",
    "source_event_id": null,
@@ -12646,8 +12646,8 @@
    "provisional": false
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/July/li[1]",
-   "claim_id": "wikipedia:national-2027@rev1392702738/July/li[1]#1",
+   "unit_id": "wikipedia:national-2027@rev1392822833/July/li[1]",
+   "claim_id": "wikipedia:national-2027@rev1392822833/July/li[1]#1",
    "source": "wikipedia",
    "link": "https://en.wikipedia.org/wiki/2027_national_electoral_calendar#July",
    "source_event_id": null,
@@ -12679,8 +12679,8 @@
    "provisional": false
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/July/li[1]",
-   "claim_id": "wikipedia:national-2027@rev1392702738/July/li[1]#2",
+   "unit_id": "wikipedia:national-2027@rev1392822833/July/li[1]",
+   "claim_id": "wikipedia:national-2027@rev1392822833/July/li[1]#2",
    "source": "wikipedia",
    "link": "https://en.wikipedia.org/wiki/2027_national_electoral_calendar#July",
    "source_event_id": null,
@@ -12712,8 +12712,8 @@
    "provisional": false
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/August/li[1]",
-   "claim_id": "wikipedia:national-2027@rev1392702738/August/li[1]#0",
+   "unit_id": "wikipedia:national-2027@rev1392822833/August/li[1]",
+   "claim_id": "wikipedia:national-2027@rev1392822833/August/li[1]#0",
    "source": "wikipedia",
    "link": "https://en.wikipedia.org/wiki/2027_national_electoral_calendar#August",
    "source_event_id": null,
@@ -12745,8 +12745,8 @@
    "provisional": false
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/August/li[1]",
-   "claim_id": "wikipedia:national-2027@rev1392702738/August/li[1]#1",
+   "unit_id": "wikipedia:national-2027@rev1392822833/August/li[1]",
+   "claim_id": "wikipedia:national-2027@rev1392822833/August/li[1]#1",
    "source": "wikipedia",
    "link": "https://en.wikipedia.org/wiki/2027_national_electoral_calendar#August",
    "source_event_id": null,
@@ -12778,8 +12778,8 @@
    "provisional": false
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/August/li[1]",
-   "claim_id": "wikipedia:national-2027@rev1392702738/August/li[1]#2",
+   "unit_id": "wikipedia:national-2027@rev1392822833/August/li[1]",
+   "claim_id": "wikipedia:national-2027@rev1392822833/August/li[1]#2",
    "source": "wikipedia",
    "link": "https://en.wikipedia.org/wiki/2027_national_electoral_calendar#August",
    "source_event_id": null,
@@ -12811,8 +12811,8 @@
    "provisional": false
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/August/li[2]",
-   "claim_id": "wikipedia:national-2027@rev1392702738/August/li[2]#0",
+   "unit_id": "wikipedia:national-2027@rev1392822833/August/li[2]",
+   "claim_id": "wikipedia:national-2027@rev1392822833/August/li[2]#0",
    "source": "wikipedia",
    "link": "https://en.wikipedia.org/wiki/2027_national_electoral_calendar#August",
    "source_event_id": null,
@@ -12844,8 +12844,8 @@
    "provisional": false
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/September/li[1]",
-   "claim_id": "wikipedia:national-2027@rev1392702738/September/li[1]#0",
+   "unit_id": "wikipedia:national-2027@rev1392822833/September/li[1]",
+   "claim_id": "wikipedia:national-2027@rev1392822833/September/li[1]#0",
    "source": "wikipedia",
    "link": "https://en.wikipedia.org/wiki/2027_national_electoral_calendar#September",
    "source_event_id": null,
@@ -12877,8 +12877,8 @@
    "provisional": false
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/September/li[1]",
-   "claim_id": "wikipedia:national-2027@rev1392702738/September/li[1]#1",
+   "unit_id": "wikipedia:national-2027@rev1392822833/September/li[1]",
+   "claim_id": "wikipedia:national-2027@rev1392822833/September/li[1]#1",
    "source": "wikipedia",
    "link": "https://en.wikipedia.org/wiki/2027_national_electoral_calendar#September",
    "source_event_id": null,
@@ -12910,8 +12910,8 @@
    "provisional": false
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/September/li[2]",
-   "claim_id": "wikipedia:national-2027@rev1392702738/September/li[2]#0",
+   "unit_id": "wikipedia:national-2027@rev1392822833/September/li[2]",
+   "claim_id": "wikipedia:national-2027@rev1392822833/September/li[2]#0",
    "source": "wikipedia",
    "link": "https://en.wikipedia.org/wiki/2027_national_electoral_calendar#September",
    "source_event_id": null,
@@ -12943,8 +12943,8 @@
    "provisional": false
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/October/li[1]/li[1]",
-   "claim_id": "wikipedia:national-2027@rev1392702738/October/li[1]/li[1]#0",
+   "unit_id": "wikipedia:national-2027@rev1392822833/October/li[1]/li[1]",
+   "claim_id": "wikipedia:national-2027@rev1392822833/October/li[1]/li[1]#0",
    "source": "wikipedia",
    "link": "https://en.wikipedia.org/wiki/2027_national_electoral_calendar#October",
    "source_event_id": null,
@@ -12976,8 +12976,8 @@
    "provisional": false
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/October/li[1]/li[1]",
-   "claim_id": "wikipedia:national-2027@rev1392702738/October/li[1]/li[1]#1",
+   "unit_id": "wikipedia:national-2027@rev1392822833/October/li[1]/li[1]",
+   "claim_id": "wikipedia:national-2027@rev1392822833/October/li[1]/li[1]#1",
    "source": "wikipedia",
    "link": "https://en.wikipedia.org/wiki/2027_national_electoral_calendar#October",
    "source_event_id": null,
@@ -13009,8 +13009,8 @@
    "provisional": false
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/October/li[1]/li[1]",
-   "claim_id": "wikipedia:national-2027@rev1392702738/October/li[1]/li[1]#2",
+   "unit_id": "wikipedia:national-2027@rev1392822833/October/li[1]/li[1]",
+   "claim_id": "wikipedia:national-2027@rev1392822833/October/li[1]/li[1]#2",
    "source": "wikipedia",
    "link": "https://en.wikipedia.org/wiki/2027_national_electoral_calendar#October",
    "source_event_id": null,
@@ -13042,8 +13042,8 @@
    "provisional": false
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/October/li[1]/li[2]",
-   "claim_id": "wikipedia:national-2027@rev1392702738/October/li[1]/li[2]#0",
+   "unit_id": "wikipedia:national-2027@rev1392822833/October/li[1]/li[2]",
+   "claim_id": "wikipedia:national-2027@rev1392822833/October/li[1]/li[2]#0",
    "source": "wikipedia",
    "link": "https://en.wikipedia.org/wiki/2027_national_electoral_calendar#October",
    "source_event_id": null,
@@ -13075,8 +13075,8 @@
    "provisional": false
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/October/li[1]/li[2]",
-   "claim_id": "wikipedia:national-2027@rev1392702738/October/li[1]/li[2]#1",
+   "unit_id": "wikipedia:national-2027@rev1392822833/October/li[1]/li[2]",
+   "claim_id": "wikipedia:national-2027@rev1392822833/October/li[1]/li[2]#1",
    "source": "wikipedia",
    "link": "https://en.wikipedia.org/wiki/2027_national_electoral_calendar#October",
    "source_event_id": null,
@@ -13108,8 +13108,8 @@
    "provisional": false
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/November/li[1]",
-   "claim_id": "wikipedia:national-2027@rev1392702738/November/li[1]#0",
+   "unit_id": "wikipedia:national-2027@rev1392822833/November/li[1]",
+   "claim_id": "wikipedia:national-2027@rev1392822833/November/li[1]#0",
    "source": "wikipedia",
    "link": "https://en.wikipedia.org/wiki/2027_national_electoral_calendar#November",
    "source_event_id": null,
@@ -13141,8 +13141,8 @@
    "provisional": false
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/December/li[1]",
-   "claim_id": "wikipedia:national-2027@rev1392702738/December/li[1]#0",
+   "unit_id": "wikipedia:national-2027@rev1392822833/December/li[1]",
+   "claim_id": "wikipedia:national-2027@rev1392822833/December/li[1]#0",
    "source": "wikipedia",
    "link": "https://en.wikipedia.org/wiki/2027_national_electoral_calendar#December",
    "source_event_id": null,
@@ -13174,8 +13174,8 @@
    "provisional": false
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/Unknown_date/li[1]",
-   "claim_id": "wikipedia:national-2027@rev1392702738/Unknown_date/li[1]#0",
+   "unit_id": "wikipedia:national-2027@rev1392822833/Unknown_date/li[1]",
+   "claim_id": "wikipedia:national-2027@rev1392822833/Unknown_date/li[1]#0",
    "source": "wikipedia",
    "link": "https://en.wikipedia.org/wiki/2027_national_electoral_calendar#Unknown_date",
    "source_event_id": null,
@@ -13207,8 +13207,8 @@
    "provisional": false
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/Unknown_date/li[2]",
-   "claim_id": "wikipedia:national-2027@rev1392702738/Unknown_date/li[2]#0",
+   "unit_id": "wikipedia:national-2027@rev1392822833/Unknown_date/li[2]",
+   "claim_id": "wikipedia:national-2027@rev1392822833/Unknown_date/li[2]#0",
    "source": "wikipedia",
    "link": "https://en.wikipedia.org/wiki/2027_national_electoral_calendar#Unknown_date",
    "source_event_id": null,
@@ -13240,8 +13240,8 @@
    "provisional": false
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/Unknown_date/li[3]",
-   "claim_id": "wikipedia:national-2027@rev1392702738/Unknown_date/li[3]#0",
+   "unit_id": "wikipedia:national-2027@rev1392822833/Unknown_date/li[3]",
+   "claim_id": "wikipedia:national-2027@rev1392822833/Unknown_date/li[3]#0",
    "source": "wikipedia",
    "link": "https://en.wikipedia.org/wiki/2027_national_electoral_calendar#Unknown_date",
    "source_event_id": null,
@@ -13273,8 +13273,8 @@
    "provisional": false
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/Unknown_date/li[4]",
-   "claim_id": "wikipedia:national-2027@rev1392702738/Unknown_date/li[4]#0",
+   "unit_id": "wikipedia:national-2027@rev1392822833/Unknown_date/li[4]",
+   "claim_id": "wikipedia:national-2027@rev1392822833/Unknown_date/li[4]#0",
    "source": "wikipedia",
    "link": "https://en.wikipedia.org/wiki/2027_national_electoral_calendar#Unknown_date",
    "source_event_id": null,
@@ -13306,8 +13306,8 @@
    "provisional": false
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/Unknown_date/li[5]",
-   "claim_id": "wikipedia:national-2027@rev1392702738/Unknown_date/li[5]#0",
+   "unit_id": "wikipedia:national-2027@rev1392822833/Unknown_date/li[5]",
+   "claim_id": "wikipedia:national-2027@rev1392822833/Unknown_date/li[5]#0",
    "source": "wikipedia",
    "link": "https://en.wikipedia.org/wiki/2027_national_electoral_calendar#Unknown_date",
    "source_event_id": null,
@@ -13339,8 +13339,8 @@
    "provisional": false
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/Unknown_date/li[5]",
-   "claim_id": "wikipedia:national-2027@rev1392702738/Unknown_date/li[5]#1",
+   "unit_id": "wikipedia:national-2027@rev1392822833/Unknown_date/li[5]",
+   "claim_id": "wikipedia:national-2027@rev1392822833/Unknown_date/li[5]#1",
    "source": "wikipedia",
    "link": "https://en.wikipedia.org/wiki/2027_national_electoral_calendar#Unknown_date",
    "source_event_id": null,
@@ -13372,8 +13372,8 @@
    "provisional": false
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/Unknown_date/li[6]",
-   "claim_id": "wikipedia:national-2027@rev1392702738/Unknown_date/li[6]#0",
+   "unit_id": "wikipedia:national-2027@rev1392822833/Unknown_date/li[6]",
+   "claim_id": "wikipedia:national-2027@rev1392822833/Unknown_date/li[6]#0",
    "source": "wikipedia",
    "link": "https://en.wikipedia.org/wiki/2027_national_electoral_calendar#Unknown_date",
    "source_event_id": null,
@@ -13405,8 +13405,8 @@
    "provisional": false
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/Unknown_date/li[6]",
-   "claim_id": "wikipedia:national-2027@rev1392702738/Unknown_date/li[6]#1",
+   "unit_id": "wikipedia:national-2027@rev1392822833/Unknown_date/li[6]",
+   "claim_id": "wikipedia:national-2027@rev1392822833/Unknown_date/li[6]#1",
    "source": "wikipedia",
    "link": "https://en.wikipedia.org/wiki/2027_national_electoral_calendar#Unknown_date",
    "source_event_id": null,
@@ -13438,8 +13438,8 @@
    "provisional": false
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/Unknown_date/li[7]",
-   "claim_id": "wikipedia:national-2027@rev1392702738/Unknown_date/li[7]#0",
+   "unit_id": "wikipedia:national-2027@rev1392822833/Unknown_date/li[7]",
+   "claim_id": "wikipedia:national-2027@rev1392822833/Unknown_date/li[7]#0",
    "source": "wikipedia",
    "link": "https://en.wikipedia.org/wiki/2027_national_electoral_calendar#Unknown_date",
    "source_event_id": null,
@@ -13471,8 +13471,8 @@
    "provisional": false
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/Unknown_date/li[8]",
-   "claim_id": "wikipedia:national-2027@rev1392702738/Unknown_date/li[8]#0",
+   "unit_id": "wikipedia:national-2027@rev1392822833/Unknown_date/li[8]",
+   "claim_id": "wikipedia:national-2027@rev1392822833/Unknown_date/li[8]#0",
    "source": "wikipedia",
    "link": "https://en.wikipedia.org/wiki/2027_national_electoral_calendar#Unknown_date",
    "source_event_id": null,
@@ -13504,8 +13504,8 @@
    "provisional": false
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/Unknown_date/li[9]",
-   "claim_id": "wikipedia:national-2027@rev1392702738/Unknown_date/li[9]#0",
+   "unit_id": "wikipedia:national-2027@rev1392822833/Unknown_date/li[9]",
+   "claim_id": "wikipedia:national-2027@rev1392822833/Unknown_date/li[9]#0",
    "source": "wikipedia",
    "link": "https://en.wikipedia.org/wiki/2027_national_electoral_calendar#Unknown_date",
    "source_event_id": null,
@@ -13537,8 +13537,8 @@
    "provisional": false
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/Unknown_date/li[10]",
-   "claim_id": "wikipedia:national-2027@rev1392702738/Unknown_date/li[10]#0",
+   "unit_id": "wikipedia:national-2027@rev1392822833/Unknown_date/li[10]",
+   "claim_id": "wikipedia:national-2027@rev1392822833/Unknown_date/li[10]#0",
    "source": "wikipedia",
    "link": "https://en.wikipedia.org/wiki/2027_national_electoral_calendar#Unknown_date",
    "source_event_id": null,
@@ -13570,8 +13570,8 @@
    "provisional": false
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/Unknown_date/li[10]",
-   "claim_id": "wikipedia:national-2027@rev1392702738/Unknown_date/li[10]#1",
+   "unit_id": "wikipedia:national-2027@rev1392822833/Unknown_date/li[10]",
+   "claim_id": "wikipedia:national-2027@rev1392822833/Unknown_date/li[10]#1",
    "source": "wikipedia",
    "link": "https://en.wikipedia.org/wiki/2027_national_electoral_calendar#Unknown_date",
    "source_event_id": null,
@@ -13603,8 +13603,8 @@
    "provisional": false
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/Unknown_date/li[11]",
-   "claim_id": "wikipedia:national-2027@rev1392702738/Unknown_date/li[11]#0",
+   "unit_id": "wikipedia:national-2027@rev1392822833/Unknown_date/li[11]",
+   "claim_id": "wikipedia:national-2027@rev1392822833/Unknown_date/li[11]#0",
    "source": "wikipedia",
    "link": "https://en.wikipedia.org/wiki/2027_national_electoral_calendar#Unknown_date",
    "source_event_id": null,
@@ -13636,8 +13636,8 @@
    "provisional": false
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/Unknown_date/li[12]",
-   "claim_id": "wikipedia:national-2027@rev1392702738/Unknown_date/li[12]#0",
+   "unit_id": "wikipedia:national-2027@rev1392822833/Unknown_date/li[12]",
+   "claim_id": "wikipedia:national-2027@rev1392822833/Unknown_date/li[12]#0",
    "source": "wikipedia",
    "link": "https://en.wikipedia.org/wiki/2027_national_electoral_calendar#Unknown_date",
    "source_event_id": null,
@@ -13669,8 +13669,8 @@
    "provisional": false
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/Unknown_date/li[13]",
-   "claim_id": "wikipedia:national-2027@rev1392702738/Unknown_date/li[13]#0",
+   "unit_id": "wikipedia:national-2027@rev1392822833/Unknown_date/li[13]",
+   "claim_id": "wikipedia:national-2027@rev1392822833/Unknown_date/li[13]#0",
    "source": "wikipedia",
    "link": "https://en.wikipedia.org/wiki/2027_national_electoral_calendar#Unknown_date",
    "source_event_id": null,
@@ -13702,8 +13702,8 @@
    "provisional": false
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/Unknown_date/li[14]",
-   "claim_id": "wikipedia:national-2027@rev1392702738/Unknown_date/li[14]#0",
+   "unit_id": "wikipedia:national-2027@rev1392822833/Unknown_date/li[14]",
+   "claim_id": "wikipedia:national-2027@rev1392822833/Unknown_date/li[14]#0",
    "source": "wikipedia",
    "link": "https://en.wikipedia.org/wiki/2027_national_electoral_calendar#Unknown_date",
    "source_event_id": null,
@@ -13735,8 +13735,8 @@
    "provisional": false
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/Unknown_date/li[15]",
-   "claim_id": "wikipedia:national-2027@rev1392702738/Unknown_date/li[15]#0",
+   "unit_id": "wikipedia:national-2027@rev1392822833/Unknown_date/li[15]",
+   "claim_id": "wikipedia:national-2027@rev1392822833/Unknown_date/li[15]#0",
    "source": "wikipedia",
    "link": "https://en.wikipedia.org/wiki/2027_national_electoral_calendar#Unknown_date",
    "source_event_id": null,
@@ -13768,8 +13768,8 @@
    "provisional": false
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/Unknown_date/li[16]",
-   "claim_id": "wikipedia:national-2027@rev1392702738/Unknown_date/li[16]#0",
+   "unit_id": "wikipedia:national-2027@rev1392822833/Unknown_date/li[16]",
+   "claim_id": "wikipedia:national-2027@rev1392822833/Unknown_date/li[16]#0",
    "source": "wikipedia",
    "link": "https://en.wikipedia.org/wiki/2027_national_electoral_calendar#Unknown_date",
    "source_event_id": null,
@@ -13801,8 +13801,8 @@
    "provisional": false
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/Unknown_date/li[17]",
-   "claim_id": "wikipedia:national-2027@rev1392702738/Unknown_date/li[17]#0",
+   "unit_id": "wikipedia:national-2027@rev1392822833/Unknown_date/li[17]",
+   "claim_id": "wikipedia:national-2027@rev1392822833/Unknown_date/li[17]#0",
    "source": "wikipedia",
    "link": "https://en.wikipedia.org/wiki/2027_national_electoral_calendar#Unknown_date",
    "source_event_id": null,
@@ -13834,8 +13834,8 @@
    "provisional": false
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/Unknown_date/li[18]",
-   "claim_id": "wikipedia:national-2027@rev1392702738/Unknown_date/li[18]#0",
+   "unit_id": "wikipedia:national-2027@rev1392822833/Unknown_date/li[18]",
+   "claim_id": "wikipedia:national-2027@rev1392822833/Unknown_date/li[18]#0",
    "source": "wikipedia",
    "link": "https://en.wikipedia.org/wiki/2027_national_electoral_calendar#Unknown_date",
    "source_event_id": null,
@@ -13867,8 +13867,8 @@
    "provisional": false
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/Indirect_elections/li[1]",
-   "claim_id": "wikipedia:national-2027@rev1392702738/Indirect_elections/li[1]#0",
+   "unit_id": "wikipedia:national-2027@rev1392822833/Indirect_elections/li[1]",
+   "claim_id": "wikipedia:national-2027@rev1392822833/Indirect_elections/li[1]#0",
    "source": "wikipedia",
    "link": "https://en.wikipedia.org/wiki/2027_national_electoral_calendar#Indirect_elections",
    "source_event_id": null,
@@ -13900,8 +13900,8 @@
    "provisional": false
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/Indirect_elections/li[4]",
-   "claim_id": "wikipedia:national-2027@rev1392702738/Indirect_elections/li[4]#0",
+   "unit_id": "wikipedia:national-2027@rev1392822833/Indirect_elections/li[4]",
+   "claim_id": "wikipedia:national-2027@rev1392822833/Indirect_elections/li[4]#0",
    "source": "wikipedia",
    "link": "https://en.wikipedia.org/wiki/2027_national_electoral_calendar#Indirect_elections",
    "source_event_id": null,
@@ -13933,8 +13933,8 @@
    "provisional": false
   },
   {
-   "unit_id": "wikipedia:national-2027@rev1392702738/Indirect_elections/li[5]",
-   "claim_id": "wikipedia:national-2027@rev1392702738/Indirect_elections/li[5]#0",
+   "unit_id": "wikipedia:national-2027@rev1392822833/Indirect_elections/li[5]",
+   "claim_id": "wikipedia:national-2027@rev1392822833/Indirect_elections/li[5]#0",
    "source": "wikipedia",
    "link": "https://en.wikipedia.org/wiki/2027_national_electoral_calendar#Indirect_elections",
    "source_event_id": null,
@@ -30706,8 +30706,20 @@
    "claims": 433
   },
   {
+   "scope": "local-2026",
+   "fetched_at": "2026-12-23T00:13:10.900460Z",
+   "units_seen": 531,
+   "claims": 433
+  },
+  {
    "scope": "local-2027",
    "fetched_at": "2026-12-22T00:10:19.808986Z",
+   "units_seen": 85,
+   "claims": 74
+  },
+  {
+   "scope": "local-2027",
+   "fetched_at": "2026-12-23T00:13:10.900460Z",
    "units_seen": 85,
    "claims": 74
   },
@@ -30718,8 +30730,20 @@
    "claims": 118
   },
   {
+   "scope": "national-2026",
+   "fetched_at": "2026-12-23T00:13:10.900460Z",
+   "units_seen": 118,
+   "claims": 118
+  },
+  {
    "scope": "national-2027",
    "fetched_at": "2026-12-22T00:10:19.808986Z",
+   "units_seen": 50,
+   "claims": 64
+  },
+  {
+   "scope": "national-2027",
+   "fetched_at": "2026-12-23T00:13:10.900460Z",
    "units_seen": 50,
    "claims": 64
   }
