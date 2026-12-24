@@ -1,7 +1,7 @@
 {
  "source": "electionguide",
  "snapshot_id": "b3bd68192472b1367c70c6b6490dc682fdb1aa3585cc9f0d502e1a8817264c78",
- "fetched_at": "2026-12-23T00:13:11.099357Z",
+ "fetched_at": "2026-12-24T00:14:46.321096Z",
  "parser_version": "2.0",
  "registry_version": "18ca2c8621679c7c2596bcdc40ad45031d9ed6e33eb507d6319b2e94414bca7e",
  "scope": {
@@ -21,7 +21,7 @@
     "units_seen": 28,
     "revid": null,
     "detail": "",
-    "fetched_at": "2026-12-23T00:13:11.099357Z",
+    "fetched_at": "2026-12-24T00:14:46.321096Z",
     "download": {
      "outcome": "ok",
      "stage": "done",
@@ -29,7 +29,7 @@
      "final_url": "https://www.electionguide.org/elections/type/upcoming/",
      "content_type": "text/html; charset=utf-8",
      "bytes": 86420,
-     "elapsed_ms": 432,
+     "elapsed_ms": 218,
      "attempts": 1,
      "error_type": null,
      "error": null,
@@ -47,7 +47,7 @@
     "units_seen": 200,
     "revid": null,
     "detail": "",
-    "fetched_at": "2026-12-23T00:13:12.695202Z",
+    "fetched_at": "2026-12-24T00:14:47.741220Z",
     "download": {
      "outcome": "ok",
      "stage": "done",
@@ -55,7 +55,7 @@
      "final_url": "https://www.electionguide.org/elections/type/past/",
      "content_type": "text/html; charset=utf-8",
      "bytes": 599332,
-     "elapsed_ms": 1595,
+     "elapsed_ms": 1419,
      "attempts": 1,
      "error_type": null,
      "error": null,
@@ -73,7 +73,7 @@
     "units_seen": 100,
     "revid": null,
     "detail": "",
-    "fetched_at": "2026-12-23T00:13:13.147948Z",
+    "fetched_at": "2026-12-24T00:14:48.096728Z",
     "download": {
      "outcome": "ok",
      "stage": "done",
@@ -81,7 +81,7 @@
      "final_url": "https://www.electionguide.org/elections/type/anticipated/",
      "content_type": "text/html; charset=utf-8",
      "bytes": 226827,
-     "elapsed_ms": 452,
+     "elapsed_ms": 354,
      "attempts": 1,
      "error_type": null,
      "error": null,
@@ -10880,16 +10880,10 @@
    "claims": 0
   },
   {
-   "scope": "past",
-   "fetched_at": "2026-11-23T00:13:50.186506Z",
-   "units_seen": 200,
-   "claims": 198
-  },
-  {
-   "scope": "past",
-   "fetched_at": "2026-11-24T00:13:31.909231Z",
-   "units_seen": 200,
-   "claims": 198
+   "scope": "anticipated",
+   "fetched_at": "2026-12-24T00:14:46.321096Z",
+   "units_seen": 100,
+   "claims": 0
   },
   {
    "scope": "past",
@@ -10928,16 +10922,10 @@
    "claims": 199
   },
   {
-   "scope": "upcoming",
-   "fetched_at": "2026-11-23T00:13:50.186506Z",
-   "units_seen": 27,
-   "claims": 27
-  },
-  {
-   "scope": "upcoming",
-   "fetched_at": "2026-11-24T00:13:31.909231Z",
-   "units_seen": 27,
-   "claims": 27
+   "scope": "past",
+   "fetched_at": "2026-12-24T00:14:46.321096Z",
+   "units_seen": 200,
+   "claims": 199
   },
   {
    "scope": "upcoming",
@@ -10972,6 +10960,12 @@
   {
    "scope": "upcoming",
    "fetched_at": "2026-12-23T00:13:11.099357Z",
+   "units_seen": 28,
+   "claims": 28
+  },
+  {
+   "scope": "upcoming",
+   "fetched_at": "2026-12-24T00:14:46.321096Z",
    "units_seen": 28,
    "claims": 28
   }
