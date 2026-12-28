@@ -1,9 +1,9 @@
 {
  "schema_version": 1,
- "attempt_id": "20261227T001306Z-52028687644",
- "attempt_at": "2026-12-27T00:13:06.220555Z",
+ "attempt_id": "20261228T001259Z-52191931726",
+ "attempt_at": "2026-12-28T00:12:59.985707Z",
  "trigger": "schedule",
- "code_sha": "5573d7db8fbec10460f79643019534e2f9f4e718",
+ "code_sha": "aa62c440d0f54efe5209fe42e1f1cf355c9a0c64",
  "outcome": "published",
  "severity": "error",
  "reasons": [
@@ -80,17 +80,17 @@
    "acknowledged": false
   }
  ],
- "serving_feed_sha256": "c62cbc2c1a0842a53761d0857a9755234ac5faba3481ad53fdefff33e751cd1d",
- "serving_published_at": "2026-12-27T00:13:06.220555Z",
- "serving_generated_at": "2026-12-27T00:13:06.220555Z",
- "serving_content_id": "8e582f264a7802ca277bb64aad2cc1bb507e1ac768375220839601558f424a86",
+ "serving_feed_sha256": "b928e4c47f27ec4ca3dc1a47fed9275686d18f86c711040cd9295d1b2b4a3cf5",
+ "serving_published_at": "2026-12-28T00:12:59.985707Z",
+ "serving_generated_at": "2026-12-28T00:12:59.985707Z",
+ "serving_content_id": "342f478082c882d3e347dbb41f352cc7d29ba9dc329e211ef06b2a930c9d0506",
  "sources": [
   {
    "source": "electionguide",
    "name": "ElectionGuide",
    "severity": "ok",
    "using_fallback": false,
-   "served_fetched_at": "2026-12-27T00:13:07.240882Z"
+   "served_fetched_at": "2026-12-28T00:13:01.175440Z"
   },
   {
    "source": "osce",
@@ -104,49 +104,49 @@
    "name": "Wikipedia",
    "severity": "warning",
    "using_fallback": false,
-   "served_fetched_at": "2026-12-27T00:13:07.342960Z"
+   "served_fetched_at": "2026-12-28T00:13:00.991115Z"
   },
   {
    "source": "ndi",
    "name": "NDI",
    "severity": "warning",
    "using_fallback": false,
-   "served_fetched_at": "2026-12-27T00:13:11.470675Z"
+   "served_fetched_at": "2026-12-28T00:13:03.653951Z"
   },
   {
    "source": "aweb",
    "name": "A-WEB",
    "severity": "warning",
    "using_fallback": false,
-   "served_fetched_at": "2026-12-27T00:13:08.996927Z"
+   "served_fetched_at": "2026-12-28T00:13:02.361742Z"
   },
   {
    "source": "eisa",
    "name": "EISA",
    "severity": "warning",
    "using_fallback": false,
-   "served_fetched_at": "2026-12-27T00:13:10.635935Z"
+   "served_fetched_at": "2026-12-28T00:13:04.787222Z"
   },
   {
    "source": "ipu",
    "name": "IPU",
    "severity": "warning",
    "using_fallback": false,
-   "served_fetched_at": "2026-12-27T00:13:09.518756Z"
+   "served_fetched_at": "2026-12-28T00:13:02.927829Z"
   },
   {
    "source": "carter",
    "name": "Carter Center",
    "severity": "ok",
    "using_fallback": false,
-   "served_fetched_at": "2026-12-27T00:13:09.664984Z"
+   "served_fetched_at": "2026-12-28T00:13:03.317115Z"
   },
   {
    "source": "eeas",
    "name": "EEAS",
    "severity": "ok",
    "using_fallback": false,
-   "served_fetched_at": "2026-12-27T00:13:10.521292Z"
+   "served_fetched_at": "2026-12-28T00:13:03.986783Z"
   }
  ],
  "acknowledged": []
