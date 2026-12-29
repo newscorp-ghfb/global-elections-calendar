@@ -1,9 +1,9 @@
 {
  "schema_version": 1,
- "attempt_id": "20261228T001259Z-52191931726",
- "attempt_at": "2026-12-28T00:12:59.985707Z",
+ "attempt_id": "20261229T002433Z-52413344583",
+ "attempt_at": "2026-12-29T00:24:33.982589Z",
  "trigger": "schedule",
- "code_sha": "aa62c440d0f54efe5209fe42e1f1cf355c9a0c64",
+ "code_sha": "db152b8d6e591785b6862fb0fd18229160eb9f44",
  "outcome": "published",
  "severity": "error",
  "reasons": [
@@ -17,10 +17,19 @@
    "acknowledged": false
   },
   {
+   "source": "osce",
+   "code": "fallback_stale",
+   "level": "warning",
+   "text": "serving data fetched 2026-12-21T00:13:41.748228Z",
+   "page": null,
+   "year": null,
+   "acknowledged": false
+  },
+  {
    "source": "wikipedia",
    "code": "unparsed_relevant",
    "level": "warning",
-   "text": "relevant units unparsed: 26",
+   "text": "relevant units unparsed: 24",
    "page": null,
    "year": null,
    "acknowledged": false
@@ -29,7 +38,7 @@
    "source": "wikipedia",
    "code": "partial_relevant",
    "level": "warning",
-   "text": "relevant units partly parsed: 76",
+   "text": "relevant units partly parsed: 77",
    "page": null,
    "year": null,
    "acknowledged": false
@@ -56,7 +65,7 @@
    "source": "aweb",
    "code": "partial_relevant",
    "level": "warning",
-   "text": "relevant units partly parsed: 1",
+   "text": "relevant units partly parsed: 2",
    "page": null,
    "year": null,
    "acknowledged": false
@@ -80,17 +89,17 @@
    "acknowledged": false
   }
  ],
- "serving_feed_sha256": "b928e4c47f27ec4ca3dc1a47fed9275686d18f86c711040cd9295d1b2b4a3cf5",
- "serving_published_at": "2026-12-28T00:12:59.985707Z",
- "serving_generated_at": "2026-12-28T00:12:59.985707Z",
- "serving_content_id": "342f478082c882d3e347dbb41f352cc7d29ba9dc329e211ef06b2a930c9d0506",
+ "serving_feed_sha256": "dcdca79ad2b67b5a19f07b10b2512fffca78ef9154c91a59372125d33428280f",
+ "serving_published_at": "2026-12-29T00:24:33.982589Z",
+ "serving_generated_at": "2026-12-29T00:24:33.982589Z",
+ "serving_content_id": "988a8fc1e0ae6575e3e25606424066643b033f1f7bf0c0e8fe985dc65d467644",
  "sources": [
   {
    "source": "electionguide",
    "name": "ElectionGuide",
    "severity": "ok",
    "using_fallback": false,
-   "served_fetched_at": "2026-12-28T00:13:01.175440Z"
+   "served_fetched_at": "2026-12-29T00:24:35.329647Z"
   },
   {
    "source": "osce",
@@ -104,49 +113,49 @@
    "name": "Wikipedia",
    "severity": "warning",
    "using_fallback": false,
-   "served_fetched_at": "2026-12-28T00:13:00.991115Z"
+   "served_fetched_at": "2026-12-29T00:24:35.226863Z"
   },
   {
    "source": "ndi",
    "name": "NDI",
    "severity": "warning",
    "using_fallback": false,
-   "served_fetched_at": "2026-12-28T00:13:03.653951Z"
+   "served_fetched_at": "2026-12-29T00:24:37.340999Z"
   },
   {
    "source": "aweb",
    "name": "A-WEB",
    "severity": "warning",
    "using_fallback": false,
-   "served_fetched_at": "2026-12-28T00:13:02.361742Z"
+   "served_fetched_at": "2026-12-29T00:24:36.236646Z"
   },
   {
    "source": "eisa",
    "name": "EISA",
    "severity": "warning",
    "using_fallback": false,
-   "served_fetched_at": "2026-12-28T00:13:04.787222Z"
+   "served_fetched_at": "2026-12-29T00:24:39.084215Z"
   },
   {
    "source": "ipu",
    "name": "IPU",
    "severity": "warning",
    "using_fallback": false,
-   "served_fetched_at": "2026-12-28T00:13:02.927829Z"
+   "served_fetched_at": "2026-12-29T00:24:36.861940Z"
   },
   {
    "source": "carter",
    "name": "Carter Center",
    "severity": "ok",
    "using_fallback": false,
-   "served_fetched_at": "2026-12-28T00:13:03.317115Z"
+   "served_fetched_at": "2026-12-29T00:24:37.949333Z"
   },
   {
    "source": "eeas",
    "name": "EEAS",
    "severity": "ok",
    "using_fallback": false,
-   "served_fetched_at": "2026-12-28T00:13:03.986783Z"
+   "served_fetched_at": "2026-12-29T00:24:38.283953Z"
   }
  ],
  "acknowledged": []
