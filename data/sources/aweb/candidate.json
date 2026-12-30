@@ -1,7 +1,7 @@
 {
  "source": "aweb",
- "snapshot_id": "44d54cb0ca432550b9863154ecf6493c4dfe4a93b06968bdb989f2243e4d6f7a",
- "fetched_at": "2026-12-29T00:24:36.236646Z",
+ "snapshot_id": "0ad7bcbb35b862f52f3a90b4e7bc4a4c5835e150c1396616747a6e863e1d33a2",
+ "fetched_at": "2026-12-30T00:14:58.556295Z",
  "parser_version": "2.0",
  "registry_version": "18ca2c8621679c7c2596bcdc40ad45031d9ed6e33eb507d6319b2e94414bca7e",
  "scope": {
@@ -18,18 +18,18 @@
     "link": "https://www.aweb.org/eng/bbs/B0000007/list.do?menuNo=300052&option=all",
     "outcome": "ok",
     "unit_prefix": "aweb:calendar/",
-    "units_seen": 46,
+    "units_seen": 47,
     "revid": null,
     "detail": "",
-    "fetched_at": "2026-12-29T00:24:36.236646Z",
+    "fetched_at": "2026-12-30T00:14:58.556295Z",
     "download": {
      "outcome": "ok",
      "stage": "done",
      "http_status": 200,
      "final_url": "https://www.aweb.org/eng/bbs/B0000007/list.do?menuNo=300052&option=all",
      "content_type": "text/html;charset=utf-8",
-     "bytes": 55263,
-     "elapsed_ms": 666,
+     "bytes": 55631,
+     "elapsed_ms": 772,
      "attempts": 1,
      "error_type": null,
      "error": null,
@@ -192,7 +192,7 @@
   {
    "unit_id": "aweb:calendar/r16",
    "source": "aweb",
-   "text": "Colombia | 2026 Presidential Election (first round) | 31 May 2026",
+   "text": "Jordan | Local elections | 27 Apr 2026",
    "outcome": "parsed",
    "reason": null,
    "relevance": "unknown",
@@ -202,7 +202,7 @@
   {
    "unit_id": "aweb:calendar/r17",
    "source": "aweb",
-   "text": "Ethiopia | 2026 General Election | 01 Jun 2026",
+   "text": "Colombia | 2026 Presidential Election (first round) | 31 May 2026",
    "outcome": "parsed",
    "reason": null,
    "relevance": "unknown",
@@ -212,7 +212,7 @@
   {
    "unit_id": "aweb:calendar/r18",
    "source": "aweb",
-   "text": "Republic of Korea | 2026 Nationwide Simultaneous Local Elections | 03 Jun 2026",
+   "text": "Ethiopia | 2026 General Election | 01 Jun 2026",
    "outcome": "parsed",
    "reason": null,
    "relevance": "unknown",
@@ -222,7 +222,7 @@
   {
    "unit_id": "aweb:calendar/r19",
    "source": "aweb",
-   "text": "Armenia | 2026 Parliamentary Election | 07 Jun 2026",
+   "text": "Republic of Korea | 2026 Nationwide Simultaneous Local Elections | 03 Jun 2026",
    "outcome": "parsed",
    "reason": null,
    "relevance": "unknown",
@@ -232,7 +232,7 @@
   {
    "unit_id": "aweb:calendar/r20",
    "source": "aweb",
-   "text": "Peru | 2026 Presidential Election (2nd round) | 07 Jun 2026",
+   "text": "Armenia | 2026 Parliamentary Election | 07 Jun 2026",
    "outcome": "parsed",
    "reason": null,
    "relevance": "unknown",
@@ -242,7 +242,7 @@
   {
    "unit_id": "aweb:calendar/r21",
    "source": "aweb",
-   "text": "Colombia | 2026 Presidential Election (2nd round) | 21 Jun 2026",
+   "text": "Peru | 2026 Presidential Election (2nd round) | 07 Jun 2026",
    "outcome": "parsed",
    "reason": null,
    "relevance": "unknown",
@@ -252,7 +252,7 @@
   {
    "unit_id": "aweb:calendar/r22",
    "source": "aweb",
-   "text": "Zambia | 2026 General Election | 13 Aug 2026",
+   "text": "Colombia | 2026 Presidential Election (2nd round) | 21 Jun 2026",
    "outcome": "parsed",
    "reason": null,
    "relevance": "unknown",
@@ -262,7 +262,7 @@
   {
    "unit_id": "aweb:calendar/r23",
    "source": "aweb",
-   "text": "Haiti | 2026 General Election(first round) | 30 Aug 2026",
+   "text": "Zambia | 2026 General Election | 13 Aug 2026",
    "outcome": "parsed",
    "reason": null,
    "relevance": "unknown",
@@ -272,7 +272,7 @@
   {
    "unit_id": "aweb:calendar/r24",
    "source": "aweb",
-   "text": "Russia | 2026 Legislative Election | 20 Sep 2026",
+   "text": "Haiti | 2026 General Election(first round) | 30 Aug 2026",
    "outcome": "parsed",
    "reason": null,
    "relevance": "unknown",
@@ -282,7 +282,7 @@
   {
    "unit_id": "aweb:calendar/r25",
    "source": "aweb",
-   "text": "Latvia | 2026 Parliamentary Election | 03 Oct 2026",
+   "text": "Russia | 2026 Legislative Election | 20 Sep 2026",
    "outcome": "parsed",
    "reason": null,
    "relevance": "unknown",
@@ -292,7 +292,7 @@
   {
    "unit_id": "aweb:calendar/r26",
    "source": "aweb",
-   "text": "Brazil | 2026 General Elections (first round) | 04 Oct 2026",
+   "text": "Latvia | 2026 Parliamentary Election | 03 Oct 2026",
    "outcome": "parsed",
    "reason": null,
    "relevance": "unknown",
@@ -302,7 +302,7 @@
   {
    "unit_id": "aweb:calendar/r27",
    "source": "aweb",
-   "text": "Bosnia and Herzegovina | 2026 General Election | 04 Oct 2026",
+   "text": "Brazil | 2026 General Elections (first round) | 04 Oct 2026",
    "outcome": "parsed",
    "reason": null,
    "relevance": "unknown",
@@ -312,7 +312,7 @@
   {
    "unit_id": "aweb:calendar/r28",
    "source": "aweb",
-   "text": "Brazil | 2026 General Elections (2nd round) | 25 Oct 2026",
+   "text": "Bosnia and Herzegovina | 2026 General Election | 04 Oct 2026",
    "outcome": "parsed",
    "reason": null,
    "relevance": "unknown",
@@ -322,17 +322,17 @@
   {
    "unit_id": "aweb:calendar/r29",
    "source": "aweb",
-   "text": "South Africa | 2026 Local Government Elections | 02 Nov 2026 -31 Jan 2027",
+   "text": "Brazil | 2026 General Elections (2nd round) | 25 Oct 2026",
    "outcome": "parsed",
    "reason": null,
-   "relevance": "in_or_after_window",
+   "relevance": "unknown",
    "leftover": "",
    "duplicate_of": null
   },
   {
    "unit_id": "aweb:calendar/r30",
    "source": "aweb",
-   "text": "Taiwan | 2026 Local Elections | 28 Nov 2026",
+   "text": "South Africa | 2026 Local Government Elections | 02 Nov 2026 -31 Jan 2027",
    "outcome": "parsed",
    "reason": null,
    "relevance": "in_or_after_window",
@@ -342,7 +342,7 @@
   {
    "unit_id": "aweb:calendar/r31",
    "source": "aweb",
-   "text": "Gambia | 2026 Presidential Election | 05 Dec 2026",
+   "text": "Taiwan | 2026 Local Elections | 28 Nov 2026",
    "outcome": "parsed",
    "reason": null,
    "relevance": "in_or_after_window",
@@ -352,7 +352,7 @@
   {
    "unit_id": "aweb:calendar/r32",
    "source": "aweb",
-   "text": "South Sudan | 2026 General Election | 22 Dec 2026",
+   "text": "Gambia | 2026 Presidential Election | 05 Dec 2026",
    "outcome": "parsed",
    "reason": null,
    "relevance": "in_or_after_window",
@@ -362,7 +362,7 @@
   {
    "unit_id": "aweb:calendar/r33",
    "source": "aweb",
-   "text": "Nigeria | Presidential and National Assembly elections | 16 Jan 2027",
+   "text": "South Sudan | 2026 General Election | 22 Dec 2026",
    "outcome": "parsed",
    "reason": null,
    "relevance": "in_or_after_window",
@@ -372,7 +372,7 @@
   {
    "unit_id": "aweb:calendar/r34",
    "source": "aweb",
-   "text": "Kyrgyzstan | Presidential election | 27 Jan 2027",
+   "text": "Nigeria | Presidential and National Assembly elections | 16 Jan 2027",
    "outcome": "parsed",
    "reason": null,
    "relevance": "in_or_after_window",
@@ -382,7 +382,7 @@
   {
    "unit_id": "aweb:calendar/r35",
    "source": "aweb",
-   "text": "Fiji | General Election and Constitutional Referendum | 03 Feb 2027",
+   "text": "Kyrgyzstan | Presidential election | 27 Jan 2027",
    "outcome": "parsed",
    "reason": null,
    "relevance": "in_or_after_window",
@@ -392,7 +392,7 @@
   {
    "unit_id": "aweb:calendar/r36",
    "source": "aweb",
-   "text": "Cameroon | Parliamentary and Municipal Elections | 07 Feb 2027",
+   "text": "Fiji | General Election and Constitutional Referendum | 03 Feb 2027",
    "outcome": "parsed",
    "reason": null,
    "relevance": "in_or_after_window",
@@ -402,6 +402,16 @@
   {
    "unit_id": "aweb:calendar/r37",
    "source": "aweb",
+   "text": "Cameroon | Parliamentary and Municipal Elections | 07 Feb 2027",
+   "outcome": "parsed",
+   "reason": null,
+   "relevance": "in_or_after_window",
+   "leftover": "",
+   "duplicate_of": null
+  },
+  {
+   "unit_id": "aweb:calendar/r38",
+   "source": "aweb",
    "text": "South Suda | Presidential and Parliamentary Elections | 11 Feb 2027",
    "outcome": "partial",
    "reason": "place_unregistered",
@@ -410,7 +420,7 @@
    "duplicate_of": null
   },
   {
-   "unit_id": "aweb:calendar/r38",
+   "unit_id": "aweb:calendar/r39",
    "source": "aweb",
    "text": "Mongolia | Presidential Election | 25 Feb 2027",
    "outcome": "parsed",
@@ -420,7 +430,7 @@
    "duplicate_of": null
   },
   {
-   "unit_id": "aweb:calendar/r39",
+   "unit_id": "aweb:calendar/r40",
    "source": "aweb",
    "text": "Gambia | Parliamentary Election | 10 Apr 2027",
    "outcome": "parsed",
@@ -430,7 +440,7 @@
    "duplicate_of": null
   },
   {
-   "unit_id": "aweb:calendar/r40",
+   "unit_id": "aweb:calendar/r41",
    "source": "aweb",
    "text": "France | Presidential Election (1st Round) | 11 Apr 2027",
    "outcome": "parsed",
@@ -440,7 +450,7 @@
    "duplicate_of": null
   },
   {
-   "unit_id": "aweb:calendar/r41",
+   "unit_id": "aweb:calendar/r42",
    "source": "aweb",
    "text": "France | Presidential Election (2nd Round Runoff) | 25 Apr 2027",
    "outcome": "parsed",
@@ -450,7 +460,7 @@
    "duplicate_of": null
   },
   {
-   "unit_id": "aweb:calendar/r42",
+   "unit_id": "aweb:calendar/r43",
    "source": "aweb",
    "text": "Albania | Local elections | 09 May 2027",
    "outcome": "parsed",
@@ -460,7 +470,7 @@
    "duplicate_of": null
   },
   {
-   "unit_id": "aweb:calendar/r43",
+   "unit_id": "aweb:calendar/r44",
    "source": "aweb",
    "text": "Mexico | Federal Chamber of Deputies and Local Elections | 06 Jun 2027",
    "outcome": "parsed",
@@ -470,7 +480,7 @@
    "duplicate_of": null
   },
   {
-   "unit_id": "aweb:calendar/r44",
+   "unit_id": "aweb:calendar/r45",
    "source": "aweb",
    "text": "Guatemala | General elections | 27 Jun 2027",
    "outcome": "parsed",
@@ -480,7 +490,7 @@
    "duplicate_of": null
   },
   {
-   "unit_id": "aweb:calendar/r45",
+   "unit_id": "aweb:calendar/r46",
    "source": "aweb",
    "text": "Kenya | General Elections (Presidential, National Assembly, Senate, and Governors) | 10 Aug 2027",
    "outcome": "parsed",
@@ -490,7 +500,7 @@
    "duplicate_of": null
   },
   {
-   "unit_id": "aweb:calendar/r46",
+   "unit_id": "aweb:calendar/r47",
    "source": "aweb",
    "text": "Palestine | presidential and legislative elections | 11 Sep 2027",
    "outcome": "parsed",
@@ -969,6 +979,39 @@
    "source": "aweb",
    "link": "https://www.aweb.org/eng/bbs/B0000007/list.do?menuNo=300052&option=all",
    "source_event_id": null,
+   "place_raw": "Jordan",
+   "place_id": "iso:JO",
+   "jurisdiction": null,
+   "jurisdiction_kind": "nationwide",
+   "level": "subnational",
+   "institution": null,
+   "office_class": "local_council",
+   "office_label": "Local elections",
+   "aggregate": true,
+   "kind": "aggregate",
+   "round": null,
+   "date": "2026-04-27",
+   "end_date": "2026-04-27",
+   "date_precision": "day",
+   "year": 2026,
+   "date_meaning": "voting_period",
+   "date_status": "unknown",
+   "date_text": "27 Apr 2026",
+   "status_claim": null,
+   "previous_date_text": null,
+   "evidence_kind": "calendar",
+   "indirect": false,
+   "fetched_at": null,
+   "fallback": false,
+   "snapshot_id": null,
+   "provisional": false
+  },
+  {
+   "unit_id": "aweb:calendar/r17",
+   "claim_id": "aweb:calendar/r17#0",
+   "source": "aweb",
+   "link": "https://www.aweb.org/eng/bbs/B0000007/list.do?menuNo=300052&option=all",
+   "source_event_id": null,
    "place_raw": "Colombia",
    "place_id": "iso:CO",
    "jurisdiction": null,
@@ -997,8 +1040,8 @@
    "provisional": false
   },
   {
-   "unit_id": "aweb:calendar/r17",
-   "claim_id": "aweb:calendar/r17#0",
+   "unit_id": "aweb:calendar/r18",
+   "claim_id": "aweb:calendar/r18#0",
    "source": "aweb",
    "link": "https://www.aweb.org/eng/bbs/B0000007/list.do?menuNo=300052&option=all",
    "source_event_id": null,
@@ -1030,8 +1073,8 @@
    "provisional": false
   },
   {
-   "unit_id": "aweb:calendar/r18",
-   "claim_id": "aweb:calendar/r18#0",
+   "unit_id": "aweb:calendar/r19",
+   "claim_id": "aweb:calendar/r19#0",
    "source": "aweb",
    "link": "https://www.aweb.org/eng/bbs/B0000007/list.do?menuNo=300052&option=all",
    "source_event_id": null,
@@ -1063,8 +1106,8 @@
    "provisional": false
   },
   {
-   "unit_id": "aweb:calendar/r19",
-   "claim_id": "aweb:calendar/r19#0",
+   "unit_id": "aweb:calendar/r20",
+   "claim_id": "aweb:calendar/r20#0",
    "source": "aweb",
    "link": "https://www.aweb.org/eng/bbs/B0000007/list.do?menuNo=300052&option=all",
    "source_event_id": null,
@@ -1096,8 +1139,8 @@
    "provisional": false
   },
   {
-   "unit_id": "aweb:calendar/r20",
-   "claim_id": "aweb:calendar/r20#0",
+   "unit_id": "aweb:calendar/r21",
+   "claim_id": "aweb:calendar/r21#0",
    "source": "aweb",
    "link": "https://www.aweb.org/eng/bbs/B0000007/list.do?menuNo=300052&option=all",
    "source_event_id": null,
@@ -1129,8 +1172,8 @@
    "provisional": false
   },
   {
-   "unit_id": "aweb:calendar/r21",
-   "claim_id": "aweb:calendar/r21#0",
+   "unit_id": "aweb:calendar/r22",
+   "claim_id": "aweb:calendar/r22#0",
    "source": "aweb",
    "link": "https://www.aweb.org/eng/bbs/B0000007/list.do?menuNo=300052&option=all",
    "source_event_id": null,
@@ -1162,8 +1205,8 @@
    "provisional": false
   },
   {
-   "unit_id": "aweb:calendar/r22",
-   "claim_id": "aweb:calendar/r22#0",
+   "unit_id": "aweb:calendar/r23",
+   "claim_id": "aweb:calendar/r23#0",
    "source": "aweb",
    "link": "https://www.aweb.org/eng/bbs/B0000007/list.do?menuNo=300052&option=all",
    "source_event_id": null,
@@ -1195,8 +1238,8 @@
    "provisional": false
   },
   {
-   "unit_id": "aweb:calendar/r23",
-   "claim_id": "aweb:calendar/r23#0",
+   "unit_id": "aweb:calendar/r24",
+   "claim_id": "aweb:calendar/r24#0",
    "source": "aweb",
    "link": "https://www.aweb.org/eng/bbs/B0000007/list.do?menuNo=300052&option=all",
    "source_event_id": null,
@@ -1228,8 +1271,8 @@
    "provisional": false
   },
   {
-   "unit_id": "aweb:calendar/r24",
-   "claim_id": "aweb:calendar/r24#0",
+   "unit_id": "aweb:calendar/r25",
+   "claim_id": "aweb:calendar/r25#0",
    "source": "aweb",
    "link": "https://www.aweb.org/eng/bbs/B0000007/list.do?menuNo=300052&option=all",
    "source_event_id": null,
@@ -1261,8 +1304,8 @@
    "provisional": false
   },
   {
-   "unit_id": "aweb:calendar/r25",
-   "claim_id": "aweb:calendar/r25#0",
+   "unit_id": "aweb:calendar/r26",
+   "claim_id": "aweb:calendar/r26#0",
    "source": "aweb",
    "link": "https://www.aweb.org/eng/bbs/B0000007/list.do?menuNo=300052&option=all",
    "source_event_id": null,
@@ -1294,8 +1337,8 @@
    "provisional": false
   },
   {
-   "unit_id": "aweb:calendar/r26",
-   "claim_id": "aweb:calendar/r26#0",
+   "unit_id": "aweb:calendar/r27",
+   "claim_id": "aweb:calendar/r27#0",
    "source": "aweb",
    "link": "https://www.aweb.org/eng/bbs/B0000007/list.do?menuNo=300052&option=all",
    "source_event_id": null,
@@ -1327,8 +1370,8 @@
    "provisional": false
   },
   {
-   "unit_id": "aweb:calendar/r27",
-   "claim_id": "aweb:calendar/r27#0",
+   "unit_id": "aweb:calendar/r28",
+   "claim_id": "aweb:calendar/r28#0",
    "source": "aweb",
    "link": "https://www.aweb.org/eng/bbs/B0000007/list.do?menuNo=300052&option=all",
    "source_event_id": null,
@@ -1360,8 +1403,8 @@
    "provisional": false
   },
   {
-   "unit_id": "aweb:calendar/r28",
-   "claim_id": "aweb:calendar/r28#0",
+   "unit_id": "aweb:calendar/r29",
+   "claim_id": "aweb:calendar/r29#0",
    "source": "aweb",
    "link": "https://www.aweb.org/eng/bbs/B0000007/list.do?menuNo=300052&option=all",
    "source_event_id": null,
@@ -1393,8 +1436,8 @@
    "provisional": false
   },
   {
-   "unit_id": "aweb:calendar/r29",
-   "claim_id": "aweb:calendar/r29#0",
+   "unit_id": "aweb:calendar/r30",
+   "claim_id": "aweb:calendar/r30#0",
    "source": "aweb",
    "link": "https://www.aweb.org/eng/bbs/B0000007/list.do?menuNo=300052&option=all",
    "source_event_id": null,
@@ -1426,8 +1469,8 @@
    "provisional": false
   },
   {
-   "unit_id": "aweb:calendar/r30",
-   "claim_id": "aweb:calendar/r30#0",
+   "unit_id": "aweb:calendar/r31",
+   "claim_id": "aweb:calendar/r31#0",
    "source": "aweb",
    "link": "https://www.aweb.org/eng/bbs/B0000007/list.do?menuNo=300052&option=all",
    "source_event_id": null,
@@ -1459,8 +1502,8 @@
    "provisional": false
   },
   {
-   "unit_id": "aweb:calendar/r31",
-   "claim_id": "aweb:calendar/r31#0",
+   "unit_id": "aweb:calendar/r32",
+   "claim_id": "aweb:calendar/r32#0",
    "source": "aweb",
    "link": "https://www.aweb.org/eng/bbs/B0000007/list.do?menuNo=300052&option=all",
    "source_event_id": null,
@@ -1492,8 +1535,8 @@
    "provisional": false
   },
   {
-   "unit_id": "aweb:calendar/r32",
-   "claim_id": "aweb:calendar/r32#0",
+   "unit_id": "aweb:calendar/r33",
+   "claim_id": "aweb:calendar/r33#0",
    "source": "aweb",
    "link": "https://www.aweb.org/eng/bbs/B0000007/list.do?menuNo=300052&option=all",
    "source_event_id": null,
@@ -1525,8 +1568,8 @@
    "provisional": false
   },
   {
-   "unit_id": "aweb:calendar/r33",
-   "claim_id": "aweb:calendar/r33#0",
+   "unit_id": "aweb:calendar/r34",
+   "claim_id": "aweb:calendar/r34#0",
    "source": "aweb",
    "link": "https://www.aweb.org/eng/bbs/B0000007/list.do?menuNo=300052&option=all",
    "source_event_id": null,
@@ -1558,8 +1601,8 @@
    "provisional": false
   },
   {
-   "unit_id": "aweb:calendar/r34",
-   "claim_id": "aweb:calendar/r34#0",
+   "unit_id": "aweb:calendar/r35",
+   "claim_id": "aweb:calendar/r35#0",
    "source": "aweb",
    "link": "https://www.aweb.org/eng/bbs/B0000007/list.do?menuNo=300052&option=all",
    "source_event_id": null,
@@ -1591,8 +1634,8 @@
    "provisional": false
   },
   {
-   "unit_id": "aweb:calendar/r35",
-   "claim_id": "aweb:calendar/r35#0",
+   "unit_id": "aweb:calendar/r36",
+   "claim_id": "aweb:calendar/r36#0",
    "source": "aweb",
    "link": "https://www.aweb.org/eng/bbs/B0000007/list.do?menuNo=300052&option=all",
    "source_event_id": null,
@@ -1624,8 +1667,8 @@
    "provisional": false
   },
   {
-   "unit_id": "aweb:calendar/r36",
-   "claim_id": "aweb:calendar/r36#0",
+   "unit_id": "aweb:calendar/r37",
+   "claim_id": "aweb:calendar/r37#0",
    "source": "aweb",
    "link": "https://www.aweb.org/eng/bbs/B0000007/list.do?menuNo=300052&option=all",
    "source_event_id": null,
@@ -1657,8 +1700,8 @@
    "provisional": false
   },
   {
-   "unit_id": "aweb:calendar/r37",
-   "claim_id": "aweb:calendar/r37#0",
+   "unit_id": "aweb:calendar/r38",
+   "claim_id": "aweb:calendar/r38#0",
    "source": "aweb",
    "link": "https://www.aweb.org/eng/bbs/B0000007/list.do?menuNo=300052&option=all",
    "source_event_id": null,
@@ -1690,8 +1733,8 @@
    "provisional": false
   },
   {
-   "unit_id": "aweb:calendar/r38",
-   "claim_id": "aweb:calendar/r38#0",
+   "unit_id": "aweb:calendar/r39",
+   "claim_id": "aweb:calendar/r39#0",
    "source": "aweb",
    "link": "https://www.aweb.org/eng/bbs/B0000007/list.do?menuNo=300052&option=all",
    "source_event_id": null,
@@ -1723,8 +1766,8 @@
    "provisional": false
   },
   {
-   "unit_id": "aweb:calendar/r39",
-   "claim_id": "aweb:calendar/r39#0",
+   "unit_id": "aweb:calendar/r40",
+   "claim_id": "aweb:calendar/r40#0",
    "source": "aweb",
    "link": "https://www.aweb.org/eng/bbs/B0000007/list.do?menuNo=300052&option=all",
    "source_event_id": null,
@@ -1756,8 +1799,8 @@
    "provisional": false
   },
   {
-   "unit_id": "aweb:calendar/r40",
-   "claim_id": "aweb:calendar/r40#0",
+   "unit_id": "aweb:calendar/r41",
+   "claim_id": "aweb:calendar/r41#0",
    "source": "aweb",
    "link": "https://www.aweb.org/eng/bbs/B0000007/list.do?menuNo=300052&option=all",
    "source_event_id": null,
@@ -1789,8 +1832,8 @@
    "provisional": false
   },
   {
-   "unit_id": "aweb:calendar/r41",
-   "claim_id": "aweb:calendar/r41#0",
+   "unit_id": "aweb:calendar/r42",
+   "claim_id": "aweb:calendar/r42#0",
    "source": "aweb",
    "link": "https://www.aweb.org/eng/bbs/B0000007/list.do?menuNo=300052&option=all",
    "source_event_id": null,
@@ -1822,8 +1865,8 @@
    "provisional": false
   },
   {
-   "unit_id": "aweb:calendar/r42",
-   "claim_id": "aweb:calendar/r42#0",
+   "unit_id": "aweb:calendar/r43",
+   "claim_id": "aweb:calendar/r43#0",
    "source": "aweb",
    "link": "https://www.aweb.org/eng/bbs/B0000007/list.do?menuNo=300052&option=all",
    "source_event_id": null,
@@ -1855,8 +1898,8 @@
    "provisional": false
   },
   {
-   "unit_id": "aweb:calendar/r43",
-   "claim_id": "aweb:calendar/r43#0",
+   "unit_id": "aweb:calendar/r44",
+   "claim_id": "aweb:calendar/r44#0",
    "source": "aweb",
    "link": "https://www.aweb.org/eng/bbs/B0000007/list.do?menuNo=300052&option=all",
    "source_event_id": null,
@@ -1888,8 +1931,8 @@
    "provisional": false
   },
   {
-   "unit_id": "aweb:calendar/r44",
-   "claim_id": "aweb:calendar/r44#0",
+   "unit_id": "aweb:calendar/r45",
+   "claim_id": "aweb:calendar/r45#0",
    "source": "aweb",
    "link": "https://www.aweb.org/eng/bbs/B0000007/list.do?menuNo=300052&option=all",
    "source_event_id": null,
@@ -1921,8 +1964,8 @@
    "provisional": false
   },
   {
-   "unit_id": "aweb:calendar/r45",
-   "claim_id": "aweb:calendar/r45#0",
+   "unit_id": "aweb:calendar/r46",
+   "claim_id": "aweb:calendar/r46#0",
    "source": "aweb",
    "link": "https://www.aweb.org/eng/bbs/B0000007/list.do?menuNo=300052&option=all",
    "source_event_id": null,
@@ -1954,8 +1997,8 @@
    "provisional": false
   },
   {
-   "unit_id": "aweb:calendar/r46",
-   "claim_id": "aweb:calendar/r46#0",
+   "unit_id": "aweb:calendar/r47",
+   "claim_id": "aweb:calendar/r47#0",
    "source": "aweb",
    "link": "https://www.aweb.org/eng/bbs/B0000007/list.do?menuNo=300052&option=all",
    "source_event_id": null,

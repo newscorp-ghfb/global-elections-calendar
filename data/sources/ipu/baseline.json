@@ -1,7 +1,7 @@
 {
  "source": "ipu",
- "snapshot_id": "24a39d1c6b319b7f344d8fa914542881b9543c94d2d2bb737ef270a427a4d2e5",
- "fetched_at": "2026-12-29T00:24:36.861940Z",
+ "snapshot_id": "032f99f3ed4a22aaaf406698a69451f7ac04293a4db7349e4b9c0a2037742949",
+ "fetched_at": "2026-12-30T00:14:59.156782Z",
  "parser_version": "2.0",
  "registry_version": "18ca2c8621679c7c2596bcdc40ad45031d9ed6e33eb507d6319b2e94414bca7e",
  "scope": {
@@ -21,15 +21,15 @@
     "units_seen": 279,
     "revid": null,
     "detail": "",
-    "fetched_at": "2026-12-29T00:24:36.861940Z",
+    "fetched_at": "2026-12-30T00:14:59.156782Z",
     "download": {
      "outcome": "ok",
      "stage": "done",
      "http_status": 200,
      "final_url": "https://data.ipu.org/elections/",
      "content_type": "text/html; charset=UTF-8",
-     "bytes": 409935,
-     "elapsed_ms": 304,
+     "bytes": 410011,
+     "elapsed_ms": 283,
      "attempts": 1,
      "error_type": null,
      "error": null,
@@ -1122,10 +1122,10 @@
   {
    "unit_id": "ipu:elections/r109",
    "source": "ipu",
-   "text": "Guinea | Senate | Bicameral | Upper chamber | Indirectly elected | - | - | -",
-   "outcome": "ignored",
-   "reason": "no_expected_date",
-   "relevance": "unknown",
+   "text": "Guinea | Senate | Bicameral | Upper chamber | Indirectly elected | 20 Dec 2026 | - | 31 Dec 2032",
+   "outcome": "parsed",
+   "reason": null,
+   "relevance": "in_or_after_window",
    "leftover": "",
    "duplicate_of": null
   },
@@ -5829,6 +5829,39 @@
    "previous_date_text": null,
    "evidence_kind": "expected_renewal",
    "indirect": false,
+   "fetched_at": null,
+   "fallback": false,
+   "snapshot_id": null,
+   "provisional": false
+  },
+  {
+   "unit_id": "ipu:elections/r109",
+   "claim_id": "ipu:elections/r109#0",
+   "source": "ipu",
+   "link": "https://data.ipu.org/parliament/GN/GN-UC01/elections/elections",
+   "source_event_id": "ipu:GN-UC01",
+   "place_raw": "Guinea",
+   "place_id": "iso:GN",
+   "jurisdiction": null,
+   "jurisdiction_kind": "nationwide",
+   "level": "national",
+   "institution": null,
+   "office_class": "upper_house",
+   "office_label": "Senate",
+   "aggregate": false,
+   "kind": "candidate_election",
+   "round": null,
+   "date": "2032-12-01",
+   "end_date": "2032-12-31",
+   "date_precision": "month",
+   "year": 2032,
+   "date_meaning": "expected_window",
+   "date_status": "tentative",
+   "date_text": "31 Dec 2032",
+   "status_claim": null,
+   "previous_date_text": null,
+   "evidence_kind": "expected_renewal",
+   "indirect": true,
    "fetched_at": null,
    "fallback": false,
    "snapshot_id": null,
@@ -10558,12 +10591,6 @@
  "units_seen_history": [
   {
    "scope": "elections",
-   "fetched_at": "2026-11-30T00:13:55.364743Z",
-   "units_seen": 278,
-   "claims": 234
-  },
-  {
-   "scope": "elections",
    "fetched_at": "2026-12-01T00:14:48.030814Z",
    "units_seen": 278,
    "claims": 234
@@ -10735,6 +10762,12 @@
    "fetched_at": "2026-12-29T00:24:36.861940Z",
    "units_seen": 279,
    "claims": 234
+  },
+  {
+   "scope": "elections",
+   "fetched_at": "2026-12-30T00:14:59.156782Z",
+   "units_seen": 279,
+   "claims": 235
   }
  ],
  "disappeared": [],

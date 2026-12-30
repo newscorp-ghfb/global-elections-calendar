@@ -1,11 +1,11 @@
 # Elections calendar health
 
-- Generated: 2026-12-29T00:24:33.982589Z
+- Generated: 2026-12-30T00:14:56.270959Z
 - Outcome: published
 - Verdict: red
 - Severity: error
 - Data as of: 2026-12-21T00:13:41.748228Z
-- Feed: 344640 bytes of a 524288 byte budget
+- Feed: 339774 bytes of a 524288 byte budget
 
 ## Run
 
@@ -15,32 +15,32 @@ No run reasons.
 
 | Source | Severity | Acceptance | Served data fetched | Open reasons |
 | --- | --- | --- | --- | --- |
-| ElectionGuide | ok | promoted | 2026-12-29T00:24:35.329647Z | 0 |
+| ElectionGuide | warning | promoted | 2026-12-30T00:14:57.606772Z | 1 |
 | OSCE\/ODIHR | error | fallback | 2026-12-21T00:13:41.748228Z | 2 |
-| Wikipedia | warning | promoted | 2026-12-29T00:24:35.226863Z | 1 (+1 known) |
-| NDI | warning | promoted | 2026-12-29T00:24:37.340999Z | 0 (+1 known) |
-| A\-WEB | warning | promoted | 2026-12-29T00:24:36.236646Z | 1 (+1 known) |
-| EISA | warning | promoted | 2026-12-29T00:24:39.084215Z | 0 (+1 known) |
-| IPU | warning | promoted | 2026-12-29T00:24:36.861940Z | 0 (+1 known) |
-| Carter Center | ok | promoted | 2026-12-29T00:24:37.949333Z | 0 |
-| EEAS | ok | promoted | 2026-12-29T00:24:38.283953Z | 0 |
+| Wikipedia | warning | promoted | 2026-12-30T00:14:57.325740Z | 0 (+2 known) |
+| NDI | warning | promoted | 2026-12-30T00:15:01.744601Z | 0 (+1 known) |
+| A\-WEB | warning | promoted | 2026-12-30T00:14:58.556295Z | 0 (+2 known) |
+| EISA | warning | promoted | 2026-12-30T00:15:01.053007Z | 0 (+1 known) |
+| IPU | warning | promoted | 2026-12-30T00:14:59.156782Z | 0 (+1 known) |
+| Carter Center | ok | promoted | 2026-12-30T00:14:59.648641Z | 0 |
+| EEAS | ok | promoted | 2026-12-30T00:14:59.902932Z | 0 |
 
 ## ElectionGuide
 
-- Download: ok; HTTP 200; 910198 bytes, 3 attempts, 2864 ms; pages 3 of 3 ok, 0 failed, stop complete; url https\:\/\/www\.electionguide\.org\/elections\/type\/upcoming\/
-- Parse: parser 2\.0; 327 units (226 parsed, 0 partial, 1 unparsed, 100 ignored); 226 claims; relevance 0 in or after the window, 0 unknown, 1 before it; 302 ms
-- Ignored: duplicate 100
-- Coverage: all: 3 pages, 327 units, ok
-- Snapshot: promoted; fallback no; served d071a021628549a7cc9545685d91aa8d80379e017e09b8bab1d69816d310aacf, fetched 2026-12-29T00:24:35.329647Z; baseline units 328; comparable yes
+- Download: ok; HTTP 200; 1003592 bytes, 3 attempts, 2073 ms; pages 3 of 3 ok, 0 failed, stop complete; url https\:\/\/www\.electionguide\.org\/elections\/type\/upcoming\/
+- Parse: parser 2\.0; 364 units (260 parsed, 2 partial, 1 unparsed, 101 ignored); 262 claims; relevance 2 in or after the window, 0 unknown, 1 before it; 335 ms
+- Ignored: duplicate 101
+- Coverage: all: 3 pages, 364 units, ok
+- Snapshot: promoted; fallback no; served c8cf5b3083be70ef67c121e61cd00c8c0a573209dab338ff8bf4b10c3b8790ce, fetched 2026-12-30T00:14:57.606772Z; baseline units 327; comparable yes
 - Match: 29 of 37 eligible matched, 8 unmatched, 6 fresh peers, informative yes
 
 ### Reasons
 
-No reasons.
+- **warning** partial\_relevant: relevant units partly parsed\: 2 — acknowledge each unit by its full text (unit_text in attention_full.json)
 
 ## OSCE\/ODIHR
 
-- Download: http\_error; HTTP 403; 5240 bytes, 1 attempts, 506 ms; pages 0 of 1 ok, 1 failed, stop complete; error HTTP 403; url https\:\/\/odihr\.osce\.org\/odihr\/elections
+- Download: http\_error; HTTP 403; 5244 bytes, 1 attempts, 403 ms; pages 0 of 1 ok, 1 failed, stop complete; error HTTP 403; url https\:\/\/odihr\.osce\.org\/odihr\/elections
 - Parse: parser 2\.0; 0 units (0 parsed, 0 partial, 0 unparsed, 0 ignored); 0 claims; relevance 0 in or after the window, 0 unknown, 0 before it; 0 ms
 - Ignored: none
 - Coverage: all: 1 pages, 0 units, http\_error
@@ -54,17 +54,17 @@ No reasons.
 
 ## Wikipedia
 
-- Download: ok; HTTP 200; 615510 bytes, 4 attempts, 1257 ms; pages 4 of 4 ok, 0 failed, stop complete; url https\:\/\/en\.wikipedia\.org\/w\/api\.php\?action\=parse\&page\=2026\_national\_electoral\_calendar\&prop\=text\%7Crevid\&format\=json\&formatversion\=2\&maxlag\=5\&disabletoc\=1
-- Parse: parser 2\.0; 789 units (556 parsed, 77 partial, 24 unparsed, 132 ignored); 696 claims; relevance 65 in or after the window, 36 unknown, 0 before it; 338 ms
+- Download: ok; HTTP 200; 615586 bytes, 4 attempts, 668 ms; pages 4 of 4 ok, 0 failed, stop complete; url https\:\/\/en\.wikipedia\.org\/w\/api\.php\?action\=parse\&page\=2026\_national\_electoral\_calendar\&prop\=text\%7Crevid\&format\=json\&formatversion\=2\&maxlag\=5\&disabletoc\=1
+- Parse: parser 2\.0; 789 units (556 parsed, 77 partial, 24 unparsed, 132 ignored); 696 claims; relevance 65 in or after the window, 36 unknown, 0 before it; 374 ms
 - Ignored: container\_item 132
 - Coverage: 2026: 2 pages, 648 units, ok; 2027: 2 pages, 141 units, ok
-- Snapshot: promoted; fallback no; served 788e3f3f398286ae6ac5be1d5c8d28abe37ce005250b76259fd797fe22e46c59, fetched 2026-12-29T00:24:35.226863Z; baseline units 785; comparable yes
+- Snapshot: promoted; fallback no; served dbdafa868a172e20124614269a214e20403d7617f3cc9b420c79ccbda2a3457a, fetched 2026-12-30T00:14:57.325740Z; baseline units 789; comparable yes
 - Match: 29 of 47 eligible matched, 18 unmatched, 7 fresh peers, informative yes
 
 ### Reasons
 
 - **warning** unparsed\_relevant: relevant units unparsed\: 24 — known: all of these units were in the last served data, so the run is not red for it
-- **warning** partial\_relevant: relevant units partly parsed\: 77 — acknowledge each unit by its full text (unit_text in attention_full.json)
+- **warning** partial\_relevant: relevant units partly parsed\: 77 — known: all of these units were in the last served data, so the run is not red for it
 
 ### Unparsed samples
 
@@ -76,11 +76,11 @@ No reasons.
 
 ## NDI
 
-- Download: ok; HTTP 200; 338737 bytes, 2 attempts, 2743 ms; pages 2 of 2 ok, 0 failed, stop complete; url https\:\/\/www\.ndi\.org\/elections\-calendar\?page\=0
-- Parse: parser 2\.0; 32 units (31 parsed, 1 partial, 0 unparsed, 0 ignored); 32 claims; relevance 0 in or after the window, 1 unknown, 0 before it; 158 ms
+- Download: ok; HTTP 200; 338633 bytes, 2 attempts, 4810 ms; pages 2 of 2 ok, 0 failed, stop complete; url https\:\/\/www\.ndi\.org\/elections\-calendar\?page\=0
+- Parse: parser 2\.0; 32 units (31 parsed, 1 partial, 0 unparsed, 0 ignored); 32 claims; relevance 0 in or after the window, 1 unknown, 0 before it; 143 ms
 - Ignored: none
 - Coverage: all: 2 pages, 32 units, ok
-- Snapshot: promoted; fallback no; served 5dcce1e0ed3b4d2af25e60178d27366d35e3b7ba5b728e4da67b7b74b105589d, fetched 2026-12-29T00:24:37.340999Z; baseline units 32; comparable yes
+- Snapshot: promoted; fallback no; served 10b09de46fd96eabb6b47f777cace757b8e8f5111ba4d545d34dd29f4e0d5006, fetched 2026-12-30T00:15:01.744601Z; baseline units 32; comparable yes
 - Match: 2 of 3 eligible matched, 1 unmatched, 6 fresh peers, informative no
 
 ### Reasons
@@ -89,17 +89,17 @@ No reasons.
 
 ## A\-WEB
 
-- Download: ok; HTTP 200; 55263 bytes, 1 attempts, 666 ms; pages 1 of 1 ok, 0 failed, stop complete; url https\:\/\/www\.aweb\.org\/eng\/bbs\/B0000007\/list\.do\?menuNo\=300052\&option\=all
-- Parse: parser 2\.0; 46 units (43 parsed, 2 partial, 1 unparsed, 0 ignored); 45 claims; relevance 1 in or after the window, 2 unknown, 0 before it; 25 ms
+- Download: ok; HTTP 200; 55631 bytes, 1 attempts, 772 ms; pages 1 of 1 ok, 0 failed, stop complete; url https\:\/\/www\.aweb\.org\/eng\/bbs\/B0000007\/list\.do\?menuNo\=300052\&option\=all
+- Parse: parser 2\.0; 47 units (44 parsed, 2 partial, 1 unparsed, 0 ignored); 46 claims; relevance 1 in or after the window, 2 unknown, 0 before it; 27 ms
 - Ignored: none
-- Coverage: all: 1 pages, 46 units, ok
-- Snapshot: promoted; fallback no; served 44d54cb0ca432550b9863154ecf6493c4dfe4a93b06968bdb989f2243e4d6f7a, fetched 2026-12-29T00:24:36.236646Z; baseline units 31; comparable yes
+- Coverage: all: 1 pages, 47 units, ok
+- Snapshot: promoted; fallback no; served 0ad7bcbb35b862f52f3a90b4e7bc4a4c5835e150c1396616747a6e863e1d33a2, fetched 2026-12-30T00:14:58.556295Z; baseline units 46; comparable yes
 - Match: 5 of 6 eligible matched, 1 unmatched, 6 fresh peers, informative yes
 
 ### Reasons
 
 - **warning** unparsed\_relevant: relevant units unparsed\: 1 — known: all of these units were in the last served data, so the run is not red for it
-- **warning** partial\_relevant: relevant units partly parsed\: 2 — acknowledge each unit by its full text (unit_text in attention_full.json)
+- **warning** partial\_relevant: relevant units partly parsed\: 2 — known: all of these units were in the last served data, so the run is not red for it
 
 ### Unparsed samples
 
@@ -107,11 +107,11 @@ No reasons.
 
 ## EISA
 
-- Download: not\_published\_yet; HTTP 200; 464542 bytes, 2 attempts, 3621 ms; pages 2 of 2 ok, 0 failed, stop complete; url https\:\/\/www\.eisa\.org\/election\-calendar\/
-- Parse: parser 2\.0; 22 units (20 parsed, 0 partial, 2 unparsed, 0 ignored); 25 claims; relevance 0 in or after the window, 2 unknown, 0 before it; 63 ms
+- Download: not\_published\_yet; HTTP 200; 464554 bytes, 2 attempts, 3780 ms; pages 2 of 2 ok, 0 failed, stop complete; url https\:\/\/www\.eisa\.org\/election\-calendar\/
+- Parse: parser 2\.0; 22 units (20 parsed, 0 partial, 2 unparsed, 0 ignored); 25 claims; relevance 0 in or after the window, 2 unknown, 0 before it; 85 ms
 - Ignored: none
 - Coverage: 2026: 1 pages, 22 units, ok; all: 1 pages, 0 units, ok
-- Snapshot: promoted; fallback no; served b5dc64eb82697dc61b7943eeac913545249e025a77c60d53cb6fb9315e6ed94a, fetched 2026-12-29T00:24:39.084215Z; baseline units 22; comparable yes
+- Snapshot: promoted; fallback no; served b5dc64eb82697dc61b7943eeac913545249e025a77c60d53cb6fb9315e6ed94a, fetched 2026-12-30T00:15:01.053007Z; baseline units 22; comparable yes
 - Match: 2 of 4 eligible matched, 2 unmatched, 6 fresh peers, informative no
 
 ### Reasons
@@ -126,11 +126,11 @@ No reasons.
 
 ## IPU
 
-- Download: ok; HTTP 200; 409935 bytes, 1 attempts, 304 ms; pages 1 of 1 ok, 0 failed, stop complete; url https\:\/\/data\.ipu\.org\/elections\/
-- Parse: parser 2\.0; 279 units (234 parsed, 0 partial, 4 unparsed, 41 ignored); 234 claims; relevance 4 in or after the window, 0 unknown, 0 before it; 216 ms
-- Ignored: appointed\_chamber 28, inactive\_chamber 7, no\_expected\_date 6
+- Download: ok; HTTP 200; 410011 bytes, 1 attempts, 283 ms; pages 1 of 1 ok, 0 failed, stop complete; url https\:\/\/data\.ipu\.org\/elections\/
+- Parse: parser 2\.0; 279 units (235 parsed, 0 partial, 4 unparsed, 40 ignored); 235 claims; relevance 4 in or after the window, 0 unknown, 0 before it; 218 ms
+- Ignored: appointed\_chamber 28, inactive\_chamber 7, no\_expected\_date 5
 - Coverage: all: 1 pages, 279 units, ok
-- Snapshot: promoted; fallback no; served 24a39d1c6b319b7f344d8fa914542881b9543c94d2d2bb737ef270a427a4d2e5, fetched 2026-12-29T00:24:36.861940Z; baseline units 279; comparable yes
+- Snapshot: promoted; fallback no; served 032f99f3ed4a22aaaf406698a69451f7ac04293a4db7349e4b9c0a2037742949, fetched 2026-12-30T00:14:59.156782Z; baseline units 279; comparable yes
 - Match: 7 of 9 eligible matched, 2 unmatched, 6 fresh peers, informative yes
 
 ### Reasons
@@ -146,11 +146,11 @@ No reasons.
 
 ## Carter Center
 
-- Download: ok; HTTP 200; 154350 bytes, 1 attempts, 783 ms; pages 1 of 1 ok, 0 failed, stop complete; url https\:\/\/www\.cartercenter\.org\/programs\/democracy\/elections\-observed\/
-- Parse: parser 2\.0; 61 units (14 parsed, 0 partial, 46 unparsed, 1 ignored); 19 claims; relevance 0 in or after the window, 0 unknown, 46 before it; 27 ms
+- Download: ok; HTTP 200; 154349 bytes, 1 attempts, 173 ms; pages 1 of 1 ok, 0 failed, stop complete; url https\:\/\/www\.cartercenter\.org\/programs\/democracy\/elections\-observed\/
+- Parse: parser 2\.0; 61 units (14 parsed, 0 partial, 46 unparsed, 1 ignored); 19 claims; relevance 0 in or after the window, 0 unknown, 46 before it; 31 ms
 - Ignored: footnote 1
 - Coverage: all: 1 pages, 61 units, ok
-- Snapshot: promoted; fallback no; served 65a8d2389460383e9571eff73b4af8885aeb6b29aecf74ef66f783aa4fffe6cb, fetched 2026-12-29T00:24:37.949333Z; baseline units 61; comparable yes
+- Snapshot: promoted; fallback no; served 65a8d2389460383e9571eff73b4af8885aeb6b29aecf74ef66f783aa4fffe6cb, fetched 2026-12-30T00:14:59.648641Z; baseline units 61; comparable yes
 - Match: 0 of 0 eligible matched, 0 unmatched, 0 fresh peers, informative no
 
 ### Reasons
@@ -159,11 +159,11 @@ No reasons.
 
 ## EEAS
 
-- Download: ok; HTTP 200; 184618 bytes, 1 attempts, 346 ms; pages 1 of 1 ok, 0 failed, stop complete; url https\:\/\/www\.eeas\.europa\.eu\/eeas\/eu\-election\-observation\-missions\-1\_en
-- Parse: parser 2\.0; 34 units (24 parsed, 0 partial, 0 unparsed, 10 ignored); 24 claims; relevance 0 in or after the window, 0 unknown, 0 before it; 33 ms
+- Download: ok; HTTP 200; 184618 bytes, 1 attempts, 425 ms; pages 1 of 1 ok, 0 failed, stop complete; url https\:\/\/www\.eeas\.europa\.eu\/eeas\/eu\-election\-observation\-missions\-1\_en
+- Parse: parser 2\.0; 34 units (24 parsed, 0 partial, 0 unparsed, 10 ignored); 24 claims; relevance 0 in or after the window, 0 unknown, 0 before it; 34 ms
 - Ignored: empty\_cell 6, year\_heading 4
 - Coverage: all: 1 pages, 34 units, ok
-- Snapshot: promoted; fallback no; served 9cf7f6a2113cc37c40efac39aaabee87128fb0fc1c3bf523034cf651184a807a, fetched 2026-12-29T00:24:38.283953Z; baseline units 34; comparable yes
+- Snapshot: promoted; fallback no; served 9cf7f6a2113cc37c40efac39aaabee87128fb0fc1c3bf523034cf651184a807a, fetched 2026-12-30T00:14:59.902932Z; baseline units 34; comparable yes
 - Match: 1 of 1 eligible matched, 0 unmatched, 6 fresh peers, informative no
 
 ### Reasons
@@ -209,48 +209,42 @@ No reasons.
 | partial\_unit | Wikipedia | 2027-01-31 | 31 January\: Fukuoka Prefecture\, Kitakyūshū\, Mayor |
 | partial\_unit | A\-WEB | 2027-02-11 | South Suda \| Presidential and Parliamentary Elections \| 11 Feb 2027 |
 | partial\_unit | Wikipedia | 2027-04-06 | 6 April\: United States \> Wisconsin\, Supreme Court |
+| partial\_unit | ElectionGuide | 2027-05-06 | Northern Ireland \(part of the United Kingdom\) \| Northern Irish Assembly \| 2027\-05\-06 \(t\) \| 2027\-05\-06 \(t\) \| Date not confirmed \| No |
 | partial\_unit | Wikipedia | 2027-06-06 | 6 June\: \> Mexico\, state elections |
+| partial\_unit | ElectionGuide | 2027-07-27 | Saint Kitts and Nevis \| St Kitts and Nevis National Assembly \| 2027\-07\-27 \(t\) \| 2027\-10\-24 \(t\) \| Date not confirmed \| No |
+| unresolved\_evidence | IPU | 2027-08-01 | Angola\: National Assembly \(31 Aug 2027\) |
+| unresolved\_evidence | IPU | 2027-09-01 | Slovakia\: National Council \(30 Sep 2027\) |
+| unresolved\_evidence | OSCE\/ODIHR | 2027-09-01 | Slovakia\: Parliamentary Elections \(Sep 2027\) |
 | partial\_unit | Wikipedia | 2027-10-09 | 9 October\: United States\, Louisiana\, Governor\, Lieutenant Governor\, Secretary of State\, Attorney General\, Senate\, and House of Representatives |
 | partial\_unit | Wikipedia | 2027-11-02 | 2 November\: United States\, off\-year elections \> Pennsylvania \> Supreme Court |
 | partial\_unit | Wikipedia | 2027-11-02 | 2 November\: United States\, off\-year elections |
 | partial\_unit | Wikipedia | 2027-11-02 | 2 November\: United States\, off\-year elections \> Mississippi\, Governor\, Lieutenant Governor\, Secretary of State\, Attorney General\, Senate\, and House of Representatives |
 | partial\_unit | Wikipedia | 2027-11-02 | 2 November\: United States\, off\-year elections \> Kentucky\, Governor\, Lieutenant Governor\, Secretary of State\, and Attorney General |
 | unparsed\_unit | Wikipedia |  | 2027 Sicilian regional election |
+| undated\_listing | Wikipedia |  | Lesotho\: Parliament \(2027\)\, date not given |
 | undated\_listing | Wikipedia |  | Alberta\: Legislative Assembly \(on or before 18 October\) \(2027\)\, date not given |
 | unparsed\_unit | Wikipedia |  | 2027 Italian local elections |
 | partial\_unit | Wikipedia |  | Canary Islands\, Parliament \(no later than 27 June\) |
-| undated\_listing | Wikipedia |  | Papua New Guinea\: Parliament \(2027\)\, date not given |
 | undated\_listing | OSCE\/ODIHR |  | Bulgaria\: Local Elections \(2027\)\, date not given |
-| undated\_listing | Wikipedia |  | Poland\: Sejm \(2027\)\, date not given |
-| undated\_listing | Wikipedia |  | Saint Kitts and Nevis\: Parliament \(2027\)\, date not given |
+| undated\_listing | Wikipedia |  | United Arab Emirates\: Parliament \(2027\)\, date not given |
+| undated\_listing | Wikipedia |  | Libya\: President \(2027\)\, date not given |
 | undated\_listing | OSCE\/ODIHR |  | Italy\: Parliamentary Elections \(2027\)\, date not given |
 | unparsed\_unit | Wikipedia |  | 17 October\: 2027 Ålandic legislative election |
 | partial\_unit | Wikipedia |  | Alberta\, Legislative Assembly \(on or before 18 October\) |
-| undated\_listing | Wikipedia |  | Italy\: Chamber of Deputies \(2027\)\, date not given |
-| undated\_listing | Wikipedia |  | United Arab Emirates\: Parliament \(2027\)\, date not given |
-| undated\_listing | Wikipedia |  | Oman\: Parliament \(2027\)\, date not given |
 | unparsed\_unit | Wikipedia |  | 3 November\: United States\, midterm elections \> Indiana\, Secretary of State |
 | unparsed\_unit | Wikipedia |  | 2027 Goa Legislative Assembly election |
 | undated\_listing | Wikipedia |  | Canary Islands\: Parliament \(no later than 27 June\) \(2027\)\, date not given |
 | unresolved\_evidence | EEAS |  | Peru\: EU election observation mission \(2026\) |
-| unparsed\_unit | Wikipedia |  | 23 December\: Philippines\, Vice President |
-| unparsed\_unit | Wikipedia |  | 11 December\: Indonesia\, Vice President |
 | undated\_listing | Wikipedia |  | Prince Edward Island\: Legislative Assembly \(on or before 4 October\) \(2027\)\, date not given |
-| undated\_listing | OSCE\/ODIHR |  | Slovenia\: Presidential Election \(2027\)\, date not given |
 | unparsed\_unit | Wikipedia |  | 2027 Upper Austrian state election |
 | unparsed\_unit | IPU |  | Lesotho \| Senate \| Bicameral \| Upper chamber \| Other \| 02 Nov 2022 \| 03 Nov 2022 \| 30 Nov 2027 |
-| undated\_listing | Wikipedia |  | Italy\: Senate \(2027\)\, date not given |
-| undated\_listing | OSCE\/ODIHR |  | Tajikistan\: Presidential Election \(2027\)\, date not given |
-| undated\_listing | Wikipedia |  | Bahrain\: Parliament \(2027\)\, date not given |
 | unparsed\_unit | Wikipedia |  | 2027 Uttarakhand Legislative Assembly election |
-| undated\_listing | NDI |  | Haiti\: 2026 Haiti General Election \(Phase 1\) \(Date TBD\) \(2026\)\, date not given |
 | unresolved\_evidence | EEAS |  | Sao Tome and Principe\: EU election observation mission \(2026\) |
 | unparsed\_unit | Wikipedia |  | 2027 Uttar Pradesh Legislative Assembly election |
 | undated\_listing | Wikipedia |  | Parry Sound—Muskoka\: federal by\-election \(on or before 19 July\) \(2027\)\, date not given |
 | undated\_listing | EISA |  | Western Sahara\: Sahrawi legislative election \(2026\)\, date not given |
 | unparsed\_unit | Wikipedia |  | 2027 Gujarat Legislative Assembly election |
 | unparsed\_unit | Wikipedia |  | 20 November\: United States\, Northern Mariana Islands \> Attorney General \(2nd round\) |
-| undated\_listing | Wikipedia |  | Lesotho\: Parliament \(2027\)\, date not given |
 | partial\_unit | Wikipedia |  | Parry Sound—Muskoka\, federal by\-election \(on or before 19 July\) |
 | undated\_listing | EISA |  | Somaliland\: House of Elders \(Guitr\) \(2028\)\, date not given |
 | partial\_unit | Wikipedia |  | Balearic Islands\, Parliament \(no later than 27 June\) |
@@ -258,28 +252,29 @@ No reasons.
 | unparsed\_unit | Wikipedia |  | 2027 Manipur Legislative Assembly election |
 | undated\_listing | Wikipedia |  | Valencian Community\: Les Corts \(no later than 27 June\) \(2027\)\, date not given |
 | undated\_listing | EISA |  | Somaliland\: House of Representatives \(2028\)\, date not given |
-| undated\_listing | Wikipedia |  | Libya\: Parliament \(2027\)\, date not given |
 | undated\_listing | Wikipedia |  | Balearic Islands\: Parliament \(no later than 27 June\) \(2027\)\, date not given |
-| undated\_listing | Wikipedia |  | Somaliland\: Parliament \(2027\)\, date not given |
-| undated\_listing | OSCE\/ODIHR |  | Greece\: Parliamentary Elections \(2027\)\, date not given |
+| undated\_listing | Wikipedia |  | Republic of the Congo\: Parliament \(2027\)\, date not given |
+| undated\_listing | Wikipedia |  | Bahrain\: Parliament \(2027\)\, date not given |
 | unparsed\_unit | Wikipedia |  | 3 November\: United States\, midterm elections \> Minnesota \> Hennepin County\, County Attorney |
 | unparsed\_unit | Wikipedia |  | 2027 Argentine provincial elections |
 | unparsed\_unit | Wikipedia |  | 2027 Punjab Legislative Assembly election |
 | unparsed\_unit | Wikipedia |  | 2027 Tyrolean state election |
-| undated\_listing | Wikipedia |  | Republic of the Congo\: Parliament \(2027\)\, date not given |
+| undated\_listing | Wikipedia |  | Libya\: Parliament \(2027\)\, date not given |
 | unparsed\_unit | IPU |  | Burkina Faso \| People\'s Legislative Assembly \| Unicameral \| Other \| 27 Mar 2026 \| 27 Mar 2026 \| 31 Jul 2029 |
 | unresolved\_evidence | EEAS |  | Zambia\: EU election observation mission \(2026\) |
 | unparsed\_unit | IPU |  | United Arab Emirates \| Federal National Council \| Unicameral \| Other \| 07 Oct 2023 \| 06 Nov 2023 \| 31 Oct 2027 |
 | unresolved\_evidence | EEAS |  | Bangladesh\: EU election observation mission \(2026\) |
-| undated\_listing | Wikipedia |  | Poland\: Senate \(2027\)\, date not given |
 | unparsed\_unit | Wikipedia |  | 23 May\: Spain\, regional elections\, local elections \> Community of Madrid |
-| undated\_listing | Wikipedia |  | Madagascar\: President \(2027\)\, date not given |
-| undated\_listing | Wikipedia |  | Libya\: President \(2027\)\, date not given |
+| unparsed\_unit | Wikipedia |  | 23 December\: Philippines\, Vice President |
+| undated\_listing | Wikipedia |  | Equatorial Guinea\: Parliament \(2027\)\, date not given |
+| undated\_listing | Wikipedia |  | Saint Kitts and Nevis\: Parliament \(2027\)\, date not given |
+| undated\_listing | Wikipedia |  | Somaliland\: Parliament \(2027\)\, date not given |
+| undated\_listing | Wikipedia |  | Oman\: Parliament \(2027\)\, date not given |
 | unresolved\_evidence | EEAS |  | Colombia\: EU election observation mission \(2026\) |
 | partial\_unit | Wikipedia |  | Prince Edward Island\, Legislative Assembly \(on or before 4 October\) |
-| undated\_listing | Wikipedia |  | Equatorial Guinea\: Parliament \(2027\)\, date not given |
 | unparsed\_unit | IPU |  | Benin \| Senate \| Bicameral \| Upper chamber \| Other \| 30 Jul 2026 \| 30 Jul 2026 \| 30 Jul 2031 |
 | partial\_unit | Wikipedia |  | Valencian Community\, Les Corts \(no later than 27 June\) |
+| unparsed\_unit | Wikipedia |  | 11 December\: Indonesia\, Vice President |
 | undated\_listing | OSCE\/ODIHR |  | Poland\: Parliamentary Elections \(2027\)\, date not given |
 | partial\_unit | A\-WEB | 2026-01-24 | Pakistan \| 2026 Gilgit Baltistan Assembly Election \| 24 Jan 2026 |
 | partial\_unit | Wikipedia | 2026-02-23 | 23 February\: Canada\, Quebec\, Chicoutimi\, by\-election |
@@ -315,10 +310,10 @@ No reasons.
 | partial\_unit | Wikipedia | 2026-09-14 | 14 September\: \> Canada\, Alberta\, Calgary\-Shaw\, by\-election |
 | partial\_unit | Wikipedia | 2026-09-27 | 27–28 September\: Italy\, Reggio Calabria\, by\-election |
 | unparsed\_unit | EISA |  | Libya \(from the row above\) \| House of Representatives \| Postponed from April 2026 |
+| unparsed\_unit | Wikipedia |  | 3 April\: Myanmar\, Vice President |
 | unparsed\_unit | Wikipedia |  | 16 July\: United Kingdom\, Norfolk\, police and crime commissioner by\-election |
 | unparsed\_unit | A\-WEB |  | Ghana \| 2026 The Presidential Primaries \| 31 Jan 2026 |
 | unparsed\_unit | Wikipedia |  | May\-June\: Albania\, President |
-| unparsed\_unit | Wikipedia |  | 3 April\: Myanmar\, Vice President |
 | unparsed\_unit | Wikipedia |  | April and October\: India\, Council of States |
 | unparsed\_unit | EISA |  | Libya \| Presidential \| Postponed from April 2026 |
 | unparsed\_unit | Wikipedia |  | 19 May\: United States \> Oregon \> Commissioner of Labor |
