@@ -1,7 +1,7 @@
 {
  "source": "ndi",
  "snapshot_id": "10b09de46fd96eabb6b47f777cace757b8e8f5111ba4d545d34dd29f4e0d5006",
- "fetched_at": "2026-12-30T00:15:01.744601Z",
+ "fetched_at": "2026-12-31T00:13:20.098392Z",
  "parser_version": "2.0",
  "registry_version": "18ca2c8621679c7c2596bcdc40ad45031d9ed6e33eb507d6319b2e94414bca7e",
  "scope": {
@@ -21,15 +21,15 @@
     "units_seen": 20,
     "revid": null,
     "detail": "",
-    "fetched_at": "2026-12-30T00:15:01.744601Z",
+    "fetched_at": "2026-12-31T00:13:20.098392Z",
     "download": {
      "outcome": "ok",
      "stage": "done",
      "http_status": 200,
      "final_url": "https://www.ndi.org/elections-calendar?page=0",
      "content_type": "text/html; charset=utf-8",
-     "bytes": 176663,
-     "elapsed_ms": 4669,
+     "bytes": 176664,
+     "elapsed_ms": 1028,
      "attempts": 1,
      "error_type": null,
      "error": null,
@@ -47,7 +47,7 @@
     "units_seen": 12,
     "revid": null,
     "detail": "",
-    "fetched_at": "2026-12-30T00:15:01.967274Z",
+    "fetched_at": "2026-12-31T00:13:20.342137Z",
     "download": {
      "outcome": "ok",
      "stage": "done",
@@ -55,7 +55,7 @@
      "final_url": "https://www.ndi.org/elections-calendar?page=1",
      "content_type": "text/html; charset=utf-8",
      "bytes": 161970,
-     "elapsed_ms": 141,
+     "elapsed_ms": 151,
      "attempts": 1,
      "error_type": null,
      "error": null,
@@ -1623,6 +1623,12 @@
   {
    "scope": "pages",
    "fetched_at": "2026-12-30T00:15:01.744601Z",
+   "units_seen": 32,
+   "claims": 32
+  },
+  {
+   "scope": "pages",
+   "fetched_at": "2026-12-31T00:13:20.098392Z",
    "units_seen": 32,
    "claims": 32
   }
