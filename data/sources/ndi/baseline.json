@@ -1,7 +1,7 @@
 {
  "source": "ndi",
- "snapshot_id": "10b09de46fd96eabb6b47f777cace757b8e8f5111ba4d545d34dd29f4e0d5006",
- "fetched_at": "2026-12-31T00:13:20.098392Z",
+ "snapshot_id": "83c043ce79af442b9d9d1b12d4f10dde014a214ef6d7dfa293b1f9a92908f521",
+ "fetched_at": "2027-01-01T00:12:32.125614Z",
  "parser_version": "2.0",
  "registry_version": "18ca2c8621679c7c2596bcdc40ad45031d9ed6e33eb507d6319b2e94414bca7e",
  "scope": {
@@ -21,7 +21,7 @@
     "units_seen": 20,
     "revid": null,
     "detail": "",
-    "fetched_at": "2026-12-31T00:13:20.098392Z",
+    "fetched_at": "2027-01-01T00:12:32.125614Z",
     "download": {
      "outcome": "ok",
      "stage": "done",
@@ -29,7 +29,7 @@
      "final_url": "https://www.ndi.org/elections-calendar?page=0",
      "content_type": "text/html; charset=utf-8",
      "bytes": 176664,
-     "elapsed_ms": 1028,
+     "elapsed_ms": 345,
      "attempts": 1,
      "error_type": null,
      "error": null,
@@ -47,15 +47,15 @@
     "units_seen": 12,
     "revid": null,
     "detail": "",
-    "fetched_at": "2026-12-31T00:13:20.342137Z",
+    "fetched_at": "2027-01-01T00:12:32.312851Z",
     "download": {
      "outcome": "ok",
      "stage": "done",
      "http_status": 200,
      "final_url": "https://www.ndi.org/elections-calendar?page=1",
      "content_type": "text/html; charset=utf-8",
-     "bytes": 161970,
-     "elapsed_ms": 151,
+     "bytes": 161966,
+     "elapsed_ms": 125,
      "attempts": 1,
      "error_type": null,
      "error": null,
@@ -191,7 +191,7 @@
    "text": "2026 Cape Verde Presidential Election | November 15, 2026 (ALL DAY) | Presidential",
    "outcome": "parsed",
    "reason": null,
-   "relevance": "in_or_after_window",
+   "relevance": "unknown",
    "leftover": "",
    "duplicate_of": null
   },
@@ -201,7 +201,7 @@
    "text": "2026 Philippines BSKE Elections | November 02, 2026 (ALL DAY) | Regional",
    "outcome": "parsed",
    "reason": null,
-   "relevance": "in_or_after_window",
+   "relevance": "unknown",
    "leftover": "",
    "duplicate_of": null
   },
@@ -1448,12 +1448,6 @@
  "units_seen_history": [
   {
    "scope": "pages",
-   "fetched_at": "2026-12-01T00:14:49.580461Z",
-   "units_seen": 34,
-   "claims": 34
-  },
-  {
-   "scope": "pages",
    "fetched_at": "2026-12-02T00:16:01.436481Z",
    "units_seen": 34,
    "claims": 34
@@ -1629,6 +1623,12 @@
   {
    "scope": "pages",
    "fetched_at": "2026-12-31T00:13:20.098392Z",
+   "units_seen": 32,
+   "claims": 32
+  },
+  {
+   "scope": "pages",
+   "fetched_at": "2027-01-01T00:12:32.125614Z",
    "units_seen": 32,
    "claims": 32
   }
