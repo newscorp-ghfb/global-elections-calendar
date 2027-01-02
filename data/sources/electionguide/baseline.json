@@ -1,7 +1,7 @@
 {
  "source": "electionguide",
- "snapshot_id": "59dc1e2830d7e044a3cd27ef086cd250e480111b1bfb1f2cb84bcb1ba4cc9cac",
- "fetched_at": "2027-01-01T00:12:32.252430Z",
+ "snapshot_id": "334cee118d29453f58c677a03390fdc31754845b2b93e8d4a8fd6ab50bc252bd",
+ "fetched_at": "2027-01-02T00:13:51.105383Z",
  "parser_version": "2.0",
  "registry_version": "18ca2c8621679c7c2596bcdc40ad45031d9ed6e33eb507d6319b2e94414bca7e",
  "scope": {
@@ -21,7 +21,7 @@
     "units_seen": 62,
     "revid": null,
     "detail": "",
-    "fetched_at": "2027-01-01T00:12:32.252430Z",
+    "fetched_at": "2027-01-02T00:13:51.105383Z",
     "download": {
      "outcome": "ok",
      "stage": "done",
@@ -29,7 +29,7 @@
      "final_url": "https://www.electionguide.org/elections/type/upcoming/",
      "content_type": "text/html; charset=utf-8",
      "bytes": 173011,
-     "elapsed_ms": 489,
+     "elapsed_ms": 730,
      "attempts": 1,
      "error_type": null,
      "error": null,
@@ -47,7 +47,7 @@
     "units_seen": 200,
     "revid": null,
     "detail": "",
-    "fetched_at": "2027-01-01T00:12:33.440808Z",
+    "fetched_at": "2027-01-02T00:13:52.531827Z",
     "download": {
      "outcome": "ok",
      "stage": "done",
@@ -55,7 +55,7 @@
      "final_url": "https://www.electionguide.org/elections/type/past/",
      "content_type": "text/html; charset=utf-8",
      "bytes": 598937,
-     "elapsed_ms": 1188,
+     "elapsed_ms": 1426,
      "attempts": 1,
      "error_type": null,
      "error": null,
@@ -70,18 +70,18 @@
     "link": "https://www.electionguide.org/elections/type/anticipated/",
     "outcome": "ok",
     "unit_prefix": "electionguide:anticipated/",
-    "units_seen": 101,
+    "units_seen": 62,
     "revid": null,
     "detail": "",
-    "fetched_at": "2027-01-01T00:12:33.768186Z",
+    "fetched_at": "2027-01-02T00:13:52.815983Z",
     "download": {
      "outcome": "ok",
      "stage": "done",
      "http_status": 200,
      "final_url": "https://www.electionguide.org/elections/type/anticipated/",
      "content_type": "text/html; charset=utf-8",
-     "bytes": 229070,
-     "elapsed_ms": 326,
+     "bytes": 146472,
+     "elapsed_ms": 283,
      "attempts": 1,
      "error_type": null,
      "error": null,
@@ -2714,1012 +2714,622 @@
   {
    "unit_id": "electionguide:anticipated/r1",
    "source": "electionguide",
-   "text": "Serbia | Serbian Presidency | 2026-12-27 (d) | 2026-12-27 (d)",
+   "text": "Tunisia | Tunisian Assembly of People's Representatives | 2027-12-31 (t) | 2027-12-31 (t)",
    "outcome": "ignored",
    "reason": "duplicate",
    "relevance": "in_or_after_window",
    "leftover": "",
-   "duplicate_of": "electionguide:past/r1"
+   "duplicate_of": "electionguide:upcoming/r62"
   },
   {
    "unit_id": "electionguide:anticipated/r2",
    "source": "electionguide",
-   "text": "Dominica | Dominican House of Assembly | 2026-12-16 (d) | 2026-12-16 (d)",
+   "text": "Italy | Italian Senate | 2027-12-22 (t) | 2027-12-22 (t)",
    "outcome": "ignored",
    "reason": "duplicate",
    "relevance": "in_or_after_window",
    "leftover": "",
-   "duplicate_of": "electionguide:past/r2"
+   "duplicate_of": "electionguide:upcoming/r60"
   },
   {
    "unit_id": "electionguide:anticipated/r3",
    "source": "electionguide",
-   "text": "Slovenia | Referendum | 2026-12-06 (d) | 2026-12-06 (d)",
+   "text": "Italy | Italian Chamber of Deputies | 2027-12-22 (t) | 2027-12-22 (t)",
    "outcome": "ignored",
    "reason": "duplicate",
    "relevance": "in_or_after_window",
    "leftover": "",
-   "duplicate_of": "electionguide:past/r4"
+   "duplicate_of": "electionguide:upcoming/r61"
   },
   {
    "unit_id": "electionguide:anticipated/r4",
    "source": "electionguide",
-   "text": "Northern Cyprus | Northern Cypriot Assembly of the Republic | 2026-12-06 (d) | 2026-12-06 (d)",
+   "text": "Equatorial Guinea | Equatorial Guinean Senate | 2027-11-30 (t) | 2027-11-30 (t)",
    "outcome": "ignored",
    "reason": "duplicate",
    "relevance": "in_or_after_window",
    "leftover": "",
-   "duplicate_of": "electionguide:past/r6"
+   "duplicate_of": "electionguide:upcoming/r59"
   },
   {
    "unit_id": "electionguide:anticipated/r5",
    "source": "electionguide",
-   "text": "Gambia, The | Gambian Presidency | 2026-12-05 (d) | 2026-12-05 (d)",
+   "text": "Bahrain | Bahraini Council of Representatives | 2027-11-30 (t) | 2027-11-30 (t)",
    "outcome": "ignored",
    "reason": "duplicate",
    "relevance": "in_or_after_window",
    "leftover": "",
-   "duplicate_of": "electionguide:past/r7"
+   "duplicate_of": "electionguide:upcoming/r57"
   },
   {
    "unit_id": "electionguide:anticipated/r6",
    "source": "electionguide",
-   "text": "Spain | Spanish Congress of Deputies | 2026-11-29 (d) | 2026-11-29 (d)",
+   "text": "Equatorial Guinea | Equatorial Guinean Chamber of Deputies | 2027-11-30 (t) | 2027-11-30 (t)",
    "outcome": "ignored",
    "reason": "duplicate",
-   "relevance": "unknown",
+   "relevance": "in_or_after_window",
    "leftover": "",
-   "duplicate_of": "electionguide:past/r10"
+   "duplicate_of": "electionguide:upcoming/r58"
   },
   {
    "unit_id": "electionguide:anticipated/r7",
    "source": "electionguide",
-   "text": "Spain | Spanish Senate | 2026-11-29 (d) | 2026-11-29 (d)",
+   "text": "Marshall Islands | Marshallese Parliament | 2027-11-15 (t) | 2027-11-15 (t)",
    "outcome": "ignored",
    "reason": "duplicate",
-   "relevance": "unknown",
+   "relevance": "in_or_after_window",
    "leftover": "",
-   "duplicate_of": "electionguide:past/r11"
+   "duplicate_of": "electionguide:upcoming/r56"
   },
   {
    "unit_id": "electionguide:anticipated/r8",
    "source": "electionguide",
-   "text": "Switzerland | Referendum | 2026-11-29 (d) | 2026-11-29 (d)",
+   "text": "Poland | Polish Senate | 2027-10-31 (t) | 2027-10-31 (t)",
    "outcome": "ignored",
    "reason": "duplicate",
-   "relevance": "unknown",
+   "relevance": "in_or_after_window",
    "leftover": "",
-   "duplicate_of": "electionguide:past/r9"
+   "duplicate_of": "electionguide:upcoming/r51"
   },
   {
    "unit_id": "electionguide:anticipated/r9",
    "source": "electionguide",
-   "text": "Northern Mariana Islands | Northern Mariana Islands Governor | 2026-11-20 (d) | 2026-11-20 (d)",
+   "text": "Tajikistan | Tajikistani Presidency | 2027-10-31 (t) | 2027-10-31 (t)",
    "outcome": "ignored",
    "reason": "duplicate",
-   "relevance": "unknown",
+   "relevance": "in_or_after_window",
    "leftover": "",
-   "duplicate_of": "electionguide:past/r13"
+   "duplicate_of": "electionguide:upcoming/r54"
   },
   {
    "unit_id": "electionguide:anticipated/r10",
    "source": "electionguide",
-   "text": "Cabo Verde | Cabo Verdean Presidency | 2026-11-15 (d) | 2026-11-15 (d)",
+   "text": "Slovenia | Slovenian Presidency | 2027-10-31 (t) | 2027-10-31 (t)",
    "outcome": "ignored",
    "reason": "duplicate",
-   "relevance": "unknown",
+   "relevance": "in_or_after_window",
    "leftover": "",
-   "duplicate_of": "electionguide:past/r14"
+   "duplicate_of": "electionguide:upcoming/r53"
   },
   {
    "unit_id": "electionguide:anticipated/r11",
    "source": "electionguide",
-   "text": "New Zealand | New Zealand House of Representatives | 2026-11-07 (d) | 2026-11-07 (d)",
+   "text": "Poland | Polish Sejm | 2027-10-31 (t) | 2027-10-31 (t)",
    "outcome": "ignored",
    "reason": "duplicate",
-   "relevance": "unknown",
+   "relevance": "in_or_after_window",
    "leftover": "",
-   "duplicate_of": "electionguide:past/r15"
+   "duplicate_of": "electionguide:upcoming/r55"
   },
   {
    "unit_id": "electionguide:anticipated/r12",
    "source": "electionguide",
-   "text": "Grenada | Grenadian House of Representatives | 2026-11-05 (d) | 2026-11-05 (d)",
+   "text": "Oman | Omani Consultative Assembly | 2027-10-31 (t) | 2027-10-31 (t)",
    "outcome": "ignored",
    "reason": "duplicate",
-   "relevance": "unknown",
+   "relevance": "in_or_after_window",
    "leftover": "",
-   "duplicate_of": "electionguide:past/r16"
+   "duplicate_of": "electionguide:upcoming/r52"
   },
   {
    "unit_id": "electionguide:anticipated/r13",
    "source": "electionguide",
-   "text": "US USA | Virgin Islands, U.S. | U.S. Virgin Islands Legislature | 2026-11-03 (d) | 2026-11-03 (d)",
+   "text": "Switzerland | Swiss Council of States | 2027-10-24 (t) | 2027-10-24 (t)",
    "outcome": "ignored",
    "reason": "duplicate",
-   "relevance": "unknown",
+   "relevance": "in_or_after_window",
    "leftover": "",
-   "duplicate_of": "electionguide:past/r22"
+   "duplicate_of": "electionguide:upcoming/r49"
   },
   {
    "unit_id": "electionguide:anticipated/r14",
    "source": "electionguide",
-   "text": "Guam | Guamanian Legislature | 2026-11-03 (d) | 2026-11-03 (d)",
+   "text": "Switzerland | Swiss National Council | 2027-10-24 (t) | 2027-10-24 (t)",
    "outcome": "ignored",
    "reason": "duplicate",
-   "relevance": "unknown",
+   "relevance": "in_or_after_window",
    "leftover": "",
-   "duplicate_of": "electionguide:past/r25"
+   "duplicate_of": "electionguide:upcoming/r48"
   },
   {
    "unit_id": "electionguide:anticipated/r15",
    "source": "electionguide",
-   "text": "Guam | Guamanian Governor | 2026-11-03 (d) | 2026-11-03 (d)",
+   "text": "Argentina | Argentinian Presidency | 2027-10-24 (t) | 2027-10-24 (t)",
    "outcome": "ignored",
    "reason": "duplicate",
-   "relevance": "unknown",
+   "relevance": "in_or_after_window",
    "leftover": "",
-   "duplicate_of": "electionguide:past/r18"
+   "duplicate_of": "electionguide:upcoming/r47"
   },
   {
    "unit_id": "electionguide:anticipated/r16",
    "source": "electionguide",
-   "text": "US USA | Virgin Islands, U.S. | U.S. Virgin Islands Governor | 2026-11-03 (d) | 2026-11-03 (d)",
+   "text": "Argentina | Argentinian Senate | 2027-10-24 (t) | 2027-10-24 (t)",
    "outcome": "ignored",
    "reason": "duplicate",
-   "relevance": "unknown",
+   "relevance": "in_or_after_window",
    "leftover": "",
-   "duplicate_of": "electionguide:past/r23"
+   "duplicate_of": "electionguide:upcoming/r46"
   },
   {
    "unit_id": "electionguide:anticipated/r17",
    "source": "electionguide",
-   "text": "US USA | United States of America | US House of Representatives | 2026-11-03 (d) | 2026-11-03 (d)",
+   "text": "Argentina | Argentinian Chamber of Deputies | 2027-10-24 (t) | 2027-10-24 (t)",
    "outcome": "ignored",
    "reason": "duplicate",
-   "relevance": "unknown",
+   "relevance": "in_or_after_window",
    "leftover": "",
-   "duplicate_of": "electionguide:past/r19"
+   "duplicate_of": "electionguide:upcoming/r50"
   },
   {
    "unit_id": "electionguide:anticipated/r18",
    "source": "electionguide",
-   "text": "Northern Mariana Islands | Northern Mariana Islands House of Representatives | 2026-11-03 (d) | 2026-11-03 (d)",
+   "text": "Madagascar | Malagasy Presidency | 2027-09-30 (t) | 2027-09-30 (t)",
    "outcome": "ignored",
    "reason": "duplicate",
-   "relevance": "unknown",
+   "relevance": "in_or_after_window",
    "leftover": "",
-   "duplicate_of": "electionguide:past/r24"
+   "duplicate_of": "electionguide:upcoming/r44"
   },
   {
    "unit_id": "electionguide:anticipated/r19",
    "source": "electionguide",
-   "text": "Northern Mariana Islands | Northern Mariana Islands Governor | 2026-11-03 (d) | 2026-11-03 (d)",
+   "text": "Slovakia | Slovakian National Council | 2027-09-30 (t) | 2027-09-30 (t)",
    "outcome": "ignored",
    "reason": "duplicate",
-   "relevance": "unknown",
+   "relevance": "in_or_after_window",
    "leftover": "",
-   "duplicate_of": "electionguide:past/r21"
+   "duplicate_of": "electionguide:upcoming/r45"
   },
   {
    "unit_id": "electionguide:anticipated/r20",
    "source": "electionguide",
-   "text": "American Samoa | American Samoan House of Representatives | 2026-11-03 (d) | 2026-11-03 (d)",
+   "text": "Angola | Angolan National Assembly | 2027-08-31 (t) | 2027-08-31 (t)",
    "outcome": "ignored",
    "reason": "duplicate",
-   "relevance": "unknown",
+   "relevance": "in_or_after_window",
    "leftover": "",
-   "duplicate_of": "electionguide:past/r20"
+   "duplicate_of": "electionguide:upcoming/r43"
   },
   {
    "unit_id": "electionguide:anticipated/r21",
    "source": "electionguide",
-   "text": "Northern Mariana Islands | Northern Mariana Islands Senate | 2026-11-03 (d) | 2026-11-03 (d)",
+   "text": "Kenya | Kenyan Presidency | 2027-08-10 (d) | 2027-08-10 (d)",
    "outcome": "ignored",
    "reason": "duplicate",
-   "relevance": "unknown",
+   "relevance": "in_or_after_window",
    "leftover": "",
-   "duplicate_of": "electionguide:past/r17"
+   "duplicate_of": "electionguide:upcoming/r40"
   },
   {
    "unit_id": "electionguide:anticipated/r22",
    "source": "electionguide",
-   "text": "US USA | United States of America | US Senate | 2026-11-03 (d) | 2026-11-03 (d)",
+   "text": "Kenya | Kenyan National Assembly | 2027-08-10 (d) | 2027-08-10 (d)",
    "outcome": "ignored",
    "reason": "duplicate",
-   "relevance": "unknown",
+   "relevance": "in_or_after_window",
    "leftover": "",
-   "duplicate_of": "electionguide:past/r26"
+   "duplicate_of": "electionguide:upcoming/r42"
   },
   {
    "unit_id": "electionguide:anticipated/r23",
    "source": "electionguide",
-   "text": "Bulgaria | Bulgarian Presidency | 2026-11-01 (d) | 2026-11-01 (d)",
+   "text": "Kenya | Kenyan Senate | 2027-08-10 (d) | 2027-08-10 (d)",
    "outcome": "ignored",
    "reason": "duplicate",
-   "relevance": "unknown",
+   "relevance": "in_or_after_window",
    "leftover": "",
-   "duplicate_of": "electionguide:past/r27"
+   "duplicate_of": "electionguide:upcoming/r41"
   },
   {
    "unit_id": "electionguide:anticipated/r24",
    "source": "electionguide",
-   "text": "Lesotho | Lesotho National Assembly | 2026-10-31 (t) | 2026-10-31 (t)",
+   "text": "Congo (Brazzaville) | Congo RC National Assembly | 2027-07-31 (t) | 2027-07-31 (t)",
    "outcome": "ignored",
    "reason": "duplicate",
-   "relevance": "unknown",
+   "relevance": "in_or_after_window",
    "leftover": "",
-   "duplicate_of": "electionguide:past/r28"
+   "duplicate_of": "electionguide:upcoming/r39"
   },
   {
    "unit_id": "electionguide:anticipated/r25",
    "source": "electionguide",
-   "text": "Israel | Israeli Knesset | 2026-10-27 (d) | 2026-10-27 (d)",
+   "text": "Saint Kitts and Nevis | St Kitts and Nevis National Assembly | 2027-07-27 (t) | 2027-10-24 (t)",
    "outcome": "ignored",
    "reason": "duplicate",
-   "relevance": "unknown",
+   "relevance": "in_or_after_window",
    "leftover": "",
-   "duplicate_of": "electionguide:past/r29"
+   "duplicate_of": "electionguide:upcoming/r38"
   },
   {
    "unit_id": "electionguide:anticipated/r26",
    "source": "electionguide",
-   "text": "Brazil | Brazilian Presidency | 2026-10-25 (d) | 2026-10-25 (d)",
+   "text": "Haiti | Haitian Senate | 2027-07-18 (d) | 2027-07-18 (d)",
    "outcome": "ignored",
    "reason": "duplicate",
-   "relevance": "unknown",
+   "relevance": "in_or_after_window",
    "leftover": "",
-   "duplicate_of": "electionguide:past/r32"
+   "duplicate_of": "electionguide:upcoming/r37"
   },
   {
    "unit_id": "electionguide:anticipated/r27",
    "source": "electionguide",
-   "text": "Bulgaria | Bulgarian Presidency | 2026-10-25 (d) | 2026-10-25 (d)",
+   "text": "Haiti | Haitian Presidency | 2027-07-18 (d) | 2027-07-18 (d)",
    "outcome": "ignored",
    "reason": "duplicate",
-   "relevance": "unknown",
+   "relevance": "in_or_after_window",
    "leftover": "",
-   "duplicate_of": "electionguide:past/r31"
+   "duplicate_of": "electionguide:upcoming/r36"
   },
   {
    "unit_id": "electionguide:anticipated/r28",
    "source": "electionguide",
-   "text": "Serbia | Serbian National Assembly | 2026-10-25 (d) | 2026-10-25 (d)",
+   "text": "Haiti | Haitian Chamber of Deputies | 2027-07-18 (d) | 2027-07-18 (d)",
    "outcome": "ignored",
    "reason": "duplicate",
-   "relevance": "unknown",
+   "relevance": "in_or_after_window",
    "leftover": "",
-   "duplicate_of": "electionguide:past/r30"
+   "duplicate_of": "electionguide:upcoming/r35"
   },
   {
    "unit_id": "electionguide:anticipated/r29",
    "source": "electionguide",
-   "text": "Czech Republic | Czech Senate | 2026-10-16 (d) | 2026-10-17 (d)",
+   "text": "Montenegro | Montenegrin Assembly | 2027-06-30 (t) | 2027-06-30 (t)",
    "outcome": "ignored",
    "reason": "duplicate",
-   "relevance": "unknown",
+   "relevance": "in_or_after_window",
    "leftover": "",
-   "duplicate_of": "electionguide:past/r33"
+   "duplicate_of": "electionguide:upcoming/r34"
   },
   {
    "unit_id": "electionguide:anticipated/r30",
    "source": "electionguide",
-   "text": "Slovenia | Referendum | 2026-10-11 (d) | 2026-10-11 (d)",
+   "text": "Greece | Greek Parliament | 2027-06-30 (t) | 2027-06-30 (t)",
    "outcome": "ignored",
    "reason": "duplicate",
-   "relevance": "unknown",
+   "relevance": "in_or_after_window",
    "leftover": "",
-   "duplicate_of": "electionguide:past/r34"
+   "duplicate_of": "electionguide:upcoming/r32"
   },
   {
    "unit_id": "electionguide:anticipated/r31",
    "source": "electionguide",
-   "text": "Czech Republic | Czech Senate | 2026-10-09 (d) | 2026-10-10 (d)",
+   "text": "Madagascar | Referendum | 2027-06-30 (t) | 2027-06-30 (t)",
    "outcome": "ignored",
    "reason": "duplicate",
-   "relevance": "unknown",
+   "relevance": "in_or_after_window",
    "leftover": "",
-   "duplicate_of": "electionguide:past/r35"
+   "duplicate_of": "electionguide:upcoming/r33"
   },
   {
    "unit_id": "electionguide:anticipated/r32",
    "source": "electionguide",
-   "text": "Bosnia and Herzegovina | Bosnia and Herzegovina Presidency | 2026-10-04 (d) | 2026-10-04 (d)",
+   "text": "Malaysia | Malaysian House of Representatives | 2027-06-30 (t) | 2027-06-30 (t)",
    "outcome": "ignored",
    "reason": "duplicate",
-   "relevance": "unknown",
+   "relevance": "in_or_after_window",
    "leftover": "",
-   "duplicate_of": "electionguide:past/r36"
+   "duplicate_of": "electionguide:upcoming/r31"
   },
   {
    "unit_id": "electionguide:anticipated/r33",
    "source": "electionguide",
-   "text": "Bosnia and Herzegovina | Bosnia and Herzegovina House of Representatives | 2026-10-04 (d) | 2026-10-04 (d)",
+   "text": "Guatemala | Guatemalan Congress of the Republic | 2027-06-27 (t) | 2027-06-27 (t)",
    "outcome": "ignored",
    "reason": "duplicate",
-   "relevance": "unknown",
+   "relevance": "in_or_after_window",
    "leftover": "",
-   "duplicate_of": "electionguide:past/r39"
+   "duplicate_of": "electionguide:upcoming/r29"
   },
   {
    "unit_id": "electionguide:anticipated/r34",
    "source": "electionguide",
-   "text": "Brazil | Brazilian Presidency | 2026-10-04 (d) | 2026-10-04 (d)",
+   "text": "Guatemala | Guatemalan Presidency | 2027-06-27 (t) | 2027-06-27 (t)",
    "outcome": "ignored",
    "reason": "duplicate",
-   "relevance": "unknown",
+   "relevance": "in_or_after_window",
    "leftover": "",
-   "duplicate_of": "electionguide:past/r38"
+   "duplicate_of": "electionguide:upcoming/r30"
   },
   {
    "unit_id": "electionguide:anticipated/r35",
    "source": "electionguide",
-   "text": "Brazil | Brazilian Federal Senate | 2026-10-04 (d) | 2026-10-04 (d)",
+   "text": "Papua New Guinea | Papua New Guinean National Parliament | 2027-06-19 (t) | 2027-07-02 (t)",
    "outcome": "ignored",
    "reason": "duplicate",
-   "relevance": "unknown",
+   "relevance": "in_or_after_window",
    "leftover": "",
-   "duplicate_of": "electionguide:past/r37"
+   "duplicate_of": "electionguide:upcoming/r28"
   },
   {
    "unit_id": "electionguide:anticipated/r36",
    "source": "electionguide",
-   "text": "Brazil | Brazilian Chamber of Deputies | 2026-10-04 (d) | 2026-10-04 (d)",
+   "text": "Mexico | Mexican Chamber of Deputies | 2027-06-06 (d) | 2027-06-06 (d)",
    "outcome": "ignored",
    "reason": "duplicate",
-   "relevance": "unknown",
+   "relevance": "in_or_after_window",
    "leftover": "",
-   "duplicate_of": "electionguide:past/r40"
+   "duplicate_of": "electionguide:upcoming/r26"
   },
   {
    "unit_id": "electionguide:anticipated/r37",
    "source": "electionguide",
-   "text": "Latvia | Latvian Parliament | 2026-10-03 (d) | 2026-10-03 (d)",
+   "text": "Switzerland | Referendum | 2027-06-06 (t) | 2027-06-06 (t)",
    "outcome": "ignored",
    "reason": "duplicate",
-   "relevance": "unknown",
+   "relevance": "in_or_after_window",
    "leftover": "",
-   "duplicate_of": "electionguide:past/r41"
+   "duplicate_of": "electionguide:upcoming/r27"
   },
   {
    "unit_id": "electionguide:anticipated/r38",
    "source": "electionguide",
-   "text": "Switzerland | Referendum | 2026-09-27 (d) | 2026-09-27 (d)",
+   "text": "Northern Ireland (part of the United Kingdom) | Northern Irish Assembly | 2027-05-06 (t) | 2027-05-06 (t)",
    "outcome": "ignored",
    "reason": "duplicate",
-   "relevance": "unknown",
+   "relevance": "in_or_after_window",
    "leftover": "",
-   "duplicate_of": "electionguide:past/r43"
+   "duplicate_of": "electionguide:upcoming/r25"
   },
   {
    "unit_id": "electionguide:anticipated/r39",
    "source": "electionguide",
-   "text": "Sao Tome and Principe | Sao Tomean National Assembly | 2026-09-27 (d) | 2026-09-27 (d)",
+   "text": "Burundi | Burundian Presidency | 2027-05-03 (d) | 2027-05-03 (d)",
    "outcome": "ignored",
    "reason": "duplicate",
-   "relevance": "unknown",
+   "relevance": "in_or_after_window",
    "leftover": "",
-   "duplicate_of": "electionguide:past/r42"
+   "duplicate_of": "electionguide:upcoming/r24"
   },
   {
    "unit_id": "electionguide:anticipated/r40",
    "source": "electionguide",
-   "text": "Morocco | Moroccan Chamber of Representatives | 2026-09-23 (d) | 2026-09-23 (d)",
+   "text": "Andorra | Andorran General Council | 2027-05-02 (t) | 2027-05-02 (t)",
    "outcome": "ignored",
    "reason": "duplicate",
-   "relevance": "unknown",
+   "relevance": "in_or_after_window",
    "leftover": "",
-   "duplicate_of": "electionguide:past/r44"
+   "duplicate_of": "electionguide:upcoming/r22"
   },
   {
    "unit_id": "electionguide:anticipated/r41",
    "source": "electionguide",
-   "text": "Russian Federation | Russian State Duma | 2026-09-18 (d) | 2026-09-20 (d)",
+   "text": "Andorra | Andorran General Council | 2027-05-02 (t) | 2027-05-12 (t)",
    "outcome": "ignored",
    "reason": "duplicate",
-   "relevance": "unknown",
+   "relevance": "in_or_after_window",
    "leftover": "",
-   "duplicate_of": "electionguide:past/r45"
+   "duplicate_of": "electionguide:upcoming/r23"
   },
   {
    "unit_id": "electionguide:anticipated/r42",
    "source": "electionguide",
-   "text": "Sweden | Swedish Parliament | 2026-09-13 (d) | 2026-09-13 (d)",
+   "text": "Virgin Islands, British | British Virgin Islands House of Assembly | 2027-04-30 (t) | 2027-04-30 (t)",
    "outcome": "ignored",
    "reason": "duplicate",
-   "relevance": "unknown",
+   "relevance": "in_or_after_window",
    "leftover": "",
-   "duplicate_of": "electionguide:past/r46"
+   "duplicate_of": "electionguide:upcoming/r21"
   },
   {
    "unit_id": "electionguide:anticipated/r43",
    "source": "electionguide",
-   "text": "Guinea-Bissau | Referendum | 2026-08-30 (t) | 2026-08-30 (t)",
+   "text": "Timor-Leste | Timorese Presidency | 2027-04-30 (t) | 2027-04-30 (t)",
    "outcome": "ignored",
    "reason": "duplicate",
-   "relevance": "unknown",
+   "relevance": "in_or_after_window",
    "leftover": "",
-   "duplicate_of": "electionguide:past/r47"
+   "duplicate_of": "electionguide:upcoming/r20"
   },
   {
    "unit_id": "electionguide:anticipated/r44",
    "source": "electionguide",
-   "text": "Iceland | Referendum | 2026-08-29 (d) | 2026-08-29 (d)",
+   "text": "Finland | Finnish Parliament | 2027-04-18 (t) | 2027-04-18 (t)",
    "outcome": "ignored",
    "reason": "duplicate",
-   "relevance": "unknown",
+   "relevance": "in_or_after_window",
    "leftover": "",
-   "duplicate_of": "electionguide:past/r48"
+   "duplicate_of": "electionguide:upcoming/r19"
   },
   {
    "unit_id": "electionguide:anticipated/r45",
    "source": "electionguide",
-   "text": "Kazakhstan | Kazakh National Congress | 2026-08-23 (d) | 2026-08-23 (d)",
+   "text": "Somalia | Somali House of the People | 2027-04-15 (t) | 2027-04-15 (t)",
    "outcome": "ignored",
    "reason": "duplicate",
-   "relevance": "unknown",
+   "relevance": "in_or_after_window",
    "leftover": "",
-   "duplicate_of": "electionguide:past/r49"
+   "duplicate_of": "electionguide:upcoming/r18"
   },
   {
    "unit_id": "electionguide:anticipated/r46",
    "source": "electionguide",
-   "text": "Zambia | Zambian National Assembly | 2026-08-13 (d) | 2026-08-13 (d)",
+   "text": "France | French Presidency | 2027-04-11 (t) | 2027-04-11 (t)",
    "outcome": "ignored",
    "reason": "duplicate",
-   "relevance": "unknown",
+   "relevance": "in_or_after_window",
    "leftover": "",
-   "duplicate_of": "electionguide:past/r51"
+   "duplicate_of": "electionguide:upcoming/r17"
   },
   {
    "unit_id": "electionguide:anticipated/r47",
    "source": "electionguide",
-   "text": "Zambia | Zambian Presidency | 2026-08-13 (d) | 2026-08-13 (d)",
+   "text": "Gambia, The | Gambian National Assembly | 2027-04-10 (t) | 2027-04-10 (t)",
    "outcome": "ignored",
    "reason": "duplicate",
-   "relevance": "unknown",
+   "relevance": "in_or_after_window",
    "leftover": "",
-   "duplicate_of": "electionguide:past/r50"
+   "duplicate_of": "electionguide:upcoming/r16"
   },
   {
    "unit_id": "electionguide:anticipated/r48",
    "source": "electionguide",
-   "text": "Cook Islands | Cook Islands Parliament | 2026-08-12 (d) | 2026-08-12 (d)",
+   "text": "Estonia | Estonian Parliament | 2027-03-07 (d) | 2027-03-07 (d)",
    "outcome": "ignored",
    "reason": "duplicate",
-   "relevance": "unknown",
+   "relevance": "in_or_after_window",
    "leftover": "",
-   "duplicate_of": "electionguide:past/r52"
+   "duplicate_of": "electionguide:upcoming/r15"
   },
   {
    "unit_id": "electionguide:anticipated/r49",
    "source": "electionguide",
-   "text": "Sao Tome and Principe | Sao Tomean Presidency | 2026-07-19 (d) | 2026-07-19 (d)",
+   "text": "Micronesia, Federated States of | Micronesian Congress | 2027-03-02 (d) | 2027-03-02 (d)",
    "outcome": "ignored",
    "reason": "duplicate",
-   "relevance": "unknown",
+   "relevance": "in_or_after_window",
    "leftover": "",
-   "duplicate_of": "electionguide:past/r53"
+   "duplicate_of": "electionguide:upcoming/r14"
   },
   {
    "unit_id": "electionguide:anticipated/r50",
    "source": "electionguide",
-   "text": "Slovakia | Referendum | 2026-07-04 (d) | 2026-07-04 (d)",
+   "text": "Switzerland | Referendum | 2027-02-28 (t) | 2027-02-28 (t)",
    "outcome": "ignored",
    "reason": "duplicate",
-   "relevance": "unknown",
+   "relevance": "in_or_after_window",
    "leftover": "",
-   "duplicate_of": "electionguide:past/r54"
+   "duplicate_of": "electionguide:upcoming/r12"
   },
   {
    "unit_id": "electionguide:anticipated/r51",
    "source": "electionguide",
-   "text": "Algeria | Algerian National People's Assembly | 2026-07-02 (d) | 2026-07-02 (d)",
+   "text": "El Salvador | Salvadoran Legislative Assembly | 2027-02-28 (d) | 2027-02-28 (d)",
    "outcome": "ignored",
    "reason": "duplicate",
-   "relevance": "unknown",
+   "relevance": "in_or_after_window",
    "leftover": "",
-   "duplicate_of": "electionguide:past/r55"
+   "duplicate_of": "electionguide:upcoming/r11"
   },
   {
    "unit_id": "electionguide:anticipated/r52",
    "source": "electionguide",
-   "text": "New Caledonia | New Caledonian Territorial Congress | 2026-06-28 (d) | 2026-06-28 (d)",
+   "text": "El Salvador | Salvadoran Presidency | 2027-02-28 (d) | 2027-02-28 (d)",
    "outcome": "ignored",
    "reason": "duplicate",
-   "relevance": "unknown",
+   "relevance": "in_or_after_window",
    "leftover": "",
-   "duplicate_of": "electionguide:past/r57"
+   "duplicate_of": "electionguide:upcoming/r13"
   },
   {
    "unit_id": "electionguide:anticipated/r53",
    "source": "electionguide",
-   "text": "Colombia | Colombian Presidency | 2026-06-21 (t) | 2026-06-21 (t)",
+   "text": "Mongolia | Mongolian Presidency | 2027-02-25 (d) | 2027-02-25 (d)",
    "outcome": "ignored",
    "reason": "duplicate",
-   "relevance": "unknown",
+   "relevance": "in_or_after_window",
    "leftover": "",
-   "duplicate_of": "electionguide:past/r58"
+   "duplicate_of": "electionguide:upcoming/r10"
   },
   {
    "unit_id": "electionguide:anticipated/r54",
    "source": "electionguide",
-   "text": "Switzerland | Referendum | 2026-06-14 (d) | 2026-06-14 (d)",
+   "text": "South Sudan | South Sudanese National Legislative Assembly | 2027-02-11 (d) | 2027-02-11 (d)",
    "outcome": "ignored",
    "reason": "duplicate",
-   "relevance": "unknown",
+   "relevance": "in_or_after_window",
    "leftover": "",
-   "duplicate_of": "electionguide:past/r59"
+   "duplicate_of": "electionguide:upcoming/r9"
   },
   {
    "unit_id": "electionguide:anticipated/r55",
    "source": "electionguide",
-   "text": "Peru | Peruvian Presidency | 2026-06-07 (d) | 2026-06-07 (d)",
+   "text": "South Sudan | South Sudanese Presidency | 2027-02-11 (d) | 2027-02-11 (d)",
    "outcome": "ignored",
    "reason": "duplicate",
-   "relevance": "unknown",
+   "relevance": "in_or_after_window",
    "leftover": "",
-   "duplicate_of": "electionguide:past/r60"
+   "duplicate_of": "electionguide:upcoming/r8"
   },
   {
    "unit_id": "electionguide:anticipated/r56",
    "source": "electionguide",
-   "text": "Armenia | Armenian National Assembly | 2026-06-07 (d) | 2026-06-07 (d)",
+   "text": "Cameroon | Cameroonian National Assembly | 2027-02-07 (t) | 2027-02-07 (t)",
    "outcome": "ignored",
    "reason": "duplicate",
-   "relevance": "unknown",
+   "relevance": "in_or_after_window",
    "leftover": "",
-   "duplicate_of": "electionguide:past/r62"
+   "duplicate_of": "electionguide:upcoming/r7"
   },
   {
    "unit_id": "electionguide:anticipated/r57",
    "source": "electionguide",
-   "text": "Kosovo | Kosovar Assembly | 2026-06-07 (d) | 2026-06-07 (d)",
+   "text": "Fiji | Fijian Parliament | 2027-02-03 (d) | 2027-02-03 (d)",
    "outcome": "ignored",
    "reason": "duplicate",
-   "relevance": "unknown",
+   "relevance": "in_or_after_window",
    "leftover": "",
-   "duplicate_of": "electionguide:past/r61"
+   "duplicate_of": "electionguide:upcoming/r6"
   },
   {
    "unit_id": "electionguide:anticipated/r58",
    "source": "electionguide",
-   "text": "Ethiopia | Ethiopian House of People's Representatives | 2026-06-01 (d) | 2026-06-01 (d)",
+   "text": "Fiji | Referendum | 2027-02-03 (d) | 2027-02-03 (d)",
    "outcome": "ignored",
    "reason": "duplicate",
-   "relevance": "unknown",
+   "relevance": "in_or_after_window",
    "leftover": "",
-   "duplicate_of": "electionguide:past/r63"
+   "duplicate_of": "electionguide:upcoming/r5"
   },
   {
    "unit_id": "electionguide:anticipated/r59",
    "source": "electionguide",
-   "text": "Colombia | Colombian Presidency | 2026-05-31 (d) | 2026-05-31 (d)",
+   "text": "Kyrgyzstan | Kyrgyz Presidency | 2027-01-27 (d) | 2027-01-27 (d)",
    "outcome": "ignored",
    "reason": "duplicate",
-   "relevance": "unknown",
+   "relevance": "in_or_after_window",
    "leftover": "",
-   "duplicate_of": "electionguide:past/r65"
+   "duplicate_of": "electionguide:upcoming/r4"
   },
   {
    "unit_id": "electionguide:anticipated/r60",
    "source": "electionguide",
-   "text": "Guinea | Guinean National Assembly | 2026-05-31 (d) | 2026-05-31 (d)",
+   "text": "Nigeria | Nigerian House of Representatives | 2027-01-16 (d) | 2027-01-16 (d)",
    "outcome": "ignored",
    "reason": "duplicate",
-   "relevance": "unknown",
+   "relevance": "in_or_after_window",
    "leftover": "",
-   "duplicate_of": "electionguide:past/r66"
+   "duplicate_of": "electionguide:upcoming/r2"
   },
   {
    "unit_id": "electionguide:anticipated/r61",
    "source": "electionguide",
-   "text": "Malta | Maltese House of Representatives | 2026-05-30 (d) | 2026-05-30 (d)",
+   "text": "Nigeria | Nigerian Presidency | 2027-01-16 (d) | 2027-01-16 (d)",
    "outcome": "ignored",
    "reason": "duplicate",
-   "relevance": "unknown",
+   "relevance": "in_or_after_window",
    "leftover": "",
-   "duplicate_of": "electionguide:past/r67"
+   "duplicate_of": "electionguide:upcoming/r1"
   },
   {
    "unit_id": "electionguide:anticipated/r62",
    "source": "electionguide",
-   "text": "Cyprus | Cypriot House of Representatives | 2026-05-24 (d) | 2026-05-24 (d)",
+   "text": "Nigeria | Nigerian Senate | 2027-01-16 (d) | 2027-01-16 (d)",
    "outcome": "ignored",
    "reason": "duplicate",
-   "relevance": "unknown",
+   "relevance": "in_or_after_window",
    "leftover": "",
-   "duplicate_of": "electionguide:past/r68"
-  },
-  {
-   "unit_id": "electionguide:anticipated/r63",
-   "source": "electionguide",
-   "text": "Cabo Verde | Cabo Verdean National Assembly | 2026-05-17 (d) | 2026-05-17 (d)",
-   "outcome": "ignored",
-   "reason": "duplicate",
-   "relevance": "unknown",
-   "leftover": "",
-   "duplicate_of": "electionguide:past/r69"
-  },
-  {
-   "unit_id": "electionguide:anticipated/r64",
-   "source": "electionguide",
-   "text": "Bahamas | Bahaman House of Assembly | 2026-05-12 (d) | 2026-05-12 (d)",
-   "outcome": "ignored",
-   "reason": "duplicate",
-   "relevance": "unknown",
-   "leftover": "",
-   "duplicate_of": "electionguide:past/r70"
-  },
-  {
-   "unit_id": "electionguide:anticipated/r65",
-   "source": "electionguide",
-   "text": "Scotland (part of the United Kingdom) | Scottish Parliament | 2026-05-07 (d) | 2026-05-07 (d)",
-   "outcome": "ignored",
-   "reason": "duplicate",
-   "relevance": "unknown",
-   "leftover": "",
-   "duplicate_of": "electionguide:past/r72"
-  },
-  {
-   "unit_id": "electionguide:anticipated/r66",
-   "source": "electionguide",
-   "text": "Wales (part of the United Kingdom) | Welsh National Assembly | 2026-05-07 (d) | 2026-05-07 (d)",
-   "outcome": "ignored",
-   "reason": "duplicate",
-   "relevance": "unknown",
-   "leftover": "",
-   "duplicate_of": "electionguide:past/r73"
-  },
-  {
-   "unit_id": "electionguide:anticipated/r67",
-   "source": "electionguide",
-   "text": "Niue | Niuean Assembly | 2026-05-02 (d) | 2026-05-02 (d)",
-   "outcome": "ignored",
-   "reason": "duplicate",
-   "relevance": "unknown",
-   "leftover": "",
-   "duplicate_of": "electionguide:past/r74"
-  },
-  {
-   "unit_id": "electionguide:anticipated/r68",
-   "source": "electionguide",
-   "text": "Antigua and Barbuda | Antiguan and Barbudan House of Representatives | 2026-04-30 (d) | 2026-04-30 (d)",
-   "outcome": "ignored",
-   "reason": "duplicate",
-   "relevance": "unknown",
-   "leftover": "",
-   "duplicate_of": "electionguide:past/r75"
-  },
-  {
-   "unit_id": "electionguide:anticipated/r69",
-   "source": "electionguide",
-   "text": "Bulgaria | Bulgarian National Assembly | 2026-04-19 (d) | 2026-04-19 (d)",
-   "outcome": "ignored",
-   "reason": "duplicate",
-   "relevance": "unknown",
-   "leftover": "",
-   "duplicate_of": "electionguide:past/r76"
-  },
-  {
-   "unit_id": "electionguide:anticipated/r70",
-   "source": "electionguide",
-   "text": "Benin | Beninese Presidency | 2026-04-12 (t) | 2026-04-12 (t)",
-   "outcome": "ignored",
-   "reason": "duplicate",
-   "relevance": "unknown",
-   "leftover": "",
-   "duplicate_of": "electionguide:past/r77"
-  },
-  {
-   "unit_id": "electionguide:anticipated/r71",
-   "source": "electionguide",
-   "text": "Peru | Peruvian Chamber of Deputies | 2026-04-12 (d) | 2026-04-12 (d)",
-   "outcome": "ignored",
-   "reason": "duplicate",
-   "relevance": "unknown",
-   "leftover": "",
-   "duplicate_of": "electionguide:past/r79"
-  },
-  {
-   "unit_id": "electionguide:anticipated/r72",
-   "source": "electionguide",
-   "text": "Hungary | Hungarian National Assembly | 2026-04-12 (d) | 2026-04-12 (d)",
-   "outcome": "ignored",
-   "reason": "duplicate",
-   "relevance": "unknown",
-   "leftover": "",
-   "duplicate_of": "electionguide:past/r81"
-  },
-  {
-   "unit_id": "electionguide:anticipated/r73",
-   "source": "electionguide",
-   "text": "Peru | Peruvian Presidency | 2026-04-12 (d) | 2026-04-12 (d)",
-   "outcome": "ignored",
-   "reason": "duplicate",
-   "relevance": "unknown",
-   "leftover": "",
-   "duplicate_of": "electionguide:past/r78"
-  },
-  {
-   "unit_id": "electionguide:anticipated/r74",
-   "source": "electionguide",
-   "text": "Peru | Peruvian Senate | 2026-04-12 (d) | 2026-04-12 (d)",
-   "outcome": "ignored",
-   "reason": "duplicate",
-   "relevance": "unknown",
-   "leftover": "",
-   "duplicate_of": "electionguide:past/r80"
-  },
-  {
-   "unit_id": "electionguide:anticipated/r75",
-   "source": "electionguide",
-   "text": "Djibouti | Djiboutian Presidency | 2026-04-10 (d) | 2026-04-10 (d)",
-   "outcome": "ignored",
-   "reason": "duplicate",
-   "relevance": "unknown",
-   "leftover": "",
-   "duplicate_of": "electionguide:past/r82"
-  },
-  {
-   "unit_id": "electionguide:anticipated/r76",
-   "source": "electionguide",
-   "text": "Maldives | Referendum | 2026-04-04 (d) | 2026-04-04 (d)",
-   "outcome": "ignored",
-   "reason": "duplicate",
-   "relevance": "unknown",
-   "leftover": "",
-   "duplicate_of": "electionguide:past/r83"
-  },
-  {
-   "unit_id": "electionguide:anticipated/r77",
-   "source": "electionguide",
-   "text": "Faroe Islands | Faroese Parliament | 2026-03-26 (d) | 2026-03-26 (d)",
-   "outcome": "ignored",
-   "reason": "duplicate",
-   "relevance": "unknown",
-   "leftover": "",
-   "duplicate_of": "electionguide:past/r84"
-  },
-  {
-   "unit_id": "electionguide:anticipated/r78",
-   "source": "electionguide",
-   "text": "Denmark | Danish Parliament | 2026-03-24 (d) | 2026-03-24 (d)",
-   "outcome": "ignored",
-   "reason": "duplicate",
-   "relevance": "unknown",
-   "leftover": "",
-   "duplicate_of": "electionguide:past/r85"
-  },
-  {
-   "unit_id": "electionguide:anticipated/r79",
-   "source": "electionguide",
-   "text": "Slovenia | Slovenian National Assembly | 2026-03-22 (d) | 2026-03-22 (d)",
-   "outcome": "ignored",
-   "reason": "duplicate",
-   "relevance": "unknown",
-   "leftover": "",
-   "duplicate_of": "electionguide:past/r87"
-  },
-  {
-   "unit_id": "electionguide:anticipated/r80",
-   "source": "electionguide",
-   "text": "Italy | Referendum | 2026-03-22 (d) | 2026-03-23 (d)",
-   "outcome": "ignored",
-   "reason": "duplicate",
-   "relevance": "unknown",
-   "leftover": "",
-   "duplicate_of": "electionguide:past/r86"
-  },
-  {
-   "unit_id": "electionguide:anticipated/r81",
-   "source": "electionguide",
-   "text": "Congo (Brazzaville) | Congo RC Presidency | 2026-03-15 (d) | 2026-03-15 (d)",
-   "outcome": "ignored",
-   "reason": "duplicate",
-   "relevance": "unknown",
-   "leftover": "",
-   "duplicate_of": "electionguide:past/r88"
-  },
-  {
-   "unit_id": "electionguide:anticipated/r82",
-   "source": "electionguide",
-   "text": "Vietnam | Viet Nam | Vietnamese National Assembly | 2026-03-15 (d) | 2026-03-15 (d)",
-   "outcome": "ignored",
-   "reason": "duplicate",
-   "relevance": "unknown",
-   "leftover": "",
-   "duplicate_of": "electionguide:past/r89"
-  },
-  {
-   "unit_id": "electionguide:anticipated/r83",
-   "source": "electionguide",
-   "text": "Kazakhstan | Referendum | 2026-03-15 (d) | 2026-03-15 (d)",
-   "outcome": "ignored",
-   "reason": "duplicate",
-   "relevance": "unknown",
-   "leftover": "",
-   "duplicate_of": "electionguide:past/r90"
-  },
-  {
-   "unit_id": "electionguide:anticipated/r84",
-   "source": "electionguide",
-   "text": "Switzerland | Referendum | 2026-03-08 (d) | 2026-03-08 (d)",
-   "outcome": "ignored",
-   "reason": "duplicate",
-   "relevance": "unknown",
-   "leftover": "",
-   "duplicate_of": "electionguide:past/r92"
-  },
-  {
-   "unit_id": "electionguide:anticipated/r85",
-   "source": "electionguide",
-   "text": "Colombia | Colombian Senate | 2026-03-08 (d) | 2026-03-08 (d)",
-   "outcome": "ignored",
-   "reason": "duplicate",
-   "relevance": "unknown",
-   "leftover": "",
-   "duplicate_of": "electionguide:past/r93"
-  },
-  {
-   "unit_id": "electionguide:anticipated/r86",
-   "source": "electionguide",
-   "text": "Colombia | Colombian House of Representatives | 2026-03-08 (d) | 2026-03-08 (d)",
-   "outcome": "ignored",
-   "reason": "duplicate",
-   "relevance": "unknown",
-   "leftover": "",
-   "duplicate_of": "electionguide:past/r91"
-  },
-  {
-   "unit_id": "electionguide:anticipated/r87",
-   "source": "electionguide",
-   "text": "Nepal | Nepalese House of Representatives | 2026-03-05 (d) | 2026-03-05 (d)",
-   "outcome": "ignored",
-   "reason": "duplicate",
-   "relevance": "unknown",
-   "leftover": "",
-   "duplicate_of": "electionguide:past/r94"
-  },
-  {
-   "unit_id": "electionguide:anticipated/r88",
-   "source": "electionguide",
-   "text": "Laos | Laotian National Assembly | 2026-02-22 (d) | 2026-02-22 (d)",
-   "outcome": "ignored",
-   "reason": "duplicate",
-   "relevance": "unknown",
-   "leftover": "",
-   "duplicate_of": "electionguide:past/r95"
-  },
-  {
-   "unit_id": "electionguide:anticipated/r89",
-   "source": "electionguide",
-   "text": "Bangladesh | Referendum | 2026-02-12 (d) | 2026-02-12 (d)",
-   "outcome": "ignored",
-   "reason": "duplicate",
-   "relevance": "unknown",
-   "leftover": "",
-   "duplicate_of": "electionguide:past/r97"
-  },
-  {
-   "unit_id": "electionguide:anticipated/r90",
-   "source": "electionguide",
-   "text": "Bangladesh | Bangladeshi National Parliament | 2026-02-12 (d) | 2026-02-12 (d)",
-   "outcome": "ignored",
-   "reason": "duplicate",
-   "relevance": "unknown",
-   "leftover": "",
-   "duplicate_of": "electionguide:past/r96"
-  },
-  {
-   "unit_id": "electionguide:anticipated/r91",
-   "source": "electionguide",
-   "text": "Barbados | Barbadian House of Assembly | 2026-02-11 (d) | 2026-02-11 (d)",
-   "outcome": "ignored",
-   "reason": "duplicate",
-   "relevance": "unknown",
-   "leftover": "",
-   "duplicate_of": "electionguide:past/r98"
-  },
-  {
-   "unit_id": "electionguide:anticipated/r92",
-   "source": "electionguide",
-   "text": "Thailand | Referendum | 2026-02-08 (d) | 2026-02-08 (d)",
-   "outcome": "ignored",
-   "reason": "duplicate",
-   "relevance": "unknown",
-   "leftover": "",
-   "duplicate_of": "electionguide:past/r101"
-  },
-  {
-   "unit_id": "electionguide:anticipated/r93",
-   "source": "electionguide",
-   "text": "Japan | Japanese House of Representatives | 2026-02-08 (d) | 2026-02-08 (d)",
-   "outcome": "ignored",
-   "reason": "duplicate",
-   "relevance": "unknown",
-   "leftover": "",
-   "duplicate_of": "electionguide:past/r100"
-  },
-  {
-   "unit_id": "electionguide:anticipated/r94",
-   "source": "electionguide",
-   "text": "Thailand | Thai House of Representatives | 2026-02-08 (d) | 2026-02-08 (d)",
-   "outcome": "ignored",
-   "reason": "duplicate",
-   "relevance": "unknown",
-   "leftover": "",
-   "duplicate_of": "electionguide:past/r99"
-  },
-  {
-   "unit_id": "electionguide:anticipated/r95",
-   "source": "electionguide",
-   "text": "Portugal | Portuguese Presidency | 2026-02-08 (d) | 2026-02-08 (d)",
-   "outcome": "ignored",
-   "reason": "duplicate",
-   "relevance": "unknown",
-   "leftover": "",
-   "duplicate_of": "electionguide:past/r102"
-  },
-  {
-   "unit_id": "electionguide:anticipated/r96",
-   "source": "electionguide",
-   "text": "Costa Rica | Costa Rican Presidency | 2026-02-01 (d) | 2026-02-01 (d)",
-   "outcome": "ignored",
-   "reason": "duplicate",
-   "relevance": "unknown",
-   "leftover": "",
-   "duplicate_of": "electionguide:past/r103"
-  },
-  {
-   "unit_id": "electionguide:anticipated/r97",
-   "source": "electionguide",
-   "text": "Costa Rica | Costa Rican Legislative Assembly | 2026-02-01 (d) | 2026-02-01 (d)",
-   "outcome": "ignored",
-   "reason": "duplicate",
-   "relevance": "unknown",
-   "leftover": "",
-   "duplicate_of": "electionguide:past/r104"
-  },
-  {
-   "unit_id": "electionguide:anticipated/r98",
-   "source": "electionguide",
-   "text": "Portugal | Portuguese Presidency | 2026-01-18 (d) | 2026-01-18 (d)",
-   "outcome": "ignored",
-   "reason": "duplicate",
-   "relevance": "unknown",
-   "leftover": "",
-   "duplicate_of": "electionguide:past/r105"
-  },
-  {
-   "unit_id": "electionguide:anticipated/r99",
-   "source": "electionguide",
-   "text": "Uganda | Ugandan National Assembly | 2026-01-15 (d) | 2026-02-06 (d)",
-   "outcome": "ignored",
-   "reason": "duplicate",
-   "relevance": "unknown",
-   "leftover": "",
-   "duplicate_of": "electionguide:past/r106"
-  },
-  {
-   "unit_id": "electionguide:anticipated/r100",
-   "source": "electionguide",
-   "text": "Uganda | Ugandan Presidency | 2026-01-15 (d) | 2026-01-15 (d)",
-   "outcome": "ignored",
-   "reason": "duplicate",
-   "relevance": "unknown",
-   "leftover": "",
-   "duplicate_of": "electionguide:past/r107"
-  },
-  {
-   "unit_id": "electionguide:anticipated/r101",
-   "source": "electionguide",
-   "text": "Benin | Beninese National Assembly | 2026-01-11 (d) | 2026-01-11 (d)",
-   "outcome": "ignored",
-   "reason": "duplicate",
-   "relevance": "unknown",
-   "leftover": "",
-   "duplicate_of": "electionguide:past/r108"
+   "duplicate_of": "electionguide:upcoming/r3"
   }
  ],
  "claims": [
@@ -12406,6 +12016,12 @@
    "claims": 0
   },
   {
+   "scope": "anticipated",
+   "fetched_at": "2027-01-02T00:13:51.105383Z",
+   "units_seen": 62,
+   "claims": 0
+  },
+  {
    "scope": "past",
    "fetched_at": "2026-12-22T00:10:19.926311Z",
    "units_seen": 200,
@@ -12468,6 +12084,12 @@
   {
    "scope": "past",
    "fetched_at": "2027-01-01T00:12:32.252430Z",
+   "units_seen": 200,
+   "claims": 199
+  },
+  {
+   "scope": "past",
+   "fetched_at": "2027-01-02T00:13:51.105383Z",
    "units_seen": 200,
    "claims": 199
   },
@@ -12534,6 +12156,12 @@
   {
    "scope": "upcoming",
    "fetched_at": "2027-01-01T00:12:32.252430Z",
+   "units_seen": 62,
+   "claims": 62
+  },
+  {
+   "scope": "upcoming",
+   "fetched_at": "2027-01-02T00:13:51.105383Z",
    "units_seen": 62,
    "claims": 62
   }
